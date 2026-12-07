@@ -49,8 +49,8 @@ entity "metric-fonts" as fonts/metric-fonts << (f,#48D1CC) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "noto-cjk" as fonts/noto-cjk << (f,#48D1CC) >> {
-  <color:#34495E><U+24DF></color> media-fonts-noto-cjk
+entity "montserrat" as fonts/montserrat << (f,#48D1CC) >> {
+  <color:#34495E><U+24DF></color> media-fonts-montserrat
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
@@ -76,6 +76,11 @@ entity "robotoslab" as fonts/robotoslab << (f,#48D1CC) >> {
 }
 entity "stix-fonts" as fonts/stix-fonts << (f,#48D1CC) >> {
   <color:#34495E><U+24DF></color> media-fonts-stix-fonts
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "terminus" as fonts/terminus << (f,#48D1CC) >> {
+  <color:#34495E><U+24DF></color> media-fonts-terminus-font
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
@@ -114,11 +119,6 @@ entity "analitza" as libs/analitza << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
-entity "svt-av1" as libs/svt-av1 << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> media-libs-svt-av1
-..
-  <color:#9ACD32><U+2756></color> layers-X
-}
 entity "appdirs" as libs/appdirs << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-appdirs
 ..
@@ -140,6 +140,16 @@ entity "bcprov" as libs/bcprov << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-java
 }
+entity "blake3" as libs/blake3 << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-blake3
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "botan" as libs/botan << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-botan
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "breeze-grub" as libs/breeze-grub << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> kde-plasma-breeze-grub
 ..
@@ -154,23 +164,27 @@ entity "breeze-plymouth" as libs/breeze-plymouth << (l,#FF7700) >> {
 entity "cfitsio" as libs/cfitsio << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> sci-libs-cfitsio
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "chrome-binary-plugins" as libs/chrome-binary-plugins << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> www-plugins-chrome-binary-plugins
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "cJSON" as libs/cJSON << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-cJSON
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "colorama" as libs/colorama << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-colorama
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
-entity "java-commons" as apps/java-commons << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-java-commons-io
-  <color:#34495E><U+24DF></color> dev-java-commons-lang
+entity "compface" as libs/compface << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-compface
 ..
-  <color:#9ACD32><U+2756></color> layers-java
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "cpp-httplib" as libs/cpp-httplib << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-cpp-cpp-httplib
@@ -187,11 +201,21 @@ entity "cssselect" as libs/cssselect << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
-entity "feedparser" as libs/feedparser << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> dev-python-feedparser
-  <color:#34495E><U+24DF></color> dev-python-sgmllib3k
+entity "enet" as libs/enet << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> net-libs-enet
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "feedparser" as libs/feedparser << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-feedparser
+  <color:#34495E><U+24DF></color> dev-python-feedparser-sgmllib
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "ffmpeg-chromium" as libs/ffmpeg-chromium << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-video-ffmpeg-chromium
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "ffmpeg-compat" as libs/ffmpeg-compat << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-video-ffmpeg-compat
@@ -259,6 +283,11 @@ entity "gtk-spell" as libs/gtk-spell << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "gtksourceview" as libs/gtksourceview << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> x11-libs-gtksourceview
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "gupnp-igd" as libs/gupnp-igd << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-libs-gupnp
   <color:#34495E><U+24DF></color> net-libs-gupnp-igd
@@ -285,18 +314,19 @@ entity "jakarta-servlet-api" as libs/jakarta-servlet-api << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-java
 }
-entity "kdsingleapplication" as libs/kdsingleapplication << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> dev-libs-kdsingleapplication
+entity "java-commons" as apps/java-commons << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-java-commons-io
+  <color:#34495E><U+24DF></color> dev-java-commons-lang
 ..
-  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#9ACD32><U+2756></color> layers-java
+}
+entity "jeepney" as libs/jeepney << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-jeepney
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "ladspa-sdk" as libs/ladspa-sdk << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-ladspa-sdk
-..
-  <color:#9ACD32><U+2756></color> layers-X
-}
-entity "leptonica" as libs/leptonica << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> media-libs-leptonica
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
@@ -330,11 +360,6 @@ entity "libebur128" as libs/libebur128 << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "enet" as libs/enet << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> net-libs-enet
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
 entity "libemf" as libs/libemf << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-libemf
 ..
@@ -350,7 +375,12 @@ entity "libgit2" as libs/libgit2 << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-libgit2
   <color:#34495E><U+24DF></color> net-libs-llhttp
 ..
-  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "libgpiod" as libs/libgpiod << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-libgpiod
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "libgpod" as libs/libgpod << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-libgpod
@@ -361,7 +391,7 @@ entity "libgpod" as libs/libgpod << (l,#FF7700) >> {
 entity "libhackrf" as libs/libhackrf << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-libs-libhackrf
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "libircclient" as libs/libircclient << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-libs-libircclient
@@ -385,6 +415,7 @@ entity "liblqr" as libs/liblqr << (l,#FF7700) >> {
 }
 entity "libmirage" as libs/libmirage << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-libmirage
+  <color:#34495E><U+24DF></color> media-libs-libchdr
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
@@ -403,15 +434,10 @@ entity "libprojectm" as libs/libprojectm << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "munt-mt32emu" as libs/munt-mt32emu << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> media-libs-munt-mt32emu
+entity "libretls" as libs/libretls << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-libretls
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
-entity "rtl-sdr" as libs/rtl-sdr << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> net-wireless-rtl-sdr
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "libsfml" as libs/libsfml << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-libsfml
@@ -430,8 +456,14 @@ entity "libsidplay" as libs/libsidplay << (l,#FF7700) >> {
 }
 entity "libsidplayfp" as libs/libsidplayfp << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-libsidplayfp
+  <color:#34495E><U+24DF></color> media-libs-libresidfp
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "libsixel" as libs/libsixel << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-libsixel
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "libsoundtouch" as libs/libsoundtouch << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-libsoundtouch
@@ -478,6 +510,11 @@ entity "mac" as libs/mac << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "markdown" as libs/markdown << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-markdown
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "mathjax" as libs/mathjax << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-mathjax
 ..
@@ -493,6 +530,11 @@ entity "motif" as libs/motif << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "munt-mt32emu" as libs/munt-mt32emu << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-munt-mt32emu
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "mxml" as libs/mxml << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-mxml
 ..
@@ -502,11 +544,6 @@ entity "nas" as libs/nas << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-nas
 ..
   <color:#9ACD32><U+2756></color> layers-X
-}
-entity "nlohmann_json" as libs/nlohmann_json << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> dev-cpp-nlohmann_json
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "oniguruma" as libs/oniguruma << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-oniguruma
@@ -533,13 +570,47 @@ entity "oxygen-sounds" as libs/oxygen-sounds << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
+entity "perl-email-libs" as libs/perl-email-libs << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-perl-B-Hooks-OP-Check
+  <color:#34495E><U+24DF></color> dev-perl-bareword-filehandles
+  <color:#34495E><U+24DF></color> dev-perl-Email-Abstract
+  <color:#34495E><U+24DF></color> dev-perl-Email-Address-XS
+  <color:#34495E><U+24DF></color> dev-perl-Email-Date-Format
+  <color:#34495E><U+24DF></color> dev-perl-Email-MIME
+  <color:#34495E><U+24DF></color> dev-perl-Email-MIME-ContentType
+  <color:#34495E><U+24DF></color> dev-perl-Email-MIME-Encodings
+  <color:#34495E><U+24DF></color> dev-perl-Email-MessageID
+  <color:#34495E><U+24DF></color> dev-perl-Email-Sender
+  <color:#34495E><U+24DF></color> dev-perl-Email-Simple
+  <color:#34495E><U+24DF></color> dev-perl-indirect
+  <color:#34495E><U+24DF></color> dev-perl-MIME-Types
+  <color:#34495E><U+24DF></color> dev-perl-Module-Pluggable
+  <color:#34495E><U+24DF></color> dev-perl-MooX-Types-MooseLike
+  <color:#34495E><U+24DF></color> dev-perl-multidimensional
+  <color:#34495E><U+24DF></color> dev-perl-Pod-Parser
+  <color:#34495E><U+24DF></color> dev-perl-strictures
+  <color:#34495E><U+24DF></color> dev-perl-Throwable
+  <color:#34495E><U+24DF></color> virtual-perl-if
+..
+  <color:#9ACD32><U+2756></color> layers-perl-libs
+}
 entity "physfs" as libs/physfs << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-games-physfs
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
+entity "pkg-resources" as libs/pkg-resources << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-pkg-resources
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "pyproject-hooks" as libs/pyproject-hooks << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-pyproject-hooks
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "python-dotenv" as libs/python-dotenv << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-python-dotenv
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
@@ -551,7 +622,12 @@ entity "python-msgpack" as libs/python-msgpack << (l,#FF7700) >> {
 entity "python-protobuf" as libs/python-protobuf << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-protobuf
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "python-pyaml" as libs/python-pyaml << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-pyaml
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "qscintilla" as libs/qscintilla << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> x11-libs-qscintilla
@@ -587,12 +663,17 @@ entity "reportlab" as libs/reportlab << (l,#FF7700) >> {
 entity "rnnoise" as apps/rnnoise << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-libs-rnnoise
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "rtaudio" as libs/rtaudio << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-rtaudio
 ..
   <color:#9ACD32><U+2756></color> layers-X
+}
+entity "rtl-sdr" as libs/rtl-sdr << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> net-wireless-rtl-sdr
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "rtmidi" as libs/rtmidi << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-rtmidi
@@ -619,11 +700,21 @@ entity "stb" as libs/stb << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
+entity "svt-av1" as libs/svt-av1 << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-svt-av1
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "tbb" as libs/tbb << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-cpp-tbb
   <color:#34495E><U+24DF></color> sys-apps-hwloc
 ..
   <color:#9ACD32><U+2756></color> layers-X
+}
+entity "TermReadKey" as libs/TermReadKey << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-perl-TermReadKey
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "tinyxml2" as libs/tinyxml2 << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-tinyxml2
@@ -640,7 +731,7 @@ entity "tree-sitter" as libs/tree-sitter << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-tree-sitter-vimdoc
   <color:#34495E><U+24DF></color> dev-python-tree-sitter
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "typing-extensions" as libs/typing-extensions << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-typing-extensions
@@ -672,19 +763,23 @@ entity "websocketpp" as libs/websocketpp << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
-entity "python-deprecated" as libs/python-deprecated << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> dev-python-deprecated
-  <color:#34495E><U+24DF></color> dev-python-wrapt
+entity "quazip" as libs/quazip << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-libs-quazip
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-qt
 }
 entity "uhd" as libs/uhd << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-wireless-uhd
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "vdf" as libs/vdf << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-vdf
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "wcwidth" as libs/wcwidth << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-wcwidth
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
@@ -696,12 +791,7 @@ entity "wxGTK" as libs/wxGTK << (l,#FF7700) >> {
 entity "xsimd" as libs/xsimd << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-cpp-xsimd
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
-entity "yyjson" as apps/yyjson << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-libs-yyjson
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "zeromq" as libs/zeromq << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-libs-zeromq
@@ -717,6 +807,21 @@ entity "zxcvbn-c" as libs/zxcvbn-c << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-libs-zxcvbn-c
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "1password" as apps/1password << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-admin-1password
+  <color:#34495E><U+24DF></color> app-admin-op-cli-bin
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#5DADE2><U+24D4></color> entity-onepassword
+  <color:#5DADE2><U+24D4></color> entity-onepassword-cli
+  <color:#5DADE2><U+24D4></color> entity-onepassword-mcp
+}
+entity "abook" as apps/abook << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-abook
+  <color:#34495E><U+24DF></color> dev-libs-libvformat
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "alacritty" as apps/alacritty << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-terms-alacritty
@@ -736,6 +841,12 @@ entity "amarok" as apps/amarok << (a,#FF00FF) >> {
 entity "amberol" as apps/amberol << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
+entity "android-studio" as apps/android-studio << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-android-studio
+  <color:#34495E><U+24DF></color> sys-libs-ncurses-compat
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "android-tools" as apps/android-tools << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-util-android-tools
   <color:#34495E><U+24DF></color> dev-util-android-udev-rules
@@ -747,6 +858,11 @@ entity "ant" as apps/ant << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-java-ant-core
 ..
   <color:#9ACD32><U+2756></color> layers-java
+}
+entity "asciinema" as apps/asciinema << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-asciinema
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "astyle" as apps/astyle << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-util-astyle
@@ -802,8 +918,7 @@ entity "billardgl" as apps/billardgl << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "bind-tools" as apps/bind-tools << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-dns-bind-tools
+entity "bind" as apps/bind << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-dns-bind
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
@@ -844,6 +959,16 @@ entity "brave" as apps/brave << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
+entity "brightnessctl" as apps/brightnessctl << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-brightnessctl
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "brlaser" as apps/brlaser << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-print-brlaser
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "brother-dcp1610w-bin" as apps/brother-dcp1610w-bin << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-print-brother-dcp1610w-bin
 ..
@@ -859,6 +984,17 @@ entity "bzflag" as apps/bzflag << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "calcurse" as apps/calcurse << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-office-calcurse
+  <color:#34495E><U+24DF></color> dev-python-httplib2
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "carapace" as apps/carapace << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-shells-carapace
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "cartridges" as apps/cartridges << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-util-cartridges
 ..
@@ -866,6 +1002,11 @@ entity "cartridges" as apps/cartridges << (a,#FF00FF) >> {
 }
 entity "ccd2iso" as apps/ccd2iso << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-cdr-ccd2iso
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "ccusage" as apps/ccusage << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-ccusage
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
@@ -879,11 +1020,29 @@ entity "chafa" as apps/chafa << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "claude-desktop" as apps/claude-desktop << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-claude-desktop
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "clamav" as apps/clamav << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-antivirus-clamav
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#5DADE2><U+24D4></color> entity-clamav
+}
+entity "cloudflare-warp" as apps/cloudflare-warp << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-vpn-cloudflare-warp
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+}
+entity "cmake-gui" as apps/cmake-gui << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-build-cmake
+  <color:#34495E><U+24DF></color> dev-cpp-cppdap
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+  null devel-cmake
+  <color:#FF7700><U+1F79B></color> libs-nlohmann_json
 }
 entity "cmatrix" as apps/cmatrix << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-cmatrix
@@ -900,20 +1059,32 @@ entity "converseen" as apps/converseen << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-qt
 }
-entity "cool-retro-term" as apps/cool-retro-term << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> x11-terms-cool-retro-term
+entity "corectrl" as apps/corectrl << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> kde-misc-corectrl
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#FF7700><U+1F79B></color> libs-botan
+  <color:#FF7700><U+1F79B></color> libs-quazip
 }
 entity "cuetools" as apps/cuetools << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-cdr-cuetools
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
+entity "cursor" as apps/cursor << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-cursor
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+}
 entity "curses-hexedit" as apps/curses-hexedit << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-editors-curses-hexedit
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "czkawka" as apps/czkawka << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> media-gfx-czkawka
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "darktable" as apps/darktable << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-darktable
@@ -925,21 +1096,36 @@ entity "dcraw" as apps/dcraw << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "ddrescue" as apps/ddrescue << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-fs-ddrescue
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "deadbeef" as apps/deadbeef << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-deadbeef
   <color:#34495E><U+24DF></color> dev-libs-libdispatch
 ..
   <color:#9ACD32><U+2756></color> layers-qt
 }
-entity "designer" as apps/designer << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-qt-designer
+entity "deno-bin" as apps/deno-bin << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-lang-deno-bin
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "deskflow" as apps/deskflow << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-deskflow
+..
+  <color:#9ACD32><U+2756></color> layers-qt
 }
 entity "dfu-util" as apps/dfu-util << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-mobilephone-dfu-util
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "dia" as apps/dia << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-office-dia
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "diffpdf" as apps/diffpdf << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-diffpdf
@@ -959,10 +1145,15 @@ entity "distrobox" as apps/distrobox << (a,#FF00FF) >> {
 entity "dolphin-plugins-git" as apps/dolphin-plugins-git << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-apps-dolphin-plugins-git
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-apps-minimal
+  <color:#9ACD32><U+2756></color> layers-plasma
 }
 entity "dotnet-common" as apps/dotnet-common << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-eselect-eselect-dotnet
+  <color:#34495E><U+24DF></color> dev-dotnet-dotnet-runtime-nugets
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "dotnet-runtime-nugets-7" as apps/dotnet-runtime-nugets-7 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-dotnet-dotnet-runtime-nugets
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
@@ -971,6 +1162,13 @@ entity "dotnet-runtime-nugets-8" as apps/dotnet-runtime-nugets-8 << (a,#FF00FF) 
   <color:#34495E><U+24DF></color> dev-dotnet-dotnet-runtime-nugets
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-dotnet-runtime-nugets-7
+}
+entity "dotnet-runtime-nugets-10" as apps/dotnet-runtime-nugets-10 << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-dotnet-dotnet-runtime-nugets
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-dotnet-runtime-nugets-7
 }
 entity "drawio-desktop-bin" as apps/drawio-desktop-bin << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-office-drawio-desktop-bin
@@ -1012,35 +1210,6 @@ entity "elisa" as apps/elisa << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
-entity "Email-Outlook-Message" as apps/Email-Outlook-Message << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-perl-B-Hooks-OP-Check
-  <color:#34495E><U+24DF></color> dev-perl-bareword-filehandles
-  <color:#34495E><U+24DF></color> dev-perl-Email-Abstract
-  <color:#34495E><U+24DF></color> dev-perl-Email-Address-XS
-  <color:#34495E><U+24DF></color> dev-perl-Email-Date-Format
-  <color:#34495E><U+24DF></color> dev-perl-Email-FolderType
-  <color:#34495E><U+24DF></color> dev-perl-Email-LocalDelivery
-  <color:#34495E><U+24DF></color> dev-perl-Email-MIME
-  <color:#34495E><U+24DF></color> dev-perl-Email-MIME-ContentType
-  <color:#34495E><U+24DF></color> dev-perl-Email-MIME-Encodings
-  <color:#34495E><U+24DF></color> dev-perl-Email-MessageID
-  <color:#34495E><U+24DF></color> dev-perl-Email-Outlook-Message
-  <color:#34495E><U+24DF></color> dev-perl-Email-Sender
-  <color:#34495E><U+24DF></color> dev-perl-Email-Simple
-  <color:#34495E><U+24DF></color> dev-perl-File-Path-Expand
-  <color:#34495E><U+24DF></color> dev-perl-indirect
-  <color:#34495E><U+24DF></color> dev-perl-IO-All
-  <color:#34495E><U+24DF></color> dev-perl-MIME-Types
-  <color:#34495E><U+24DF></color> dev-perl-Module-Pluggable
-  <color:#34495E><U+24DF></color> dev-perl-MooX-Types-MooseLike
-  <color:#34495E><U+24DF></color> dev-perl-Throwable
-  <color:#34495E><U+24DF></color> dev-perl-multidimensional
-  <color:#34495E><U+24DF></color> dev-perl-strictures
-  <color:#34495E><U+24DF></color> virtual-perl-Socket
-  <color:#34495E><U+24DF></color> virtual-perl-if
-..
-  <color:#9ACD32><U+2756></color> layers-perl-libs
-}
 entity "erlang" as apps/erlang << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-lang-erlang
 ..
@@ -1076,11 +1245,6 @@ entity "extundelete" as apps/extundelete << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-fs-extundelete
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
-}
-entity "ffmpeg-chromium" as libs/ffmpeg-chromium << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> media-video-ffmpeg-chromium
-..
-  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "ffmpegthumbs" as apps/ffmpegthumbs << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-apps-ffmpegthumbs
@@ -1141,6 +1305,11 @@ entity "foobillard" as apps/foobillard << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "foremost" as apps/foremost << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-forensics-foremost
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "fpc" as apps/fpc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-lang-fpc
 ..
@@ -1164,7 +1333,7 @@ entity "freerdp-server" as apps/freerdp-server << (a,#FF00FF) >> {
 entity "fzf" as apps/fzf << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-shells-fzf
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "galaxy" as apps/galaxy << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sci-astronomy-galaxy
@@ -1178,8 +1347,6 @@ entity "gaupol" as apps/gaupol << (a,#FF00FF) >> {
 }
 entity "geeqie" as apps/geeqie << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-geeqie
-  <color:#34495E><U+24DF></color> dev-perl-File-Slurp
-  <color:#34495E><U+24DF></color> dev-util-xxdi
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
@@ -1192,6 +1359,21 @@ entity "ghostwriter" as apps/ghostwriter << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-editors-ghostwriter
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
+}
+entity "github-cli" as apps/github-cli << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-github-cli
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "github-desktop" as apps/github-desktop << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-vcs-github-desktop
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "gitlab-cli" as apps/gitlab-cli << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-gitlab-cli
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "gitqlient" as apps/gitqlient << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-vcs-gitqlient
@@ -1209,7 +1391,7 @@ entity "gnofract4d" as apps/gnofract4d << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
 }
 entity "gnome-commander" as apps/gnome-commander << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> gnome-commander-gnome-commander
+  <color:#34495E><U+24DF></color> gnome-extra-gnome-commander
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
@@ -1295,6 +1477,12 @@ entity "hardinfo" as apps/hardinfo << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "hashcat" as apps/hashcat << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-arch-lzma
+  <color:#34495E><U+24DF></color> app-crypt-hashcat
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "hddtemp" as apps/hddtemp << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-admin-hddtemp
 ..
@@ -1336,6 +1524,11 @@ entity "igt-gpu-tools" as apps/igt-gpu-tools << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "impala" as apps/impala << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-wireless-impala
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "imwheel" as apps/imwheel << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-misc-imwheel
 ..
@@ -1356,6 +1549,11 @@ entity "iptraf-ng" as apps/iptraf-ng << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
+entity "isync" as apps/isync << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-mail-isync
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "java-8" as apps/java-8 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-java-openjdk-jre-bin
   <color:#34495E><U+24DF></color> dev-java-openjdk-bin
@@ -1373,6 +1571,20 @@ entity "joe" as apps/joe << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-editors-joe
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "johntheripper" as apps/johntheripper << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-crypt-johntheripper
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "johntheripper-jumbo" as apps/johntheripper-jumbo << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-crypt-johntheripper
+  <color:#34495E><U+24DF></color> dev-perl-Compress-Raw-Lzma
+  <color:#34495E><U+24DF></color> dev-perl-Digest-GOST
+  <color:#34495E><U+24DF></color> dev-perl-Digest-MD2
+  <color:#34495E><U+24DF></color> dev-perl-Digest-SHA3
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "joplin-desktop" as apps/joplin-desktop << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-office-joplin-desktop
@@ -1430,10 +1642,10 @@ entity "kimagemapeditor" as apps/kimagemapeditor << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
-entity "lego" as apps/lego << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-crypt-lego
+entity "kimi-code" as apps/kimi-code << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-kimi-code-bin
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "kitty" as apps/kitty << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-terms-kitty
@@ -1491,20 +1703,41 @@ entity "krusader" as apps/krusader << (a,#FF00FF) >> {
 entity "ksnip" as apps/ksnip << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-misc-ksnip
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-apps-minimal
+  <color:#9ACD32><U+2756></color> layers-plasma
 }
 entity "kvantum" as apps/kvantum << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-themes-kvantum
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
+entity "latte-dock-ng" as apps/latte-dock-ng << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> kde-misc-latte-dock
+..
+  <color:#9ACD32><U+2756></color> layers-plasma
+}
+entity "lego" as apps/lego << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-crypt-lego
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "leocad" as apps/leocad << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-leocad
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-qt
+}
+entity "lesspipe" as apps/lesspipe << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-text-lesspipe
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "libpst" as apps/libpst << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-mail-libpst
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
 }
 entity "lxc" as apps/lxc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-containers-lxc
+  <color:#34495E><U+24DF></color> sys-libs-libcap
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#FF00FF><U+25C9></color> apps-apparmor
@@ -1515,11 +1748,10 @@ entity "librecad" as apps/librecad << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-qt
 }
-entity "linuxtv-utils" as apps/linuxtv-utils << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> media-tv-linuxtv-dvb-apps
+entity "dtv-scan-tables" as apps/dtv-scan-tables << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-tv-dtv-scan-tables
 ..
-  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "lshw" as apps/lshw << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-apps-lshw
@@ -1531,15 +1763,22 @@ entity "luajit" as apps/luajit << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
-entity "ly" as apps/ly << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> x11-misc-ly
+entity "lynx" as apps/lynx << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> www-client-lynx
 ..
-  <color:#9ACD32><U+2756></color> layers-X
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "mandelbulber" as apps/mandelbulber << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-mandelbulber
 ..
   <color:#9ACD32><U+2756></color> layers-qt
+}
+entity "mangowm" as apps/mangowm << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-libs-scenefx
+  <color:#34495E><U+24DF></color> gui-wm-mangowm
+..
+  <color:#9ACD32><U+2756></color> layers-wlroots
+  <color:#FF7700><U+1F79B></color> libs-cJSON
 }
 entity "marble" as apps/marble << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-apps-marble
@@ -1573,6 +1812,17 @@ entity "mono" as apps/mono << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "msmtp" as apps/msmtp << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> mail-mta-msmtp
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#5DADE2><U+24D4></color> entity-msmtpd
+}
+entity "mswatch" as apps/mswatch << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-mail-mswatch
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "mullvad-browser-bin" as apps/mullvad-browser-bin << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> www-client-mullvad-browser-bin
 ..
@@ -1597,6 +1847,12 @@ entity "ncdu" as apps/ncdu << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-fs-ncdu
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "nethack" as apps/nethack << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-roguelike-nethack
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#5DADE2><U+24D4></color> entity-gamestat
 }
 entity "nethogs" as apps/nethogs << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-nethogs
@@ -1632,24 +1888,51 @@ entity "nrg2iso" as apps/nrg2iso << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
-entity "numactl" as apps/numactl << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> sys-process-numactl
+entity "nvidia-cuda-toolkit" as apps/nvidia-cuda-toolkit << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-nvidia-cuda-toolkit
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "nx" as apps/nx << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-misc-nx
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "pandoc" as apps/pandoc << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-text-pandoc
+entity "obsidian" as apps/obsidian << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-office-obsidian
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "okteta" as apps/okteta << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-okteta
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+}
+entity "opencode-bin" as apps/opencode-bin << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-opencode-bin
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "opencode-bin-1" as apps/opencode-bin-1 << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-opencode-bin
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "oversteer" as apps/oversteer << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-util-oversteer
+..
+  <color:#9ACD32><U+2756></color> layers-sci-libs
+}
+entity "pam-gnupg" as apps/pam-gnupg << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-auth-pam-gnupg
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "pandoc-cli" as apps/pandoc-cli << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-pandoc-cli
   <color:#34495E><U+24DF></color> dev-haskell-alex
-  <color:#34495E><U+24DF></color> dev-haskell-attoparsec-iso8601
+  <color:#34495E><U+24DF></color> dev-haskell-asciidoc
   <color:#34495E><U+24DF></color> dev-haskell-base-unicode-symbols
-  <color:#34495E><U+24DF></color> dev-haskell-base16-bytestring
-  <color:#34495E><U+24DF></color> dev-haskell-base64
   <color:#34495E><U+24DF></color> dev-haskell-boring
   <color:#34495E><U+24DF></color> dev-haskell-cassava
   <color:#34495E><U+24DF></color> dev-haskell-citeproc
@@ -1657,11 +1940,13 @@ entity "pandoc" as apps/pandoc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-haskell-commonmark-extensions
   <color:#34495E><U+24DF></color> dev-haskell-commonmark-pandoc
   <color:#34495E><U+24DF></color> dev-haskell-constraints
+  <color:#34495E><U+24DF></color> dev-haskell-cryptohash-md5
   <color:#34495E><U+24DF></color> dev-haskell-dec
-  <color:#34495E><U+24DF></color> dev-haskell-digits
+  <color:#34495E><U+24DF></color> dev-haskell-djot
   <color:#34495E><U+24DF></color> dev-haskell-doclayout
   <color:#34495E><U+24DF></color> dev-haskell-doctemplates
   <color:#34495E><U+24DF></color> dev-haskell-emojis
+  <color:#34495E><U+24DF></color> dev-haskell-generics-sop
   <color:#34495E><U+24DF></color> dev-haskell-gridtables
   <color:#34495E><U+24DF></color> dev-haskell-haddock-library
   <color:#34495E><U+24DF></color> dev-haskell-hslua
@@ -1697,7 +1982,6 @@ entity "pandoc" as apps/pandoc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-haskell-pandoc-lua-marshal
   <color:#34495E><U+24DF></color> dev-haskell-pandoc-server
   <color:#34495E><U+24DF></color> dev-haskell-pandoc-types
-  <color:#34495E><U+24DF></color> dev-haskell-parsec
   <color:#34495E><U+24DF></color> dev-haskell-regex-base
   <color:#34495E><U+24DF></color> dev-haskell-regex-tdfa
   <color:#34495E><U+24DF></color> dev-haskell-servant
@@ -1709,9 +1993,10 @@ entity "pandoc" as apps/pandoc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-haskell-skylighting-format-blaze-html
   <color:#34495E><U+24DF></color> dev-haskell-skylighting-format-context
   <color:#34495E><U+24DF></color> dev-haskell-skylighting-format-latex
+  <color:#34495E><U+24DF></color> dev-haskell-skylighting-format-typst
   <color:#34495E><U+24DF></color> dev-haskell-some
   <color:#34495E><U+24DF></color> dev-haskell-sop-core
-  <color:#34495E><U+24DF></color> dev-haskell-string-conversions
+  <color:#34495E><U+24DF></color> dev-haskell-stm
   <color:#34495E><U+24DF></color> dev-haskell-texmath
   <color:#34495E><U+24DF></color> dev-haskell-text-conversions
   <color:#34495E><U+24DF></color> dev-haskell-text-icu
@@ -1726,16 +2011,28 @@ entity "pandoc" as apps/pandoc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-haskell-unicode-data
   <color:#34495E><U+24DF></color> dev-haskell-unicode-transforms
   <color:#34495E><U+24DF></color> dev-haskell-uniplate
-  <color:#34495E><U+24DF></color> dev-haskell-utf8-string
   <color:#34495E><U+24DF></color> dev-haskell-wai-app-static
   <color:#34495E><U+24DF></color> dev-haskell-wai-cors
 ..
   <color:#9ACD32><U+2756></color> layers-haskell
 }
+entity "pdfarranger" as apps/pdfarranger << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-text-pdfarranger
+  <color:#34495E><U+24DF></color> media-gfx-img2pdf
+  <color:#34495E><U+24DF></color> media-libs-icc-profiles-openicc
+  <color:#34495E><U+24DF></color> dev-python-pikepdf
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "peek" as apps/peek << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-video-peek
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
+}
+entity "pencil" as apps/pencil << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> media-gfx-pencil
+..
+  <color:#9ACD32><U+2756></color> layers-qt
 }
 entity "piper" as apps/piper << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-piper
@@ -1764,6 +2061,30 @@ entity "plotutils" as apps/plotutils << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "podman" as apps/podman << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-containers-aardvark-dns
+  <color:#34495E><U+24DF></color> app-containers-catatonit
+  <color:#34495E><U+24DF></color> app-containers-conmon
+  <color:#34495E><U+24DF></color> app-containers-container-libs
+  <color:#34495E><U+24DF></color> app-containers-containers-shortnames
+  <color:#34495E><U+24DF></color> app-containers-crun
+  <color:#34495E><U+24DF></color> app-containers-netavark
+  <color:#34495E><U+24DF></color> app-containers-podman
+  <color:#34495E><U+24DF></color> net-misc-passt
+  <color:#34495E><U+24DF></color> sys-fs-fuse-overlayfs
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-apparmor
+  <color:#FF7700><U+1F79B></color> libs-blake3
+}
+entity "podman-compose" as apps/podman-compose << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-containers-podman-compose
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-python-pyaml
+  <color:#FF7700><U+1F79B></color> libs-python-dotenv
+  <color:#FF00FF><U+25C9></color> apps-podman
+}
 entity "podofo" as apps/podofo << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-podofo
 ..
@@ -1773,11 +2094,6 @@ entity "polari" as apps/polari << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-irc-polari
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
-}
-entity "pulseaudio-qt" as apps/pulseaudio-qt << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> media-libs-pulseaudio-qt
-..
-  <color:#9ACD32><U+2756></color> layers-kde-common
 }
 entity "putty" as apps/putty << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-misc-putty
@@ -1805,6 +2121,11 @@ entity "qbittorrent" as apps/qbittorrent << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#5DADE2><U+24D4></color> entity-qbittorrent
 }
+entity "qdirstat" as apps/qdirstat << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-apps-qdirstat
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+}
 entity "qmplay2" as apps/qmplay2 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-video-qmplay2
 ..
@@ -1813,7 +2134,7 @@ entity "qmplay2" as apps/qmplay2 << (a,#FF00FF) >> {
 entity "quassel" as apps/quassel << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-irc-quassel
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#5DADE2><U+24D4></color> entity-quassel
 }
 entity "qhexedit2" as apps/qhexedit2 << (a,#FF00FF) >> {
@@ -1826,8 +2147,10 @@ entity "qjackctl" as apps/qjackctl << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-qt
 }
-entity "qjoypad" as apps/qjoypad << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> games-util-qjoypad
+entity "qt-creator" as apps/qt-creator << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-qt-qt-creator
+  <color:#34495E><U+24DF></color> dev-qt-qthttpserver
+  <color:#34495E><U+24DF></color> dev-qt-qttasktree
 ..
   <color:#9ACD32><U+2756></color> layers-qt
 }
@@ -1847,21 +2170,31 @@ entity "redshift" as apps/redshift << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
-entity "regexxer" as apps/regexxer << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-util-regexxer
-  <color:#34495E><U+24DF></color> dev-cpp-gtksourceviewmm
+entity "retroarch" as apps/retroarch << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-emulation-libretro-info
+  <color:#34495E><U+24DF></color> games-emulation-RetroArch
 ..
-  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "rhino" as apps/rhino << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-java-rhino
 ..
   <color:#9ACD32><U+2756></color> layers-java
 }
+entity "ripgrep" as apps/ripgrep << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-apps-ripgrep
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
 entity "rofi" as apps/rofi << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-misc-rofi
 ..
   <color:#9ACD32><U+2756></color> layers-X
+}
+entity "rustdesk" as apps/rustdesk << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-misc-rustdesk
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
 }
 entity "scapy" as apps/scapy << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-scapy
@@ -1873,27 +2206,89 @@ entity "scour" as apps/scour << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
 }
+entity "screen" as apps/screen << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-screen
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "shortwave" as apps/shortwave << (a,#FF00FF) >> {
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+}
 entity "simple-scan" as apps/simple-scan << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-simple-scan
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
-entity "snapper-gui" as apps/snapper-gui << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-backup-snapper
-  <color:#34495E><U+24DF></color> app-backup-snapper-gui
+entity "skanlite" as apps/skanlite << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> kde-misc-skanlite
 ..
-  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#9ACD32><U+2756></color> layers-kde-common
 }
 entity "sndio" as apps/sndio << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-sndio
 ..
   <color:#9ACD32><U+2756></color> layers-X
-  <color:#5DADE2><U+24D4></color> entity-sndio
+  <color:#5DADE2><U+24D4></color> entity-sndiod
+}
+entity "spamassassin" as apps/spamassassin << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-perl-BSD-Resource
+  <color:#34495E><U+24DF></color> dev-perl-Class-Tiny
+  <color:#34495E><U+24DF></color> dev-perl-Crypt-OpenSSL-Bignum
+  <color:#34495E><U+24DF></color> dev-perl-Crypt-OpenSSL-Guess
+  <color:#34495E><U+24DF></color> dev-perl-Crypt-OpenSSL-RSA
+  <color:#34495E><U+24DF></color> dev-perl-Crypt-OpenSSL-Random
+  <color:#34495E><U+24DF></color> dev-perl-CryptX
+  <color:#34495E><U+24DF></color> dev-perl-DBIx-Simple
+  <color:#34495E><U+24DF></color> dev-perl-Data-Dumper-Concise
+  <color:#34495E><U+24DF></color> dev-perl-Data-IEEE754
+  <color:#34495E><U+24DF></color> dev-perl-Data-Printer
+  <color:#34495E><U+24DF></color> dev-perl-Data-Validate-IP
+  <color:#34495E><U+24DF></color> dev-perl-Digest-BubbleBabble
+  <color:#34495E><U+24DF></color> dev-perl-Encode-Detect
+  <color:#34495E><U+24DF></color> dev-perl-GeoIP2
+  <color:#34495E><U+24DF></color> dev-perl-IO-Multiplex
+  <color:#34495E><U+24DF></color> dev-perl-Mail-AuthenticationResults
+  <color:#34495E><U+24DF></color> dev-perl-Mail-DKIM
+  <color:#34495E><U+24DF></color> dev-perl-Mail-DMARC
+  <color:#34495E><U+24DF></color> dev-perl-Mail-SPF
+  <color:#34495E><U+24DF></color> dev-perl-MaxMind-DB-Common
+  <color:#34495E><U+24DF></color> dev-perl-MaxMind-DB-Reader
+  <color:#34495E><U+24DF></color> dev-perl-MooX-StrictConstructor
+  <color:#34495E><U+24DF></color> dev-perl-Net-CIDR-Lite
+  <color:#34495E><U+24DF></color> dev-perl-Net-DNS
+  <color:#34495E><U+24DF></color> dev-perl-Net-DNS-Resolver-Programmable
+  <color:#34495E><U+24DF></color> dev-perl-Net-DNS-SEC
+  <color:#34495E><U+24DF></color> dev-perl-Net-IDN-Encode
+  <color:#34495E><U+24DF></color> dev-perl-Net-IMAP-Simple
+  <color:#34495E><U+24DF></color> dev-perl-Net-IP
+  <color:#34495E><U+24DF></color> dev-perl-Net-LibIDN2
+  <color:#34495E><U+24DF></color> dev-perl-Net-Patricia
+  <color:#34495E><U+24DF></color> dev-perl-Net-SMTPS
+  <color:#34495E><U+24DF></color> dev-perl-Net-Server
+  <color:#34495E><U+24DF></color> dev-perl-NetAddr-IP
+  <color:#34495E><U+24DF></color> dev-perl-Scope-Guard
+  <color:#34495E><U+24DF></color> dev-perl-Test-File-ShareDir
+  <color:#34495E><U+24DF></color> mail-filter-spamassassin
+  <color:#34495E><U+24DF></color> virtual-perl-Socket
+..
+  <color:#9ACD32><U+2756></color> layers-latex
+  <color:#FF7700><U+1F79B></color> libs-perl-email-libs
+}
+entity "sqlcipher" as apps/sqlcipher << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-db-sqlcipher
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "sqlitestudio" as apps/sqlitestudio << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-db-sqlitestudio
 ..
   <color:#9ACD32><U+2756></color> layers-qt
+}
+entity "st" as apps/st << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> x11-terms-st
+  <color:#34495E><U+24DF></color> x11-terms-st-terminfo
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "stress-ng" as apps/stress-ng << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-benchmarks-stress-ng
@@ -1905,44 +2300,10 @@ entity "subtitlecomposer" as apps/subtitlecomposer << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
-entity "sqlcipher" as apps/sqlcipher << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-db-sqlcipher
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
 entity "supercollider" as apps/supercollider << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-supercollider
 ..
   <color:#9ACD32><U+2756></color> layers-qt
-}
-entity "tcsh" as apps/tcsh << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-shells-tcsh
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
-entity "timeshift" as apps/timeshift << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-backup-timeshift
-..
-  <color:#9ACD32><U+2756></color> layers-gnome-common
-}
-entity "tophat" as apps/tophat << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> gnome-extra-tophat
-..
-  <color:#9ACD32><U+2756></color> layers-gnome
-}
-entity "screen" as apps/screen << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-misc-tmux
-..
-  <color:#9ACD32><U+2756></color> layers-system-x
-}
-entity "shortwave" as apps/shortwave << (a,#FF00FF) >> {
-  <color:#9ACD32><U+2756></color> layers-gnome-common
-}
-entity "st" as apps/st << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> x11-terms-st
-  <color:#34495E><U+24DF></color> x11-terms-st-terminfo
-..
-  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "sweeper" as apps/sweeper << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-apps-sweeper
@@ -1954,12 +2315,41 @@ entity "systemdgenie" as apps/systemdgenie << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
 }
+entity "t-prot" as apps/t-prot << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-mail-t-prot
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "task" as apps/task << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-task
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "tcsh" as apps/tcsh << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-shells-tcsh
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "the_silver_searcher" as apps/the_silver_searcher << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-apps-the_silver_searcher
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "timew" as apps/timew << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-timew
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "tophat" as apps/tophat << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gnome-extra-tophat
+..
+  <color:#9ACD32><U+2756></color> layers-gnome
+}
 entity "testdisk" as apps/testdisk << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-admin-testdisk
-  <color:#34495E><U+24DF></color> app-forensics-libewf
   <color:#34495E><U+24DF></color> sys-fs-progsreiserfs
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-qt
 }
 entity "tk" as apps/tk << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-lang-tcl
@@ -2013,10 +2403,11 @@ entity "ufw" as apps/ufw << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-system-x
 }
 entity "ulauncher" as apps/ulauncher << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-misc-ulauncher
-  <color:#34495E><U+24DF></color> dev-python-levenshtein
-  <color:#34495E><U+24DF></color> dev-python-websocket-client
   <color:#34495E><U+24DF></color> dev-cpp-rapidfuzz-cpp
+  <color:#34495E><U+24DF></color> dev-python-levenshtein
+  <color:#34495E><U+24DF></color> dev-python-rapidfuzz
+  <color:#34495E><U+24DF></color> dev-python-websocket-client
+  <color:#34495E><U+24DF></color> net-misc-ulauncher
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
@@ -2049,10 +2440,20 @@ entity "vesktop" as apps/vesktop << (a,#FF00FF) >> {
 entity "video-trimmer" as apps/video-trimmer << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
+entity "vm-curator" as apps/vm-curator << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-emulation-vm-curator
+..
+  <color:#9ACD32><U+2756></color> layers-qemu
+}
 entity "vscodium" as apps/vscodium << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-editors-vscodium
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
+}
+entity "vulkan-tools-cube" as apps/vulkan-tools-cube << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-vulkan-tools
+..
+  <color:#9ACD32><U+2756></color> layers-X
 }
 entity "w_scan" as apps/w_scan << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-tv-w_scan
@@ -2088,20 +2489,32 @@ entity "waypipe" as apps/waypipe << (a,#FF00FF) >> {
 entity "weechat" as apps/weechat << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-irc-weechat
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "wev" as apps/wev << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-wev
+..
+  <color:#9ACD32><U+2756></color> layers-wlroots
 }
 entity "wezterm" as apps/wezterm << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-terms-wezterm
+  <color:#34495E><U+24DF></color> x11-libs-xcb-imdkit
   <color:#34495E><U+24DF></color> x11-themes-xcursor-themes
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#48D1CC><U+24D5></color> fonts-jetbrains-mono
   <color:#48D1CC><U+24D5></color> fonts-roboto
+  <color:#FF7700><U+1F79B></color> libs-libgit2
 }
 entity "wgetpaste" as apps/wgetpaste << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-wgetpaste
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "wimlib" as apps/wimlib << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-arch-wimlib
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "wireshark" as apps/wireshark << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-wireshark
@@ -2109,6 +2522,11 @@ entity "wireshark" as apps/wireshark << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#9ACD32><U+2756></color> layers-gnome-common
   <color:#5DADE2><U+24D4></color> entity-pcap
+}
+entity "wl-clipboard" as apps/wl-clipboard << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-wl-clipboard
+..
+  <color:#9ACD32><U+2756></color> layers-wlroots
 }
 entity "woeusb-ng" as apps/woeusb-ng << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-python-termcolor
@@ -2131,6 +2549,16 @@ entity "xaos" as apps/xaos << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-misc-xaos
 ..
   <color:#9ACD32><U+2756></color> layers-qt
+}
+entity "xclip" as apps/xclip << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> x11-misc-xclip
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "xdg-desktop-portal-wlr" as apps/xdg-desktop-portal-wlr << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-libs-xdg-desktop-portal-wlr
+..
+  <color:#9ACD32><U+2756></color> layers-wlroots
 }
 entity "xli" as apps/xli << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-xli
@@ -2164,6 +2592,11 @@ entity "xsensors" as apps/xsensors << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "xwayland-satellite" as apps/xwayland-satellite << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-xwayland-satellite
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
 entity "xwininfo" as apps/xwininfo << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-apps-xli
 ..
@@ -2175,14 +2608,32 @@ entity "zathura" as apps/zathura << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
-entity "zoom" as apps/zoom << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-qt-qtdiag
-  <color:#34495E><U+24DF></color> net-im-zoom
+entity "zathura-pdf-mupdf" as apps/zathura-pdf-mupdf << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-text-mupdf
+  <color:#34495E><U+24DF></color> app-text-zathura-pdf-mupdf
+  <color:#34495E><U+24DF></color> dev-lang-mujs
+  <color:#34495E><U+24DF></color> dev-libs-gumbo
+..
+  <color:#FF00FF><U+25C9></color> apps-zathura
+}
+entity "zbar" as apps/zbar << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> media-gfx-zbar
 ..
   <color:#9ACD32><U+2756></color> layers-X
 }
+entity "zoitechat" as apps/zoitechat << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-irc-zoitechat
+  <color:#34495E><U+24DF></color> net-misc-publicsuffix-db
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+}
 entity "zsh" as apps/zsh << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-shells-zsh
+..
+  <color:#9ACD32><U+2756></color> layers-system-x
+}
+entity "zsync" as apps/zsync << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> apps-zsync
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
@@ -2274,6 +2725,12 @@ entity "libmikmod" as libs/libmikmod << (l,#FF7700) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-nas
 }
+entity "libsdl3" as libs/libsdl3 << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-libsdl3
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-sndio
+}
 entity "lilv" as libs/lilv << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-lilv
   <color:#34495E><U+24DF></color> dev-libs-serd
@@ -2285,23 +2742,25 @@ entity "lilv" as libs/lilv << (l,#FF7700) >> {
   <color:#FF7700><U+1F79B></color> libs-lv2
 }
 entity "jsonschema" as libs/jsonschema << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> dev-python-jsonschema
-  <color:#34495E><U+24DF></color> dev-python-fqdn
-  <color:#34495E><U+24DF></color> dev-python-jsonpointer
-  <color:#34495E><U+24DF></color> dev-python-rfc3986-validator
-  <color:#34495E><U+24DF></color> dev-python-uri-template
-  <color:#34495E><U+24DF></color> dev-python-strict-rfc3339
   <color:#34495E><U+24DF></color> dev-python-arrow
+  <color:#34495E><U+24DF></color> dev-python-fqdn
   <color:#34495E><U+24DF></color> dev-python-isoduration
-  <color:#34495E><U+24DF></color> dev-python-rfc3339-validator
-  <color:#34495E><U+24DF></color> dev-python-rfc3987
-  <color:#34495E><U+24DF></color> dev-python-pdm-backend
-  <color:#34495E><U+24DF></color> dev-python-rpds-py
-  <color:#34495E><U+24DF></color> dev-python-webcolors
-  <color:#34495E><U+24DF></color> dev-python-referencing
+  <color:#34495E><U+24DF></color> dev-python-jsonpointer
+  <color:#34495E><U+24DF></color> dev-python-jsonschema
   <color:#34495E><U+24DF></color> dev-python-jsonschema-specifications
+  <color:#34495E><U+24DF></color> dev-python-pdm-backend
+  <color:#34495E><U+24DF></color> dev-python-referencing
+  <color:#34495E><U+24DF></color> dev-python-rfc3339-validator
+  <color:#34495E><U+24DF></color> dev-python-rfc3986-validator
+  <color:#34495E><U+24DF></color> dev-python-rfc3987
+  <color:#34495E><U+24DF></color> dev-python-rpds-py
+  <color:#34495E><U+24DF></color> dev-python-strict-rfc3339
+  <color:#34495E><U+24DF></color> dev-python-tzdata
+  <color:#34495E><U+24DF></color> dev-python-uri-template
+  <color:#34495E><U+24DF></color> dev-python-webcolors
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-regex
 }
 entity "pychromecast" as libs/pychromecast << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> dev-python-pychromecast
@@ -2309,12 +2768,6 @@ entity "pychromecast" as libs/pychromecast << (l,#FF7700) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-python-protobuf
-}
-entity "libsdl3" as libs/libsdl3 << (l,#FF7700) >> {
-  <color:#34495E><U+24DF></color> media-libs-libsdl3
-..
-  <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF00FF><U+25C9></color> apps-sndio
 }
 entity "rubberband" as libs/rubberband << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-rubberband
@@ -2328,9 +2781,15 @@ entity "soapysdr" as libs/soapysdr << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> net-wireless-soapyrtlsdr
   <color:#34495E><U+24DF></color> net-wireless-soapyuhd
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#FF7700><U+1F79B></color> libs-rtl-sdr
   <color:#FF7700><U+1F79B></color> libs-uhd
+}
+entity "tasklib" as libs/tasklib << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> dev-python-tasklib
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-task
 }
 entity "tiff-compat" as libs/tiff-compat << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-tiff-compat
@@ -2359,8 +2818,6 @@ entity "abiword" as apps/abiword << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-gnome-common
   <color:#9ACD32><U+2756></color> layers-office-common
   <color:#48D1CC><U+24D5></color> fonts-texcm-ttf
-  <color:#FF7700><U+1F79B></color> libs-asio
-  <color:#FF7700><U+1F79B></color> libs-gtk2
   <color:#FF7700><U+1F79B></color> libs-gtk-spell
   <color:#FF7700><U+1F79B></color> libs-libchamplain
   <color:#FF7700><U+1F79B></color> libs-raptor
@@ -2374,16 +2831,9 @@ entity "amule" as apps/amule << (a,#FF00FF) >> {
 }
 entity "batik" as apps/batik << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-java-batik
-  <color:#34495E><U+24DF></color> dev-java-bcel
   <color:#34495E><U+24DF></color> dev-java-commons-logging
-  <color:#34495E><U+24DF></color> dev-java-jacl
-  <color:#34495E><U+24DF></color> dev-java-javacup
   <color:#34495E><U+24DF></color> dev-java-slf4j-api
-  <color:#34495E><U+24DF></color> dev-java-xalan
-  <color:#34495E><U+24DF></color> dev-java-xalan-serializer
-  <color:#34495E><U+24DF></color> dev-java-xerces
   <color:#34495E><U+24DF></color> dev-java-xml-commons-external
-  <color:#34495E><U+24DF></color> dev-java-xml-commons-resolver
   <color:#34495E><U+24DF></color> dev-java-xmlgraphics-commons
 ..
   <color:#9ACD32><U+2756></color> layers-java
@@ -2400,12 +2850,17 @@ entity "biglybt" as apps/biglybt << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-java
   <color:#FF7700><U+1F79B></color> libs-bcprov
 }
+entity "broot" as apps/broot << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-broot
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-libgit2
+}
 entity "cairo-dock" as apps/cairo-dock << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-misc-cairo-dock
-  <color:#34495E><U+24DF></color> x11-libs-gtkglext
+  <color:#34495E><U+24DF></color> x11-plugins-cairo-dock-plugins
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
-  <color:#FF7700><U+1F79B></color> libs-gtk2
 }
 entity "cava" as apps/cava << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-cava
@@ -2420,6 +2875,13 @@ entity "cdrdao" as apps/cdrdao << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-libao
 }
+entity "cfg-update" as apps/cfg-update << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-portage-cfg-update
+  <color:#34495E><U+24DF></color> x11-misc-sux
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-TermReadKey
+}
 entity "chemtool" as apps/chemtool << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sci-chemistry-chemtool
 ..
@@ -2431,7 +2893,13 @@ entity "chemtool" as apps/chemtool << (a,#FF00FF) >> {
 entity "chezmoi" as apps/chezmoi << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-admin-chezmoi
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "claude-code" as apps/claude-code << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-claude-code
+..
+  <color:#FF00FF><U+25C9></color> apps-ripgrep
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "cpu-x" as apps/cpu-x << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-apps-cpu-x
@@ -2460,18 +2928,11 @@ entity "delve" as apps/delve << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#FF00FF><U+25C9></color> apps-go
 }
-entity "dia" as apps/dia << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-office-dia
-..
-  <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF7700><U+1F79B></color> libs-gtk2
-}
 entity "docker-tools" as apps/docker-tools << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-containers-docker-cli
   <color:#34495E><U+24DF></color> app-containers-docker-compose
-  <color:#34495E><U+24DF></color> app-containers-docker-buildx
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
   null container-docker
 }
 entity "dotnet-sdk-6" as apps/dotnet-sdk-6 << (a,#FF00FF) >> {
@@ -2489,6 +2950,14 @@ entity "dotnet-sdk-8" as apps/dotnet-sdk-8 << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-dotnet-runtime-nugets-8
   <color:#FF7700><U+1F79B></color> libs-lttng-ust
 }
+entity "dotnet-sdk-10" as apps/dotnet-sdk-10 << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-dotnet-dotnet-sdk-bin
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-dotnet-common
+  <color:#FF00FF><U+25C9></color> apps-dotnet-runtime-nugets-10
+  <color:#FF7700><U+1F79B></color> libs-lttng-ust
+}
 entity "duf" as apps/duf << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-fs-duf
 ..
@@ -2499,6 +2968,15 @@ entity "easytag" as apps/easytag << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
   <color:#FF7700><U+1F79B></color> libs-id3lib
+}
+entity "Email-Outlook-Message" as apps/Email-Outlook-Message << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-perl-Email-FolderType
+  <color:#34495E><U+24DF></color> dev-perl-Email-LocalDelivery
+  <color:#34495E><U+24DF></color> dev-perl-Email-Outlook-Message
+  <color:#34495E><U+24DF></color> dev-perl-File-Path-Expand
+  <color:#34495E><U+24DF></color> dev-perl-IO-All
+..
+  <color:#FF7700><U+1F79B></color> libs-perl-email-libs
 }
 entity "eselect-emacs" as apps/eselect-emacs << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-eselect-eselect-emacs
@@ -2529,7 +3007,7 @@ entity "foot" as apps/foot << (a,#FF00FF) >> {
 entity "fooyin" as apps/fooyin << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-fooyin
 ..
-  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#FF7700><U+1F79B></color> libs-kdsingleapplication
   <color:#FF7700><U+1F79B></color> libs-libebur128
 }
@@ -2544,6 +3022,7 @@ entity "ghostty" as apps/ghostty << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> x11-terms-ghostty-terminfo
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-gtk4-layer-shell
   <color:#FF7700><U+1F79B></color> libs-oniguruma
 }
 entity "git-cola" as apps/git-cola << (a,#FF00FF) >> {
@@ -2575,10 +3054,20 @@ entity "gnuchess" as apps/gnuchess << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-system-x
 }
+entity "google-antigravity" as apps/google-antigravity << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-google-antigravity
+..
+  <color:#9ACD32><U+2756></color> layers-X
+}
+entity "google-antigravity-cli" as apps/google-antigravity-cli << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-google-antigravity-cli
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+}
 entity "gopls" as apps/gopls << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-go-gopls
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#FF00FF><U+25C9></color> apps-go
 }
 entity "guvcview" as apps/guvcview << (a,#FF00FF) >> {
@@ -2598,19 +3087,20 @@ entity "handbrake" as apps/handbrake << (a,#FF00FF) >> {
 entity "hardinfo2" as apps/hardinfo2 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-admin-hardinfo2
   <color:#34495E><U+24DF></color> app-benchmark-sysbench
-  <color:#34495E><U+24DF></color> dev-libs-cJSON
   <color:#34495E><U+24DF></color> dev-libs-concurrencykit
   <color:#34495E><U+24DF></color> net-misc-iperf
   <color:#34495E><U+24DF></color> sys-fs-lsscsi
 ..
   <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-flatpak
   <color:#FF00FF><U+25C9></color> apps-luajit
+  <color:#FF7700><U+1F79B></color> libs-cJSON
 }
-entity "hexchat" as apps/hexchat << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-irc-hexchat
+entity "httraqt" as apps/httraqt << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> www-misc-httraqt
 ..
-  <color:#9ACD32><U+2756></color> layers-gnome-common
-  <color:#FF7700><U+1F79B></color> libs-gtk2
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#FF00FF><U+25C9></color> apps-httrack
 }
 entity "libiodbc" as apps/libiodbc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-db-libiodbc
@@ -2646,10 +3136,10 @@ entity "kate" as apps/kate << (a,#FF00FF) >> {
 }
 entity "keepassxc" as apps/keepassxc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-admin-keepassxc
-  <color:#34495E><U+24DF></color> dev-libs-botan
-  <color:#34495E><U+24DF></color> sec-keys-openpgp-keys-botan
+  <color:#34495E><U+24DF></color> dev-libs-zxcvbn
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#FF7700><U+1F79B></color> libs-botan
   <color:#FF7700><U+1F79B></color> libs-zxcvbn-c
 }
 entity "kget" as apps/kget << (a,#FF00FF) >> {
@@ -2666,6 +3156,12 @@ entity "kid3" as apps/kid3 << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-id3lib
   <color:#FF7700><U+1F79B></color> libs-libmp4v2
 }
+entity "krdc" as apps/krdc << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> kde-apps-krdc
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#FF00FF><U+25C9></color> apps-freerdp-server
+}
 entity "krdp" as apps/krdp << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-plasma-krdp
 ..
@@ -2680,6 +3176,7 @@ entity "krename" as apps/krename << (a,#FF00FF) >> {
 }
 entity "ktorrent" as apps/ktorrent << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-p2p-ktorrent
+  <color:#34495E><U+24DF></color> dev-libs-libmaxminddb
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#FF7700><U+1F79B></color> libs-libktorrent
@@ -2709,6 +3206,12 @@ entity "links" as apps/links << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-gpm
 }
+entity "ly" as apps/ly << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> x11-misc-ly
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-brightnessctl
+}
 entity "mage" as apps/mage << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-build-mage
 ..
@@ -2727,6 +3230,13 @@ entity "mangohud" as apps/mangohud << (a,#FF00FF) >> {
   <color:#48D1CC><U+24D5></color> fonts-lato
   null kernel-modules-nvidia-drivers-lts
 }
+entity "marknote" as apps/marknote << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-text-marknote
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#FF7700><U+1F79B></color> libs-analitza
+  <color:#FF7700><U+1F79B></color> libs-kmime
+}
 entity "mc" as apps/mc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-mc
 ..
@@ -2742,6 +3252,27 @@ entity "megaglest" as apps/megaglest << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-libftgl
   <color:#FF7700><U+1F79B></color> libs-libircclient
   <color:#FF7700><U+1F79B></color> libs-wxGTK
+}
+entity "meshcore-cli" as apps/meshcore-cli << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-python-bleak
+  <color:#34495E><U+24DF></color> dev-python-dbus-fast
+  <color:#34495E><U+24DF></color> dev-python-prompt-toolkit
+  <color:#34495E><U+24DF></color> dev-python-pyserial-asyncio-fast
+  <color:#34495E><U+24DF></color> dev-python-pycayennelpp
+  <color:#34495E><U+24DF></color> dev-python-meshcore
+  <color:#34495E><U+24DF></color> dev-python-meshcore-cli
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-wcwidth
+}
+entity "meshy" as apps/meshy << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-python-pyzbar
+  <color:#34495E><U+24DF></color> dev-python-segno
+  <color:#34495E><U+24DF></color> net-wireless-meshy
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-python-msgpack
+  <color:#FF00FF><U+25C9></color> apps-zbar
 }
 entity "milkytracker" as apps/milkytracker << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-milkytracker
@@ -2805,15 +3336,30 @@ entity "net-snmp" as apps/net-snmp << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-net-snmp
   <color:#34495E><U+24DF></color> dev-perl-Authen-NTLM
   <color:#34495E><U+24DF></color> dev-perl-Mail-Sender
-  <color:#34495E><U+24DF></color> dev-perl-TermReadKey
   <color:#34495E><U+24DF></color> virtual-perl-Socket
 ..
   <color:#9ACD32><U+2756></color> layers-perl-libs
+  <color:#FF7700><U+1F79B></color> libs-TermReadKey
+}
+entity "noctalia" as apps/noctalia << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-noctalia
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#FF7700><U+1F79B></color> libs-nlohmann_json
+  <color:#FF7700><U+1F79B></color> libs-sdbus-cpp
+  <color:#FF7700><U+1F79B></color> libs-stb
+  <color:#FF7700><U+1F79B></color> libs-tomlplusplus
+}
+entity "nushell" as apps/nushell << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-shells-nushell
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-libgit2
 }
 entity "nwipe" as apps/nwipe << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-crypt-nwipe
 ..
-  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-libconfig
 }
 entity "nwjs" as apps/nwjs << (a,#FF00FF) >> {
@@ -2823,14 +3369,17 @@ entity "nwjs" as apps/nwjs << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-ffmpeg-chromium
 }
 entity "obs-studio" as apps/obs-studio << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> media-video-obs-studio
   <color:#34495E><U+24DF></color> dev-libs-qr-code-generator
-  <color:#34495E><U+24DF></color> media-libs-libvpl
   <color:#34495E><U+24DF></color> dev-libs-simde
+  <color:#34495E><U+24DF></color> media-libs-libvpl
+  <color:#34495E><U+24DF></color> media-video-obs-studio
+  <color:#34495E><U+24DF></color> net-libs-librist
+  <color:#34495E><U+24DF></color> net-libs-srt
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF00FF><U+25C9></color> apps-luajit
   <color:#FF7700><U+1F79B></color> libs-asio
+  <color:#FF7700><U+1F79B></color> libs-cJSON
   <color:#FF7700><U+1F79B></color> libs-mbedtls
   <color:#FF7700><U+1F79B></color> libs-nlohmann_json
   <color:#FF00FF><U+25C9></color> apps-rnnoise
@@ -2842,11 +3391,6 @@ entity "oh-my-posh" as apps/oh-my-posh << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#48D1CC><U+24D5></color> fonts-fontawesome
-}
-entity "okteta" as apps/okteta << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-editors-okteta
-..
-  <color:#9ACD32><U+2756></color> layers-kde-common
 }
 entity "OpenLinkHub" as apps/OpenLinkHub << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-OpenLinkHub
@@ -2866,6 +3410,7 @@ entity "openrgb" as apps/openrgb << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-openrgb-plugin-skin
   <color:#34495E><U+24DF></color> app-misc-openrgb-plugin-effects
   <color:#34495E><U+24DF></color> app-misc-openrgb-plugin-visualmap
+  <color:#34495E><U+24DF></color> dev-libs-hidapi-hotplug
   <color:#34495E><U+24DF></color> dev-libs-mdns
 ..
   <color:#9ACD32><U+2756></color> layers-qt
@@ -2881,26 +3426,19 @@ entity "opera" as apps/opera << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-ffmpeg-chromium
 }
-entity "oversteer" as apps/oversteer << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> games-util-oversteer
+entity "pass" as apps/pass << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-admin-pass
+  <color:#34495E><U+24DF></color> x11-misc-dmenu
 ..
-  <color:#9ACD32><U+2756></color> layers-sci-libs
-  <color:#FF7700><U+1F79B></color> libs-xsimd
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-xclip
+  <color:#FF00FF><U+25C9></color> apps-tree
 }
 entity "pcem" as apps/pcem << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-emulation-pcem
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
   <color:#FF7700><U+1F79B></color> libs-wxGTK
-}
-entity "pdfarranger" as apps/pdfarranger << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-text-pdfarranger
-  <color:#34495E><U+24DF></color> media-gfx-img2pdf
-  <color:#34495E><U+24DF></color> media-libs-icc-profiles-openicc
-  <color:#34495E><U+24DF></color> dev-python-pikepdf
-..
-  <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF7700><U+1F79B></color> libs-python-deprecated
 }
 entity "pdftk" as apps/pdftk << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-pdftk
@@ -2941,13 +3479,20 @@ entity "plymouth-kcm" as apps/plymouth-kcm << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#FF00FF><U+25C9></color> apps-grub
 }
+entity "poedit" as apps/poedit << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-i18n-poedit
+  <color:#34495E><U+24DF></color> dev-cpp-lucene++
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-gtk-spell
+  <color:#FF7700><U+1F79B></color> libs-wxGTK
+}
 entity "postgresql" as apps/postgresql << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-db-postgresql
   <color:#34495E><U+24DF></color> app-eselect-eselect-postgresql
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#FF7700><U+1F79B></color> libs-ossp-uuid
-  <color:#FF00FF><U+25C9></color> apps-numactl
   <color:#5DADE2><U+24D4></color> entity-postgres
 }
 entity "powerpanel" as apps/powerpanel << (a,#FF00FF) >> {
@@ -3009,11 +3554,26 @@ entity "qutebrowser" as apps/qutebrowser << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-colorama
   <color:#FF7700><U+1F79B></color> libs-chrome-binary-plugins
 }
+entity "regexxer" as apps/regexxer << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-util-regexxer
+  <color:#34495E><U+24DF></color> dev-cpp-gtksourceviewmm
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-gtksourceview
+}
 entity "remmina" as apps/remmina << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-misc-remmina
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
   <color:#9ACD32><U+2756></color> layers-qemu
+}
+entity "retext" as apps/retext << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-retext
+  <color:#34495E><U+24DF></color> dev-python-markups
+  <color:#34495E><U+24DF></color> dev-python-python-markdown-math
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#FF7700><U+1F79B></color> libs-markdown
 }
 entity "rssguard" as apps/rssguard << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-news-rssguard
@@ -3021,17 +3581,17 @@ entity "rssguard" as apps/rssguard << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF00FF><U+25C9></color> apps-go
 }
-entity "rust-bin" as apps/rust-bin << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-eselect-eselect-rust
-  <color:#34495E><U+24DF></color> dev-lang-rust
-  <color:#34495E><U+24DF></color> dev-util-rustup
+entity "snapper-gui" as apps/snapper-gui << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-backup-snapper
+  <color:#34495E><U+24DF></color> app-backup-snapper-gui
 ..
-  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-gtksourceview
 }
 entity "starship" as apps/starship << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-shells-starship
 ..
-
+  <color:#9ACD32><U+2756></color> layers-sys-fs
 }
 entity "schismtracker" as apps/schismtracker << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-schismtracker
@@ -3085,6 +3645,12 @@ entity "soundconverter" as apps/soundconverter << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
 }
+entity "spotify-player" as apps/spotify-player << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> media-sound-spotify-player
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-libsixel
+}
 entity "strawberry" as apps/strawberry << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-strawberry
   <color:#34495E><U+24DF></color> dev-cpp-sparsehash
@@ -3094,15 +3660,20 @@ entity "strawberry" as apps/strawberry << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-libebur128
   <color:#FF7700><U+1F79B></color> libs-libgpod
 }
-entity "tesseract" as apps/tesseract << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-text-tesseract
-  <color:#34495E><U+24DF></color> app-text-tessdata_best
+entity "systemd-pilot" as apps/systemd-pilot << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-python-jaraco-classes
+  <color:#34495E><U+24DF></color> dev-python-keyring
+  <color:#34495E><U+24DF></color> dev-python-paramiko
+  <color:#34495E><U+24DF></color> dev-python-pynacl
+  <color:#34495E><U+24DF></color> dev-python-secretstorage
+  <color:#34495E><U+24DF></color> sys-apps-systemd-pilot
 ..
-  <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF7700><U+1F79B></color> libs-leptonica
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+  <color:#FF7700><U+1F79B></color> libs-jeepney
 }
 entity "tigervnc" as apps/tigervnc << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-misc-tigervnc
+  <color:#34495E><U+24DF></color> net-misc-tigervnc-xorg-module
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-fltk
@@ -3112,7 +3683,7 @@ entity "tor" as apps/tor << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> acct-user-tor
   <color:#34495E><U+24DF></color> net-vpn-tor
 ..
-  <color:#9ACD32><U+2756></color> layers-system-x
+  <color:#9ACD32><U+2756></color> layers-sys-fs
   <color:#5DADE2><U+24D4></color> entity-tor
   <color:#FF7700><U+1F79B></color> libs-sgml-common
 }
@@ -3156,22 +3727,27 @@ entity "vkeybd" as apps/vkeybd << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-tk
   <color:#FF00FF><U+25C9></color> apps-lash
 }
+entity "w3m" as apps/w3m << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> www-client-w3m
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-compface
+  <color:#FF7700><U+1F79B></color> libs-gpm
+}
 entity "warzone2100" as apps/warzone2100 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-strategy-warzone2100
   <color:#34495E><U+24DF></color> games-util-basis_universal
 ..
   <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-libsdl3
   <color:#FF7700><U+1F79B></color> libs-physfs
 }
 entity "waydroid-gapps" as apps/waydroid-gapps << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-containers-waydroid
   <color:#34495E><U+24DF></color> app-containers-waydroid-images
-  <color:#34495E><U+24DF></color> dev-python-pyclip
   <color:#34495E><U+24DF></color> dev-python-gbinder
   <color:#34495E><U+24DF></color> dev-libs-libglibutil
   <color:#34495E><U+24DF></color> dev-libs-gbinder
-  <color:#34495E><U+24DF></color> gui-apps-wl-clipboard
-  <color:#34495E><U+24DF></color> x11-misc-xclip
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF00FF><U+25C9></color> apps-lxc
@@ -3179,12 +3755,9 @@ entity "waydroid-gapps" as apps/waydroid-gapps << (a,#FF00FF) >> {
 entity "waydroid-vanilla" as apps/waydroid-vanilla << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-containers-waydroid
   <color:#34495E><U+24DF></color> app-containers-waydroid-images
-  <color:#34495E><U+24DF></color> dev-python-pyclip
   <color:#34495E><U+24DF></color> dev-python-gbinder
   <color:#34495E><U+24DF></color> dev-libs-libglibutil
   <color:#34495E><U+24DF></color> dev-libs-gbinder
-  <color:#34495E><U+24DF></color> gui-apps-wl-clipboard
-  <color:#34495E><U+24DF></color> x11-misc-xclip
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF00FF><U+25C9></color> apps-lxc
@@ -3204,17 +3777,36 @@ entity "wine-staging" as apps/wine-staging << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-perl-libs
   <color:#5DADE2><U+24D4></color> entity-rtkit
 }
+entity "waynergy" as apps/waynergy << (a,#FF00FF) >> {
+  <color:#9ACD32><U+2756></color> layers-wlroots
+  <color:#FF00FF><U+25C9></color> apps-wl-clipboard
+  <color:#FF7700><U+1F79B></color> libs-libretls
+}
 entity "wxhexeditor" as apps/wxhexeditor << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-editors-wxhexeditor
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
-  <color:#FF7700><U+1F79B></color> libs-wxGTK
   <color:#FF7700><U+1F79B></color> libs-mhash
+  <color:#FF7700><U+1F79B></color> libs-udis86
+  <color:#FF7700><U+1F79B></color> libs-wxGTK
 }
 entity "yamllint" as apps/yamllint << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-util-yamllint
 ..
   <color:#9ACD32><U+2756></color> layers-sys-fs
+}
+entity "zoom" as apps/zoom << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-im-zoom
+  <color:#34495E><U+24DF></color> net-wireless-iw
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#FF7700><U+1F79B></color> libs-quazip
+}
+entity "zsnes" as apps/zsnes << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-emulation-zsnes
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-libsdl3
 }
 entity "indilib" as libs/indilib << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> sci-libs-indilib
@@ -3323,20 +3915,20 @@ entity "cairo-clock" as apps/cairo-clock << (a,#FF00FF) >> {
 entity "calibre" as apps/calibre << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-calibre
   <color:#34495E><U+24DF></color> dev-python-apsw
+  <color:#34495E><U+24DF></color> dev-python-deprecated
   <color:#34495E><U+24DF></color> dev-python-dnspython
   <color:#34495E><U+24DF></color> dev-python-html2text
   <color:#34495E><U+24DF></color> dev-python-html5-parser
   <color:#34495E><U+24DF></color> dev-python-jaconv
-  <color:#34495E><U+24DF></color> dev-python-jeepney
   <color:#34495E><U+24DF></color> dev-python-lxml-html-clean
-  <color:#34495E><U+24DF></color> dev-python-markdown
   <color:#34495E><U+24DF></color> dev-python-mechanize
   <color:#34495E><U+24DF></color> dev-python-netifaces
-  <color:#34495E><U+24DF></color> media-gfx-optipng
-  <color:#34495E><U+24DF></color> dev-python-pykakasi
   <color:#34495E><U+24DF></color> dev-python-pychm
+  <color:#34495E><U+24DF></color> dev-python-pykakasi
   <color:#34495E><U+24DF></color> dev-python-unrardll
+  <color:#34495E><U+24DF></color> dev-python-wrapt
   <color:#34495E><U+24DF></color> dev-python-xxhash
+  <color:#34495E><U+24DF></color> media-gfx-optipng
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF00FF><U+25C9></color> apps-usbmuxd
@@ -3345,10 +3937,11 @@ entity "calibre" as apps/calibre << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-css-parser
   <color:#FF7700><U+1F79B></color> libs-feedparser
   <color:#FF7700><U+1F79B></color> libs-fonttools
+  <color:#FF7700><U+1F79B></color> libs-jeepney
+  <color:#FF7700><U+1F79B></color> libs-markdown
   <color:#FF7700><U+1F79B></color> libs-mathjax
   <color:#FF7700><U+1F79B></color> libs-python-msgpack
   <color:#FF7700><U+1F79B></color> libs-regex
-  <color:#FF7700><U+1F79B></color> libs-python-deprecated
 }
 entity "cantor" as apps/cantor << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> kde-apps-cantor
@@ -3414,18 +4007,18 @@ entity "fastfetch" as apps/fastfetch << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-misc-fastfetch
 ..
   <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF00FF><U+25C9></color> apps-yyjson
+  <color:#FF7700><U+1F79B></color> libs-yyjson
   <color:#FF00FF><U+25C9></color> apps-chafa
   <color:#FF00FF><U+25C9></color> apps-ddcutil
 }
 entity "feather" as apps/feather << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-libs-polyseed
-  <color:#34495E><U+24DF></color> media-gfx-zbar
   <color:#34495E><U+24DF></color> net-p2p-feather
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF7700><U+1F79B></color> libs-czmq
   <color:#FF00FF><U+25C9></color> apps-tor
+  <color:#FF00FF><U+25C9></color> apps-zbar
 }
 entity "fluidsynth" as apps/fluidsynth << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-fluidsynth
@@ -3436,9 +4029,10 @@ entity "fluidsynth" as apps/fluidsynth << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-cmt-plugins
 }
 entity "fop" as apps/fop << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-java-fop
   <color:#34495E><U+24DF></color> dev-java-bcpkix
+  <color:#34495E><U+24DF></color> dev-java-bcutil
   <color:#34495E><U+24DF></color> dev-java-fontbox
+  <color:#34495E><U+24DF></color> dev-java-fop
   <color:#34495E><U+24DF></color> dev-java-pdfbox
   <color:#34495E><U+24DF></color> dev-java-qdox
   <color:#34495E><U+24DF></color> dev-java-sun-jai-bin
@@ -3471,7 +4065,7 @@ entity "gnome-nettool" as apps/gnome-nettool << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-gnome-nettool
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
-  <color:#FF00FF><U+25C9></color> apps-bind-tools
+  <color:#FF00FF><U+25C9></color> apps-bind
   <color:#FF00FF><U+25C9></color> apps-netkit-fingerd
   <color:#FF00FF><U+25C9></color> apps-nmap
 }
@@ -3496,11 +4090,16 @@ entity "gnuradio" as apps/gnuradio << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-volk
 }
 entity "goverlay" as apps/goverlay << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> dev-libs-qt6pas
   <color:#34495E><U+24DF></color> games-util-goverlay
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF00FF><U+25C9></color> apps-mangohud
+}
+entity "helix" as apps/helix << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-helix
+..
+  <color:#FF00FF><U+25C9></color> apps-luajit
+  <color:#FF7700><U+1F79B></color> libs-libutf8proc
 }
 entity "helm-synthesizer" as apps/helm-synthesizer << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-helm
@@ -3512,7 +4111,7 @@ entity "hplip" as apps/hplip << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-print-hplip
   <color:#34495E><U+24DF></color> net-print-hplip-plugin
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF7700><U+1F79B></color> libs-reportlab
   <color:#FF00FF><U+25C9></color> apps-net-snmp
 }
@@ -3523,12 +4122,6 @@ entity "k3b" as apps/k3b << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-dvd-rw-tools
   <color:#FF00FF><U+25C9></color> apps-cdrdao
   <color:#FF00FF><U+25C9></color> apps-vcdimager
-}
-entity "kalarm" as apps/kalarm << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> kde-apps-kalarm
-..
-  <color:#9ACD32><U+2756></color> layers-kde-pim
-  <color:#FF00FF><U+25C9></color> apps-mpv
 }
 entity "kdegames" as apps/kdegames << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-games-freecell-solver
@@ -3616,7 +4209,6 @@ entity "libreoffice" as apps/libreoffice << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-libs-libixion
   <color:#34495E><U+24DF></color> dev-libs-xmlsec
   <color:#34495E><U+24DF></color> games-engines-box2d
-  <color:#34495E><U+24DF></color> media-libs-zxing-cpp
   <color:#34495E><U+24DF></color> sci-mathematics-lpsolve
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
@@ -3668,16 +4260,16 @@ entity "mediainfo-gui" as apps/mediainfo-gui << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-wxGTK
   <color:#FF00FF><U+25C9></color> apps-mediainfo
 }
-entity "megasync" as apps/megasync << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-misc-megasync
+entity "meshtasticd" as apps/meshtasticd << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-wireless-meshtasticd
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
-  <color:#FF7700><U+1F79B></color> libs-freeimage
-  <color:#FF7700><U+1F79B></color> libs-libmediainfo
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-i2c-tools
+  <color:#FF7700><U+1F79B></color> libs-libgpiod
 }
 entity "mixxx" as apps/mixxx << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-mixxx
-  <color:#34495E><U+24DF></color> media-plugins-gst-plugins-taglib
+  <color:#34495E><U+24DF></color> dev-cpp-gtest
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF7700><U+1F79B></color> libs-libebur128
@@ -3686,20 +4278,17 @@ entity "mixxx" as apps/mixxx << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-rubberband
 }
 entity "nagios" as apps/nagios << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-analyzer-nagios
-  <color:#34495E><U+24DF></color> net-analyzer-nagios-core
-  <color:#34495E><U+24DF></color> net-analyzer-nagios-plugins
-  <color:#34495E><U+24DF></color> net-analyzer-nagios-plugin-check_lm_sensors
-  <color:#34495E><U+24DF></color> dev-perl-Monitoring-Plugin
-  <color:#34495E><U+24DF></color> dev-perl-Net-SNMP
   <color:#34495E><U+24DF></color> dev-perl-Crypt-DES
   <color:#34495E><U+24DF></color> dev-perl-Crypt-Rijndael
-  <color:#34495E><U+24DF></color> dev-perl-Digest-SHA1
-  <color:#34495E><U+24DF></color> net-dialup-freeradius-client
-  <color:#34495E><U+24DF></color> virtual-perl-Digest
+  <color:#34495E><U+24DF></color> dev-perl-Monitoring-Plugin
+  <color:#34495E><U+24DF></color> dev-perl-Net-SNMP
+  <color:#34495E><U+24DF></color> net-analyzer-nagios
+  <color:#34495E><U+24DF></color> net-analyzer-nagios-core
+  <color:#34495E><U+24DF></color> net-analyzer-nagios-plugin-check_lm_sensors
+  <color:#34495E><U+24DF></color> net-analyzer-nagios-plugins
 ..
   <color:#9ACD32><U+2756></color> layers-perl-libs
-  <color:#FF00FF><U+25C9></color> apps-bind-tools
+  <color:#FF00FF><U+25C9></color> apps-bind
   <color:#FF00FF><U+25C9></color> apps-fping
   <color:#FF00FF><U+25C9></color> apps-net-snmp
   <color:#5DADE2><U+24D4></color> entity-nagios
@@ -3723,8 +4312,15 @@ entity "nmapsi" as apps/nmapsi << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-analyzer-nmapsi
 ..
   <color:#9ACD32><U+2756></color> layers-qt
-  <color:#FF00FF><U+25C9></color> apps-bind-tools
+  <color:#FF00FF><U+25C9></color> apps-bind
   <color:#FF00FF><U+25C9></color> apps-nmap
+}
+entity "noctalia-greeter" as apps/noctalia-greeter << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> gui-apps-noctalia-greeter
+..
+  <color:#9ACD32><U+2756></color> layers-wlroots
+  <color:#FF00FF><U+25C9></color> apps-noctalia
+  <color:#FF7700><U+1F79B></color> libs-stb
 }
 entity "nordvpn" as apps/nordvpn << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
@@ -3746,6 +4342,14 @@ entity "popcorntime" as apps/popcorntime << (a,#FF00FF) >> {
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF00FF><U+25C9></color> apps-nwjs
+}
+entity "pwsh" as apps/pwsh << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-eselect-eselect-pwsh
+  <color:#34495E><U+24DF></color> app-shells-pwsh
+  <color:#34495E><U+24DF></color> dev-libs-libpsl-native
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF00FF><U+25C9></color> apps-dotnet-sdk-10
 }
 entity "q4wine" as apps/q4wine << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-emulation-q4wine
@@ -3803,13 +4407,6 @@ entity "scribus" as apps/scribus << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-podofo
   <color:#FF7700><U+1F79B></color> libs-libvisio
 }
-entity "skanpage" as apps/skanpage << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> media-gfx-skanpage
-  <color:#34495E><U+24DF></color> media-libs-kquickimageeditor
-..
-  <color:#9ACD32><U+2756></color> layers-kde-common
-  <color:#FF00FF><U+25C9></color> apps-tesseract
-}
 entity "sqlitebrowser" as apps/sqlitebrowser << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-db-sqlitebrowser
   <color:#34495E><U+24DF></color> dev-libs-qcustomplot
@@ -3826,6 +4423,16 @@ entity "terminatorx" as apps/terminatorx << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-ladspa-sdk
   <color:#FF7700><U+1F79B></color> libs-liblrdf
   <color:#FF7700><U+1F79B></color> libs-cmt-plugins
+}
+entity "timeshift" as apps/timeshift << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-backup-timeshift
+..
+  <color:#9ACD32><U+2756></color> layers-gnome-common
+}
+entity "toilet" as apps/toilet << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-toilet
+..
+  <color:#FF7700><U+1F79B></color> libs-libcaca
 }
 entity "timidity" as apps/timidity << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-timidity++
@@ -3850,11 +4457,14 @@ entity "tokodon" as apps/tokodon << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-luajit
   <color:#FF00FF><U+25C9></color> apps-mpv
 }
-entity "x2goclient" as apps/x2goclient << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-misc-x2goclient
+entity "vit" as apps/vit << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-vit
+  <color:#34495E><U+24DF></color> dev-python-urwid
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
-  <color:#FF00FF><U+25C9></color> apps-nx
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-tasklib
+  <color:#FF7700><U+1F79B></color> libs-typing-extensions
+  <color:#FF7700><U+1F79B></color> libs-wcwidth
 }
 entity "x2goserver" as apps/x2goserver << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-misc-x2goserver
@@ -3872,15 +4482,15 @@ entity "xemacs" as apps/xemacs << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-xemacs-fsf-compat
   <color:#34495E><U+24DF></color> app-xemacs-mule-base
   <color:#34495E><U+24DF></color> app-xemacs-apel
-  <color:#34495E><U+24DF></color> media-libs-compface
   <color:#34495E><U+24DF></color> x11-libs-neXtaw
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF00FF><U+25C9></color> apps-eselect-emacs
-  <color:#FF7700><U+1F79B></color> libs-nas
+  <color:#FF7700><U+1F79B></color> libs-compface
   <color:#FF7700><U+1F79B></color> libs-gpm
   <color:#FF7700><U+1F79B></color> libs-libXaw3d
   <color:#FF7700><U+1F79B></color> libs-motif
+  <color:#FF7700><U+1F79B></color> libs-nas
 }
 entity "xmms2" as apps/xmms2 << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-xmms2
@@ -3895,13 +4505,19 @@ entity "xmms2" as apps/xmms2 << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-mac
 }
 entity "xscreensaver" as apps/xscreensaver << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> gui-apps-grim
   <color:#34495E><U+24DF></color> x11-apps-appres
   <color:#34495E><U+24DF></color> x11-misc-xscreensaver
 ..
   <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-grim
   <color:#FF00FF><U+25C9></color> apps-xwininfo
   <color:#FF7700><U+1F79B></color> libs-motif
+}
+entity "yazi" as apps/yazi << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-misc-yazi
+..
+  <color:#9ACD32><U+2756></color> layers-sys-fs
+  <color:#FF7700><U+1F79B></color> libs-oniguruma
 }
 entity "yoshimi" as apps/yoshimi << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-yoshimi
@@ -3941,7 +4557,7 @@ entity "sdl" as libs/sdl << (l,#FF7700) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-libmikmod
   <color:#FF7700><U+1F79B></color> libs-smpeg
-  <color:#FF00FF><U+25C9></color> apps-timidity
+  <color:#FF00FF><U+25C9></color> apps-fluidsynth
 }
 entity "sdl2" as libs/sdl2 << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-sdl2-gfx
@@ -3951,7 +4567,19 @@ entity "sdl2" as libs/sdl2 << (l,#FF7700) >> {
   <color:#34495E><U+24DF></color> media-libs-sdl2-ttf
 ..
   <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF00FF><U+25C9></color> apps-timidity
+  <color:#FF00FF><U+25C9></color> apps-fluidsynth
+}
+entity "86Box" as apps/86Box << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-emulation-faudio
+  <color:#34495E><U+24DF></color> app-emulation-86Box
+  <color:#34495E><U+24DF></color> dev-libs-libserialport
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#9ACD32><U+2756></color> layers-qemu
+  <color:#FF00FF><U+25C9></color> apps-fluidsynth
+  <color:#FF7700><U+1F79B></color> libs-libsdl3
+  <color:#FF7700><U+1F79B></color> libs-munt-mt32emu
+  <color:#FF7700><U+1F79B></color> libs-rtmidi
 }
 entity "antimicrox" as apps/antimicrox << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-util-antimicrox
@@ -3959,11 +4587,17 @@ entity "antimicrox" as apps/antimicrox << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF7700><U+1F79B></color> libs-sdl2
 }
+entity "asusctl" as apps/asusctl << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> sys-power-asusctl
+  <color:#34495E><U+24DF></color> sys-power-acpi_call
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-sdl2
+}
 entity "audacious" as apps/audacious << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-audacious
   <color:#34495E><U+24DF></color> media-plugins-audacious-plugins
   <color:#34495E><U+24DF></color> media-libs-ampache_browser
-  <color:#34495E><U+24DF></color> media-libs-bio2jack
   <color:#34495E><U+24DF></color> media-libs-libopenmpt
   <color:#34495E><U+24DF></color> virtual-freedesktop-icon-theme
 ..
@@ -4010,11 +4644,6 @@ entity "gcdemu" as apps/gcdemu << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-cdr-gcdemu
 ..
   <color:#FF00FF><U+25C9></color> apps-cdemu
-}
-entity "goneovim" as apps/goneovim << (a,#FF00FF) >> {
-  <color:#9ACD32><U+2756></color> layers-X
-  <color:#FF00FF><U+25C9></color> apps-neovim
-  <color:#FF7700><U+1F79B></color> libs-tiff-compat
 }
 entity "gradience" as apps/gradience << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> gui-apps-gradience
@@ -4095,10 +4724,22 @@ entity "moc" as apps/moc << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-sndio
   <color:#FF00FF><U+25C9></color> apps-timidity
 }
+entity "neovide" as apps/neovide << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> app-editors-neovide
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF00FF><U+25C9></color> apps-neovim
+}
 entity "nomacs" as apps/nomacs << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-nomacs
 ..
   <color:#9ACD32><U+2756></color> layers-qt
+}
+entity "notmuch" as apps/notmuch << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> net-mail-notmuch
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#9ACD32><U+2756></color> layers-gnome-common
 }
 entity "octave" as apps/octave << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sci-mathematics-octave
@@ -4139,17 +4780,17 @@ entity "pidgin" as apps/pidgin << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-gst-plugins-v4l2
   <color:#FF7700><U+1F79B></color> libs-gtk-spell
 }
+entity "ppsspp" as apps/ppsspp << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-emulation-ppsspp
+..
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-sdl2
+}
 entity "qsynth" as apps/qsynth << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-qsynth
 ..
   <color:#9ACD32><U+2756></color> layers-qt
   <color:#FF00FF><U+25C9></color> apps-fluidsynth
-}
-entity "RcloneBrowser" as apps/RcloneBrowser << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> net-misc-RcloneBrowser
-..
-  <color:#9ACD32><U+2756></color> layers-qt
-  <color:#FF00FF><U+25C9></color> apps-rclone
 }
 entity "sauerbraten" as apps/sauerbraten << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-fps-sauerbraten
@@ -4169,22 +4810,17 @@ entity "stellarium" as apps/stellarium << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-qxlsx
   <color:#FF7700><U+1F79B></color> libs-tbb
 }
-entity "86Box" as apps/86Box << (a,#FF00FF) >> {
-  <color:#34495E><U+24DF></color> app-emulation-faudio
-  <color:#34495E><U+24DF></color> app-emulation-86Box
-  <color:#34495E><U+24DF></color> dev-libs-libserialport
+entity "wesnoth" as apps/wesnoth << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> games-strategy-wesnoth
 ..
-  <color:#9ACD32><U+2756></color> layers-qt
-  <color:#9ACD32><U+2756></color> layers-qemu
-  <color:#FF00FF><U+25C9></color> apps-fluidsynth
-  <color:#FF7700><U+1F79B></color> libs-libsdl3
-  <color:#FF7700><U+1F79B></color> libs-munt-mt32emu
-  <color:#FF7700><U+1F79B></color> libs-rtmidi
+  <color:#5DADE2><U+24D4></color> entity-wesnoth
+  <color:#9ACD32><U+2756></color> layers-X
+  <color:#FF7700><U+1F79B></color> libs-sdl2
 }
 entity "mlt" as libs/mlt << (l,#FF7700) >> {
+  <color:#34495E><U+24DF></color> media-libs-gavl
   <color:#34495E><U+24DF></color> media-libs-mlt
   <color:#34495E><U+24DF></color> media-plugins-frei0r-plugins
-  <color:#34495E><U+24DF></color> media-libs-gavl
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#FF7700><U+1F79B></color> libs-ladspa-sdk
@@ -4244,6 +4880,16 @@ entity "gqrx" as apps/gqrx << (a,#FF00FF) >> {
   <color:#FF00FF><U+25C9></color> apps-gnuradio
   <color:#FF7700><U+1F79B></color> libs-rtl-sdr
 }
+entity "neomutt" as apps/neomutt << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> mail-client-neomutt
+  <color:#34495E><U+24DF></color> dev-db-kyotocabinet
+  <color:#34495E><U+24DF></color> dev-db-qdbm
+  <color:#34495E><U+24DF></color> dev-db-tokyocabinet
+..
+  <color:#FF00FF><U+25C9></color> apps-notmuch
+  <color:#FF7700><U+1F79B></color> libs-qgpgme
+  <color:#FF00FF><U+25C9></color> apps-tk
+}
 entity "sdrpp" as apps/sdrpp << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> net-wireless-sdrpp
 ..
@@ -4281,16 +4927,16 @@ entity "neverball" as apps/neverball << (a,#FF00FF) >> {
 }
 entity "nut" as apps/nut << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> sys-power-nut
-  <color:#34495E><U+24DF></color> dev-libs-libgpiod
   <color:#34495E><U+24DF></color> dev-libs-libmodbus
   <color:#34495E><U+24DF></color> sys-libs-freeipmi
 ..
   <color:#9ACD32><U+2756></color> layers-X
-  <color:#5DADE2><U+24D4></color> entity-uucp
   <color:#5DADE2><U+24D4></color> entity-nut
+  <color:#5DADE2><U+24D4></color> entity-uucp
   <color:#FF00FF><U+25C9></color> apps-i2c-tools
   <color:#FF00FF><U+25C9></color> apps-nagios
   <color:#FF00FF><U+25C9></color> apps-net-snmp
+  <color:#FF7700><U+1F79B></color> libs-libgpiod
 }
 entity "warmux" as apps/warmux << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-strategy-warmux
@@ -4343,11 +4989,10 @@ entity "deluge" as apps/deluge << (a,#FF00FF) >> {
   <color:#9ACD32><U+2756></color> layers-X
   <color:#5DADE2><U+24D4></color> entity-deluge
   <color:#FF7700><U+1F79B></color> libs-twisted
-  <color:#FF7700><U+1F79B></color> libs-pygame
+  <color:#FF7700><U+1F79B></color> libs-pkg-resources
 }
 entity "doxygen" as apps/doxygen << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> app-text-doxygen
-  <color:#34495E><U+24DF></color> dev-libs-xapian
 ..
   <color:#9ACD32><U+2756></color> layers-kde-common
   <color:#D4AC0D><U+24D3></color> development-gcc
@@ -4367,7 +5012,6 @@ entity "gimp" as apps/gimp << (a,#FF00FF) >> {
 entity "logitech-linux-rpm-led" as apps/logitech-linux-rpm-led << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> games-util-logitech-linux-rpm-led
   <color:#34495E><U+24DF></color> dev-python-hid
-  <color:#34495E><U+24DF></color> dev-python-pgi
 ..
   <color:#9ACD32><U+2756></color> layers-X
   <color:#FF7700><U+1F79B></color> libs-hidapi
@@ -4375,6 +5019,7 @@ entity "logitech-linux-rpm-led" as apps/logitech-linux-rpm-led << (a,#FF00FF) >>
 entity "lyx" as apps/lyx << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-fonts-culmus
   <color:#34495E><U+24DF></color> dev-tex-culmus-latex
+  <color:#34495E><U+24DF></color> app-office-lyx
   <color:#34495E><U+24DF></color> app-text-unrtf
   <color:#34495E><U+24DF></color> dev-tex-latex2rtf
 ..
@@ -4389,8 +5034,7 @@ entity "lyx" as apps/lyx << (a,#FF00FF) >> {
 entity "museseq" as apps/museseq << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-sound-museseq
 ..
-  <color:#9ACD32><U+2756></color> layers-qt
-  <color:#9ACD32><U+2756></color> layers-kde-kf5
+  <color:#9ACD32><U+2756></color> layers-qt5
   <color:#FF00FF><U+25C9></color> apps-fluidsynth
   <color:#FF00FF><U+25C9></color> apps-lash
   <color:#FF7700><U+1F79B></color> libs-dssi
@@ -4400,6 +5044,18 @@ entity "museseq" as apps/museseq << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-lilv
   <color:#FF7700><U+1F79B></color> libs-rtaudio
   <color:#FF7700><U+1F79B></color> libs-rubberband
+}
+entity "mutt-wizard" as apps/mutt-wizard << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> mail-client-mutt-wizard
+..
+  <color:#9ACD32><U+2756></color> layers-qt
+  <color:#FF00FF><U+25C9></color> apps-pass
+  <color:#FF00FF><U+25C9></color> apps-neomutt
+  <color:#FF00FF><U+25C9></color> apps-msmtp
+  <color:#FF00FF><U+25C9></color> apps-isync
+  <color:#FF00FF><U+25C9></color> apps-abook
+  <color:#FF00FF><U+25C9></color> apps-lynx
+  <color:#FF00FF><U+25C9></color> apps-notmuch
 }
 entity "mypaint" as apps/mypaint << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> media-gfx-mypaint
@@ -4464,18 +5120,40 @@ entity "ardour" as apps/ardour << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-lilv
   <color:#FF7700><U+1F79B></color> libs-rubberband
 }
+entity "easyeffects" as apps/easyeffects << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> media-libs-libmysofa
+  <color:#34495E><U+24DF></color> media-libs-lsp-plugins
+  <color:#34495E><U+24DF></color> media-libs-zita-convolver
+  <color:#34495E><U+24DF></color> media-plugins-mda-lv2
+  <color:#34495E><U+24DF></color> media-plugins-zam-plugins
+  <color:#34495E><U+24DF></color> media-sound-deep-filter
+  <color:#34495E><U+24DF></color> media-sound-easyeffects
+..
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#FF7700><U+1F79B></color> libs-nlohmann_json
+  <color:#FF7700><U+1F79B></color> libs-tbb
+  <color:#FF7700><U+1F79B></color> libs-ladspa-sdk
+  <color:#FF7700><U+1F79B></color> libs-libbs2b
+  <color:#FF7700><U+1F79B></color> libs-libebur128
+  <color:#FF7700><U+1F79B></color> libs-liblo
+  <color:#FF7700><U+1F79B></color> libs-libsoundtouch
+  <color:#FF7700><U+1F79B></color> libs-lilv
+  <color:#FF00FF><U+25C9></color> apps-rnnoise
+  <color:#FF00FF><U+25C9></color> apps-calf
+}
 entity "krita" as apps/krita << (a,#FF00FF) >> {
   <color:#34495E><U+24DF></color> dev-libs-immer
   <color:#34495E><U+24DF></color> dev-libs-lager
-  <color:#34495E><U+24DF></color> dev-libs-quazip
   <color:#34495E><U+24DF></color> dev-libs-zug
-  <color:#34495E><U+24DF></color> kde-apps-libkdcraw
   <color:#34495E><U+24DF></color> media-gfx-krita
 ..
-  <color:#9ACD32><U+2756></color> layers-kde-apps-minimal
+  <color:#9ACD32><U+2756></color> layers-kde-common
+  <color:#9ACD32><U+2756></color> layers-sci-libs
+  <color:#FF7700><U+1F79B></color> libs-babl-gegl
   <color:#FF7700><U+1F79B></color> libs-libmypaint
   <color:#FF7700><U+1F79B></color> libs-mlt
   <color:#FF7700><U+1F79B></color> libs-ocio-oiio
+  <color:#FF7700><U+1F79B></color> libs-quazip
   <color:#FF7700><U+1F79B></color> libs-xsimd
 }
 entity "qtractor" as apps/qtractor << (a,#FF00FF) >> {
@@ -4504,6 +5182,8 @@ entity "xsane" as apps/xsane << (a,#FF00FF) >> {
   <color:#FF7700><U+1F79B></color> libs-gtk2
 }
 entity "displaycal-py3" as apps/displaycal-py3 << (a,#FF00FF) >> {
+  <color:#34495E><U+24DF></color> dev-python-defusedxml
+  <color:#34495E><U+24DF></color> dev-python-pyglet
   <color:#34495E><U+24DF></color> media-gfx-displaycal-py3
 ..
   <color:#9ACD32><U+2756></color> layers-gnome-common
@@ -4544,12 +5224,13 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "fonts/jetbrains-mono" --u--> "layers/X"
 "fonts/lato" --u--> "layers/X"
 "fonts/metric-fonts" --u--> "layers/X"
-"fonts/noto-cjk" --u--> "layers/X"
+"fonts/montserrat" --u--> "layers/X"
 "fonts/noto-extra" --u--> "layers/X"
 "fonts/roboto" --u--> "layers/X"
 "fonts/robotomono" --u--> "layers/X"
 "fonts/robotoslab" --u--> "layers/X"
 "fonts/stix-fonts" --u--> "layers/X"
+"fonts/terminus" --u--> "layers/X"
 "fonts/texcm-ttf" --u--> "layers/X"
 "fonts/wqy-zenhei" --u--> "layers/X"
 "fonts/wqy-microhei" --u--> "layers/X"
@@ -4557,22 +5238,26 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "fonts/symbols-nerd-font" --u--> "layers/X"
 "fonts/fluid-soundfont" --u--> "layers/X"
 "libs/analitza" --u--> "layers/kde-common"
-"libs/svt-av1" --u--> "layers/X"
 "libs/appdirs" --u--> "layers/system-x"
 "libs/asio" --u--> "layers/system-x"
 "libs/babl-gegl" --u--> "layers/sci-libs"
 "libs/bcprov" --u--> "layers/java"
+"libs/blake3" --u--> "layers/system-x"
+"libs/botan" --u--> "layers/sys-fs"
 "libs/breeze-grub" --u--> "layers/system-x"
 "libs/breeze-plymouth" --u--> "layers/kde-common"
 "libs/breeze-plymouth" --u--> "apps/grub"
-"libs/cfitsio" --u--> "layers/system-x"
+"libs/cfitsio" --u--> "layers/sys-fs"
 "libs/chrome-binary-plugins" --u--> "layers/X"
+"libs/cJSON" --u--> "layers/system-x"
 "libs/colorama" --u--> "layers/system-x"
-"apps/java-commons" --u--> "layers/java"
+"libs/compface" --u--> "layers/system-x"
 "libs/cpp-httplib" --u--> "layers/X"
 "libs/css-parser" --u--> "layers/system-x"
 "libs/cssselect" --u--> "layers/system-x"
+"libs/enet" --u--> "layers/system-x"
 "libs/feedparser" --u--> "layers/system-x"
+"libs/ffmpeg-chromium" --u--> "layers/X"
 "libs/ffmpeg-compat" --u--> "layers/X"
 "libs/fltk" --u--> "layers/X"
 "libs/freeimage" --u--> "layers/X"
@@ -4585,26 +5270,27 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/gst-plugins-v4l2" --u--> "layers/X"
 "libs/gtk2" --u--> "layers/X"
 "libs/gtk-spell" --u--> "layers/X"
+"libs/gtksourceview" --u--> "layers/X"
 "libs/gupnp-igd" --u--> "layers/gnome-common"
 "libs/hidapi" --u--> "layers/system-x"
 "libs/id3lib" --u--> "layers/system-x"
 "libs/IO-Tty" --u--> "layers/system-x"
 "libs/jakarta-servlet-api" --u--> "layers/java"
-"libs/kdsingleapplication" --u--> "layers/qt"
+"apps/java-commons" --u--> "layers/java"
+"libs/jeepney" --u--> "layers/sys-fs"
 "libs/ladspa-sdk" --u--> "layers/X"
-"libs/leptonica" --u--> "layers/X"
 "libs/libbs2b" --u--> "layers/X"
 "libs/libcerf" --u--> "layers/system-x"
 "libs/libchamplain" --u--> "layers/gnome-common"
 "libs/libconfig" --u--> "layers/system-x"
 "libs/libdiscid" --u--> "layers/system-x"
 "libs/libebur128" --u--> "layers/X"
-"libs/enet" --u--> "layers/system-x"
 "libs/libemf" --u--> "layers/system-x"
 "libs/libgii" --u--> "layers/X"
-"libs/libgit2" --u--> "layers/sys-fs"
+"libs/libgit2" --u--> "layers/X"
+"libs/libgpiod" --u--> "layers/system-x"
 "libs/libgpod" --u--> "layers/X"
-"libs/libhackrf" --u--> "layers/system-x"
+"libs/libhackrf" --u--> "layers/sys-fs"
 "libs/libircclient" --u--> "layers/system-x"
 "libs/libktorrent" --u--> "layers/kde-common"
 "libs/liblo" --u--> "layers/system-x"
@@ -4613,12 +5299,12 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/libmp4v2" --u--> "layers/X"
 "libs/libopusenc" --u--> "layers/X"
 "libs/libprojectm" --u--> "layers/X"
-"libs/munt-mt32emu" --u--> "layers/system-x"
-"libs/rtl-sdr" --u--> "layers/system-x"
+"libs/libretls" --u--> "layers/sys-fs"
 "libs/libsfml" --u--> "layers/X"
 "libs/libshout" --u--> "layers/X"
 "libs/libsidplay" --u--> "layers/system-x"
 "libs/libsidplayfp" --u--> "layers/system-x"
+"libs/libsixel" --u--> "layers/X"
 "libs/libsoundtouch" --u--> "layers/system-x"
 "libs/libutf8proc" --u--> "layers/system-x"
 "libs/libvisio" --u--> "layers/X"
@@ -4628,21 +5314,26 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/lttng-ust" --u--> "layers/sys-fs"
 "libs/lv2" --u--> "layers/X"
 "libs/mac" --u--> "layers/X"
+"libs/markdown" --u--> "layers/sys-fs"
 "libs/mathjax" --u--> "layers/system-x"
 "libs/mbedtls" --u--> "layers/sys-fs"
 "libs/motif" --u--> "layers/X"
+"libs/munt-mt32emu" --u--> "layers/system-x"
 "libs/mxml" --u--> "layers/system-x"
 "libs/nas" --u--> "layers/X"
-"libs/nlohmann_json" --u--> "layers/system-x"
 "libs/oniguruma" --u--> "layers/system-x"
 "libs/openssl-compat" --u--> "layers/system-x"
 "libs/ossp-uuid" --u--> "layers/system-x"
 "libs/oxygen-icons" --u--> "layers/kde-common"
 "libs/oxygen-sounds" --u--> "layers/kde-common"
+"libs/perl-email-libs" --u--> "layers/perl-libs"
 "libs/physfs" --u--> "layers/system-x"
+"libs/pkg-resources" --u--> "layers/system-x"
 "libs/pyproject-hooks" --u--> "layers/system-x"
+"libs/python-dotenv" --u--> "layers/system-x"
 "libs/python-msgpack" --u--> "layers/system-x"
-"libs/python-protobuf" --u--> "layers/system-x"
+"libs/python-protobuf" --u--> "layers/sys-fs"
+"libs/python-pyaml" --u--> "layers/sys-fs"
 "libs/qscintilla" --u--> "layers/qt"
 "libs/qtpy" --u--> "layers/qt"
 "libs/qtpy" --u--> "development/gcc"
@@ -4650,38 +5341,48 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/rapidjson" --u--> "layers/system-x"
 "libs/regex" --u--> "layers/system-x"
 "libs/reportlab" --u--> "layers/X"
-"apps/rnnoise" --u--> "layers/system-x"
+"apps/rnnoise" --u--> "layers/sys-fs"
 "libs/rtaudio" --u--> "layers/X"
+"libs/rtl-sdr" --u--> "layers/sys-fs"
 "libs/rtmidi" --u--> "layers/X"
 "libs/send2trash" --u--> "layers/system-x"
 "libs/sgml-common" --u--> "layers/system-x"
 "libs/smpeg" --u--> "layers/X"
 "libs/stb" --u--> "layers/system-x"
+"libs/svt-av1" --u--> "layers/X"
 "libs/tbb" --u--> "layers/X"
+"libs/TermReadKey" --u--> "layers/system-x"
 "libs/tinyxml2" --u--> "layers/system-x"
-"libs/tree-sitter" --u--> "layers/system-x"
+"libs/tree-sitter" --u--> "layers/sys-fs"
 "libs/typing-extensions" --u--> "layers/system-x"
 "libs/uthash" --u--> "layers/system-x"
 "libs/utfcpp" --u--> "layers/system-x"
 "libs/vamp-plugin-sdk" --u--> "layers/X"
 "libs/volk" --u--> "layers/X"
 "libs/websocketpp" --u--> "layers/system-x"
-"libs/python-deprecated" --u--> "layers/system-x"
-"libs/uhd" --u--> "layers/system-x"
+"libs/quazip" --u--> "layers/qt"
+"libs/uhd" --u--> "layers/sys-fs"
 "libs/vdf" --u--> "layers/system-x"
+"libs/wcwidth" --u--> "layers/system-x"
 "libs/wxGTK" --u--> "layers/gnome-common"
-"libs/xsimd" --u--> "layers/system-x"
-"apps/yyjson" --u--> "layers/system-x"
+"libs/xsimd" --u--> "layers/sys-fs"
 "libs/zeromq" --u--> "layers/sys-fs"
 "libs/zimg" --u--> "layers/system-x"
 "libs/zxcvbn-c" --u--> "layers/system-x"
+"apps/1password" --u--> "layers/X"
+"apps/1password" --u--> "entity/onepassword"
+"apps/1password" --u--> "entity/onepassword-cli"
+"apps/1password" --u--> "entity/onepassword-mcp"
+"apps/abook" --u--> "layers/sys-fs"
 "apps/alacritty" --u--> "layers/X"
 "apps/alligator" --u--> "layers/kde-common"
 "apps/amarok" --u--> "layers/kde-common"
 "apps/amberol" --u--> "layers/gnome-common"
+"apps/android-studio" --u--> "layers/X"
 "apps/android-tools" --u--> "layers/X"
 "apps/android-tools" --u--> "entity/android"
 "apps/ant" --u--> "layers/java"
+"apps/asciinema" --u--> "layers/sys-fs"
 "apps/astyle" --u--> "layers/java"
 "apps/apcupsd" --u--> "layers/X"
 "apps/argouml" --u--> "layers/java"
@@ -4693,8 +5394,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/bchunk" --u--> "layers/system-x"
 "apps/BeamMP-Launcher" --u--> "layers/system-x"
 "apps/billardgl" --u--> "layers/X"
-"apps/bind-tools" --u--> "layers/sys-fs"
-"apps/bind-tools" --u--> "entity/named"
+"apps/bind" --u--> "layers/sys-fs"
+"apps/bind" --u--> "entity/named"
 "apps/bin2iso" --u--> "layers/system-x"
 "apps/bitwarden-desktop" --u--> "layers/X"
 "apps/bleachbit" --u--> "layers/X"
@@ -4702,32 +5403,53 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/bottom" --u--> "layers/system-x"
 "apps/brasero" --u--> "layers/gnome-common"
 "apps/brave" --u--> "layers/gnome-common"
+"apps/brightnessctl" --u--> "layers/system-x"
+"apps/brlaser" --u--> "layers/X"
 "apps/brother-dcp1610w-bin" --u--> "layers/X"
 "apps/brother-scan4-bin" --u--> "layers/X"
 "apps/bzflag" --u--> "layers/X"
+"apps/calcurse" --u--> "layers/sys-fs"
+"apps/carapace" --u--> "layers/sys-fs"
 "apps/cartridges" --u--> "layers/gnome-common"
 "apps/ccd2iso" --u--> "layers/system-x"
+"apps/ccusage" --u--> "layers/system-x"
 "apps/celestia" --u--> "layers/qt"
 "apps/chafa" --u--> "layers/X"
+"apps/claude-desktop" --u--> "layers/X"
 "apps/clamav" --u--> "layers/X"
 "apps/clamav" --u--> "entity/clamav"
+"apps/cloudflare-warp" --u--> "layers/gnome-common"
+"apps/cmake-gui" --u--> "layers/qt"
+"apps/cmake-gui" --u--> "devel/cmake"
+"apps/cmake-gui" --u--> "libs/nlohmann_json"
 "apps/cmatrix" --u--> "layers/X"
 "apps/colord-kde" --u--> "layers/kde-common"
 "apps/converseen" --u--> "layers/qt"
-"apps/cool-retro-term" --u--> "layers/kde-kf5"
+"apps/corectrl" --u--> "layers/kde-common"
+"apps/corectrl" --u--> "libs/botan"
+"apps/corectrl" --u--> "libs/quazip"
 "apps/cuetools" --u--> "layers/system-x"
+"apps/cursor" --u--> "layers/gnome-common"
 "apps/curses-hexedit" --u--> "layers/system-x"
+"apps/czkawka" --u--> "layers/X"
 "apps/darktable" --u--> "layers/gnome-common"
 "apps/dcraw" --u--> "layers/X"
+"apps/ddrescue" --u--> "layers/sys-fs"
 "apps/deadbeef" --u--> "layers/qt"
-"apps/designer" --u--> "layers/kde-kf5"
+"apps/deno-bin" --u--> "layers/system-x"
+"apps/deskflow" --u--> "layers/qt"
 "apps/dfu-util" --u--> "layers/system-x"
+"apps/dia" --u--> "layers/X"
 "apps/diffpdf" --u--> "layers/qt"
 "apps/diffuse" --u--> "layers/X"
 "apps/distrobox" --u--> "container/docker"
-"apps/dolphin-plugins-git" --u--> "layers/kde-apps-minimal"
+"apps/dolphin-plugins-git" --u--> "layers/plasma"
 "apps/dotnet-common" --u--> "layers/sys-fs"
+"apps/dotnet-runtime-nugets-7" --u--> "layers/sys-fs"
 "apps/dotnet-runtime-nugets-8" --u--> "layers/sys-fs"
+"apps/dotnet-runtime-nugets-8" --u--> "apps/dotnet-runtime-nugets-7"
+"apps/dotnet-runtime-nugets-10" --u--> "layers/sys-fs"
+"apps/dotnet-runtime-nugets-10" --u--> "apps/dotnet-runtime-nugets-7"
 "apps/drawio-desktop-bin" --u--> "layers/X"
 "apps/drkonqi" --u--> "layers/kde-common"
 "apps/dtach" --u--> "layers/system-x"
@@ -4736,7 +5458,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/dysk" --u--> "layers/sys-fs"
 "apps/edid-tools" --u--> "layers/system-x"
 "apps/elisa" --u--> "layers/kde-common"
-"apps/Email-Outlook-Message" --u--> "layers/perl-libs"
 "apps/erlang" --u--> "layers/X"
 "apps/erlang" --u--> "entity/epmd"
 "apps/epiphany" --u--> "layers/gnome-common"
@@ -4745,7 +5466,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/eselect-ctags" --u--> "layers/system-x"
 "apps/ext4magic" --u--> "layers/system-x"
 "apps/extundelete" --u--> "layers/system-x"
-"libs/ffmpeg-chromium" --u--> "layers/X"
 "apps/ffmpegthumbs" --u--> "layers/kde-common"
 "apps/fig2dev" --u--> "layers/X"
 "apps/filelight" --u--> "layers/kde-common"
@@ -4760,16 +5480,20 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/foliate" --u--> "layers/gnome-common"
 "apps/fontforge" --u--> "layers/X"
 "apps/foobillard" --u--> "layers/X"
+"apps/foremost" --u--> "layers/system-x"
 "apps/fpc" --u--> "layers/system-x"
 "apps/fping" --u--> "layers/sys-fs"
 "apps/freeoffice" --u--> "layers/X"
 "apps/freerdp-server" --u--> "layers/X"
-"apps/fzf" --u--> "layers/system-x"
+"apps/fzf" --u--> "layers/sys-fs"
 "apps/galaxy" --u--> "layers/X"
 "apps/gaupol" --u--> "layers/gnome-common"
 "apps/geeqie" --u--> "layers/gnome-common"
 "apps/gemini-cli" --u--> "apps/nodejs"
 "apps/ghostwriter" --u--> "layers/kde-common"
+"apps/github-cli" --u--> "layers/system-x"
+"apps/github-desktop" --u--> "layers/X"
+"apps/gitlab-cli" --u--> "layers/system-x"
 "apps/gitqlient" --u--> "layers/qt"
 "apps/gmtp" --u--> "layers/X"
 "apps/gnofract4d" --u--> "layers/X"
@@ -4788,6 +5512,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/gtk-sunlight" --u--> "layers/X"
 "apps/guake" --u--> "layers/gnome-common"
 "apps/hardinfo" --u--> "layers/X"
+"apps/hashcat" --u--> "layers/X"
 "apps/hddtemp" --u--> "layers/system-x"
 "apps/htop" --u--> "layers/system-x"
 "apps/httrack" --u--> "layers/system-x"
@@ -4796,13 +5521,17 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/iat" --u--> "layers/system-x"
 "apps/icoutils" --u--> "layers/X"
 "apps/igt-gpu-tools" --u--> "layers/X"
+"apps/impala" --u--> "layers/sys-fs"
 "apps/imwheel" --u--> "layers/X"
 "apps/inxi" --u--> "layers/sys-fs"
 "apps/iotop" --u--> "layers/system-x"
 "apps/iptraf-ng" --u--> "layers/system-x"
+"apps/isync" --u--> "layers/sys-fs"
 "apps/java-8" --u--> "layers/X"
 "apps/jitsi-meet" --u--> "layers/X"
 "apps/joe" --u--> "layers/system-x"
+"apps/johntheripper" --u--> "layers/sys-fs"
+"apps/johntheripper-jumbo" --u--> "layers/X"
 "apps/joplin-desktop" --u--> "layers/gnome-common"
 "apps/kapptemplate" --u--> "layers/kde-common"
 "apps/kcharselect" --u--> "layers/kde-common"
@@ -4814,7 +5543,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/kgpg" --u--> "layers/kde-pim"
 "apps/khronos" --u--> "layers/gnome-common"
 "apps/kimagemapeditor" --u--> "layers/kde-common"
-"apps/lego" --u--> "layers/system-x"
+"apps/kimi-code" --u--> "layers/sys-fs"
 "apps/kitty" --u--> "layers/X"
 "apps/koi" --u--> "layers/kde-common"
 "apps/kompare" --u--> "layers/kde-common"
@@ -4825,18 +5554,24 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/krecorder" --u--> "layers/kde-common"
 "apps/kruler" --u--> "layers/kde-common"
 "apps/krusader" --u--> "layers/kde-common"
-"apps/ksnip" --u--> "layers/kde-apps-minimal"
+"apps/ksnip" --u--> "layers/plasma"
 "apps/kvantum" --u--> "layers/kde-common"
-"apps/leocad" --u--> "layers/kde-kf5"
+"apps/latte-dock-ng" --u--> "layers/plasma"
+"apps/lego" --u--> "layers/system-x"
+"apps/leocad" --u--> "layers/qt"
+"apps/lesspipe" --u--> "layers/sys-fs"
+"apps/libpst" --u--> "layers/gnome-common"
 "apps/lxc" --u--> "layers/sys-fs"
 "apps/lxc" --u--> "apps/apparmor"
 "apps/lxc" --u--> "entity/lxc"
 "apps/librecad" --u--> "layers/qt"
-"apps/linuxtv-utils" --u--> "layers/qt"
+"apps/dtv-scan-tables" --u--> "layers/X"
 "apps/lshw" --u--> "layers/X"
 "apps/luajit" --u--> "layers/system-x"
-"apps/ly" --u--> "layers/X"
+"apps/lynx" --u--> "layers/system-x"
 "apps/mandelbulber" --u--> "layers/qt"
+"apps/mangowm" --u--> "layers/wlroots"
+"apps/mangowm" --u--> "libs/cJSON"
 "apps/marble" --u--> "layers/kde-common"
 "apps/mcron" --u--> "layers/system-x"
 "apps/meld" --u--> "layers/gnome-common"
@@ -4844,11 +5579,16 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/minidlna" --u--> "entity/minidlna"
 "apps/mktorrent" --u--> "layers/sys-fs"
 "apps/mono" --u--> "layers/X"
+"apps/msmtp" --u--> "layers/sys-fs"
+"apps/msmtp" --u--> "entity/msmtpd"
+"apps/mswatch" --u--> "layers/sys-fs"
 "apps/mullvad-browser-bin" --u--> "layers/X"
 "apps/mullvadvpn-app" --u--> "layers/X"
 "apps/mypaint-brushes" --u--> "layers/system-x"
 "apps/nbfc-linux" --u--> "layers/sys-fs"
 "apps/ncdu" --u--> "layers/system-x"
+"apps/nethack" --u--> "layers/X"
+"apps/nethack" --u--> "entity/gamestat"
 "apps/nethogs" --u--> "layers/sys-fs"
 "apps/netkit-fingerd" --u--> "layers/system-x"
 "apps/nmap" --u--> "layers/sys-fs"
@@ -4856,56 +5596,78 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/nnn" --u--> "layers/system-x"
 "apps/nordvpn-bin" --u--> "layers/X"
 "apps/nrg2iso" --u--> "layers/system-x"
-"apps/numactl" --u--> "layers/system-x"
+"apps/nvidia-cuda-toolkit" --u--> "layers/X"
 "apps/nx" --u--> "layers/X"
-"apps/pandoc" --u--> "layers/haskell"
+"apps/obsidian" --u--> "layers/X"
+"apps/okteta" --u--> "layers/kde-common"
+"apps/opencode-bin" --u--> "layers/system-x"
+"apps/opencode-bin-1" --u--> "layers/system-x"
+"apps/oversteer" --u--> "layers/sci-libs"
+"apps/pam-gnupg" --u--> "layers/sys-fs"
+"apps/pandoc-cli" --u--> "layers/haskell"
+"apps/pdfarranger" --u--> "layers/X"
 "apps/peek" --u--> "layers/gnome-common"
+"apps/pencil" --u--> "layers/qt"
 "apps/piper" --u--> "layers/X"
 "apps/plasma-keyboard" --u--> "layers/kde-common"
 "apps/plasma-sdk" --u--> "layers/kde-common"
 "apps/plasma-thunderbolt" --u--> "layers/kde-common"
 "apps/plotutils" --u--> "layers/X"
+"apps/podman" --u--> "layers/sys-fs"
+"apps/podman" --u--> "apps/apparmor"
+"apps/podman" --u--> "libs/blake3"
+"apps/podman-compose" --u--> "layers/sys-fs"
+"apps/podman-compose" --u--> "libs/python-pyaml"
+"apps/podman-compose" --u--> "libs/python-dotenv"
+"apps/podman-compose" --u--> "apps/podman"
 "apps/podofo" --u--> "layers/X"
 "apps/polari" --u--> "layers/gnome-common"
-"apps/pulseaudio-qt" --u--> "layers/kde-common"
 "apps/putty" --u--> "layers/X"
 "apps/pycodestyle" --u--> "layers/system-x"
 "apps/qalculate-gtk" --u--> "layers/X"
 "apps/qalculate-qt" --u--> "layers/qt"
 "apps/qbittorrent" --u--> "layers/qt"
 "apps/qbittorrent" --u--> "entity/qbittorrent"
+"apps/qdirstat" --u--> "layers/qt"
 "apps/qmplay2" --u--> "layers/qt"
-"apps/quassel" --u--> "layers/kde-kf5"
+"apps/quassel" --u--> "layers/kde-common"
 "apps/quassel" --u--> "entity/quassel"
 "apps/qhexedit2" --u--> "layers/qt"
 "apps/qjackctl" --u--> "layers/qt"
-"apps/qjoypad" --u--> "layers/qt"
+"apps/qt-creator" --u--> "layers/qt"
 "apps/qview" --u--> "layers/qt"
 "apps/rawtherapee" --u--> "layers/gnome-common"
 "apps/redshift" --u--> "layers/gnome-common"
-"apps/regexxer" --u--> "layers/gnome-common"
+"apps/retroarch" --u--> "layers/X"
 "apps/rhino" --u--> "layers/java"
+"apps/ripgrep" --u--> "layers/system-x"
 "apps/rofi" --u--> "layers/X"
+"apps/rustdesk" --u--> "layers/gnome-common"
 "apps/scapy" --u--> "layers/X"
 "apps/scour" --u--> "layers/sys-fs"
-"apps/simple-scan" --u--> "layers/gnome-common"
-"apps/snapper-gui" --u--> "layers/gnome-common"
-"apps/sndio" --u--> "layers/X"
-"apps/sndio" --u--> "entity/sndio"
-"apps/sqlitestudio" --u--> "layers/qt"
-"apps/stress-ng" --u--> "layers/sys-fs"
-"apps/subtitlecomposer" --u--> "layers/kde-common"
-"apps/sqlcipher" --u--> "layers/system-x"
-"apps/supercollider" --u--> "layers/qt"
-"apps/tcsh" --u--> "layers/system-x"
-"apps/timeshift" --u--> "layers/gnome-common"
-"apps/tophat" --u--> "layers/gnome"
 "apps/screen" --u--> "layers/system-x"
 "apps/shortwave" --u--> "layers/gnome-common"
+"apps/simple-scan" --u--> "layers/gnome-common"
+"apps/skanlite" --u--> "layers/kde-common"
+"apps/sndio" --u--> "layers/X"
+"apps/sndio" --u--> "entity/sndiod"
+"apps/spamassassin" --u--> "layers/latex"
+"apps/spamassassin" --u--> "libs/perl-email-libs"
+"apps/sqlcipher" --u--> "layers/system-x"
+"apps/sqlitestudio" --u--> "layers/qt"
 "apps/st" --u--> "layers/X"
+"apps/stress-ng" --u--> "layers/sys-fs"
+"apps/subtitlecomposer" --u--> "layers/kde-common"
+"apps/supercollider" --u--> "layers/qt"
 "apps/sweeper" --u--> "layers/kde-common"
 "apps/systemdgenie" --u--> "layers/kde-common"
-"apps/testdisk" --u--> "layers/kde-kf5"
+"apps/t-prot" --u--> "layers/sys-fs"
+"apps/task" --u--> "layers/sys-fs"
+"apps/tcsh" --u--> "layers/system-x"
+"apps/the_silver_searcher" --u--> "layers/sys-fs"
+"apps/timew" --u--> "layers/sys-fs"
+"apps/tophat" --u--> "layers/gnome"
+"apps/testdisk" --u--> "layers/qt"
 "apps/tk" --u--> "layers/X"
 "apps/tmux" --u--> "layers/system-x"
 "apps/torbrowser" --u--> "layers/X"
@@ -4924,35 +5686,47 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/vcdimager" --u--> "layers/X"
 "apps/vesktop" --u--> "layers/X"
 "apps/video-trimmer" --u--> "layers/gnome-common"
+"apps/vm-curator" --u--> "layers/qemu"
 "apps/vscodium" --u--> "layers/gnome-common"
+"apps/vulkan-tools-cube" --u--> "layers/X"
 "apps/w_scan" --u--> "layers/system-x"
 "apps/wacomtablet" --u--> "layers/kde-common"
 "apps/warp" --u--> "layers/gnome-common"
 "apps/wavemon" --u--> "layers/sys-fs"
 "apps/waybar" --u--> "layers/X"
 "apps/waypipe" --u--> "layers/X"
-"apps/weechat" --u--> "layers/system-x"
+"apps/weechat" --u--> "layers/sys-fs"
+"apps/wev" --u--> "layers/wlroots"
 "apps/wezterm" --u--> "layers/X"
 "apps/wezterm" --u--> "fonts/jetbrains-mono"
 "apps/wezterm" --u--> "fonts/roboto"
+"apps/wezterm" --u--> "libs/libgit2"
 "apps/wgetpaste" --u--> "layers/system-x"
+"apps/wimlib" --u--> "layers/sys-fs"
 "apps/wireshark" --u--> "layers/qt"
 "apps/wireshark" --u--> "layers/gnome-common"
 "apps/wireshark" --u--> "entity/pcap"
+"apps/wl-clipboard" --u--> "layers/wlroots"
 "apps/woeusb-ng" --u--> "apps/grub"
 "apps/wofi" --u--> "layers/X"
 "apps/worker" --u--> "layers/X"
 "apps/xaos" --u--> "layers/qt"
+"apps/xclip" --u--> "layers/X"
+"apps/xdg-desktop-portal-wlr" --u--> "layers/wlroots"
 "apps/xli" --u--> "layers/X"
 "apps/xmahjongg" --u--> "layers/X"
 "apps/xournalpp" --u--> "layers/gnome-common"
 "apps/xpad" --u--> "layers/gnome-common"
 "apps/xscreensavers" --u--> "layers/X"
 "apps/xsensors" --u--> "layers/X"
+"apps/xwayland-satellite" --u--> "layers/X"
 "apps/xwininfo" --u--> "layers/X"
 "apps/zathura" --u--> "layers/X"
-"apps/zoom" --u--> "layers/X"
+"apps/zathura-pdf-mupdf" --u--> "apps/zathura"
+"apps/zbar" --u--> "layers/X"
+"apps/zoitechat" --u--> "layers/gnome-common"
 "apps/zsh" --u--> "layers/system-x"
+"apps/zsync" --u--> "layers/system-x"
 "libs/aubio" --u--> "layers/X"
 "libs/aubio" --u--> "libs/ffmpeg-compat"
 "libs/beautifulsoup4" --u--> "layers/sys-fs"
@@ -4982,19 +5756,22 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/libmediainfo" --u--> "libs/tinyxml2"
 "libs/libmikmod" --u--> "layers/X"
 "libs/libmikmod" --u--> "libs/nas"
+"libs/libsdl3" --u--> "layers/X"
+"libs/libsdl3" --u--> "apps/sndio"
 "libs/lilv" --u--> "layers/X"
 "libs/lilv" --u--> "libs/lv2"
 "libs/jsonschema" --u--> "layers/sys-fs"
+"libs/jsonschema" --u--> "libs/regex"
 "libs/pychromecast" --u--> "layers/X"
 "libs/pychromecast" --u--> "libs/python-protobuf"
-"libs/libsdl3" --u--> "layers/X"
-"libs/libsdl3" --u--> "apps/sndio"
 "libs/rubberband" --u--> "layers/X"
 "libs/rubberband" --u--> "libs/ladspa-sdk"
 "libs/rubberband" --u--> "libs/vamp-plugin-sdk"
-"libs/soapysdr" --u--> "layers/system-x"
+"libs/soapysdr" --u--> "layers/sys-fs"
 "libs/soapysdr" --u--> "libs/rtl-sdr"
 "libs/soapysdr" --u--> "libs/uhd"
+"libs/tasklib" --u--> "layers/sys-fs"
+"libs/tasklib" --u--> "apps/task"
 "libs/tiff-compat" --u--> "layers/X"
 "libs/twisted" --u--> "layers/X"
 "libs/twisted" --u--> "libs/appdirs"
@@ -5002,8 +5779,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/abiword" --u--> "layers/gnome-common"
 "apps/abiword" --u--> "layers/office-common"
 "apps/abiword" --u--> "fonts/texcm-ttf"
-"apps/abiword" --u--> "libs/asio"
-"apps/abiword" --u--> "libs/gtk2"
 "apps/abiword" --u--> "libs/gtk-spell"
 "apps/abiword" --u--> "libs/libchamplain"
 "apps/abiword" --u--> "libs/raptor"
@@ -5017,18 +5792,23 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/batik" --u--> "apps/tk"
 "apps/biglybt" --u--> "layers/java"
 "apps/biglybt" --u--> "libs/bcprov"
+"apps/broot" --u--> "layers/sys-fs"
+"apps/broot" --u--> "libs/libgit2"
 "apps/cairo-dock" --u--> "layers/gnome-common"
-"apps/cairo-dock" --u--> "libs/gtk2"
 "apps/cava" --u--> "layers/X"
 "apps/cava" --u--> "libs/iniparser"
 "apps/cava" --u--> "apps/sndio"
 "apps/cdrdao" --u--> "layers/X"
 "apps/cdrdao" --u--> "libs/libao"
+"apps/cfg-update" --u--> "layers/X"
+"apps/cfg-update" --u--> "libs/TermReadKey"
 "apps/chemtool" --u--> "layers/X"
 "apps/chemtool" --u--> "libs/gtk2"
 "apps/chemtool" --u--> "apps/fig2dev"
 "apps/chemtool" --u--> "libs/libemf"
-"apps/chezmoi" --u--> "layers/system-x"
+"apps/chezmoi" --u--> "layers/sys-fs"
+"apps/claude-code" --u--> "apps/ripgrep"
+"apps/claude-code" --u--> "layers/sys-fs"
 "apps/cpu-x" --u--> "layers/X"
 "apps/cpu-x" --u--> "libs/glfw"
 "apps/cutecom" --u--> "layers/qt"
@@ -5039,9 +5819,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/ddcutil" --u--> "apps/i2c-tools"
 "apps/delve" --u--> "layers/sys-fs"
 "apps/delve" --u--> "apps/go"
-"apps/dia" --u--> "layers/X"
-"apps/dia" --u--> "libs/gtk2"
-"apps/docker-tools" --u--> "layers/system-x"
+"apps/docker-tools" --u--> "layers/sys-fs"
 "apps/docker-tools" --u--> "container/docker"
 "apps/dotnet-sdk-6" --u--> "layers/sys-fs"
 "apps/dotnet-sdk-6" --u--> "apps/dotnet-common"
@@ -5050,9 +5828,14 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/dotnet-sdk-8" --u--> "apps/dotnet-common"
 "apps/dotnet-sdk-8" --u--> "apps/dotnet-runtime-nugets-8"
 "apps/dotnet-sdk-8" --u--> "libs/lttng-ust"
+"apps/dotnet-sdk-10" --u--> "layers/sys-fs"
+"apps/dotnet-sdk-10" --u--> "apps/dotnet-common"
+"apps/dotnet-sdk-10" --u--> "apps/dotnet-runtime-nugets-10"
+"apps/dotnet-sdk-10" --u--> "libs/lttng-ust"
 "apps/duf" --u--> "layers/system-x"
 "apps/easytag" --u--> "layers/gnome-common"
 "apps/easytag" --u--> "libs/id3lib"
+"apps/Email-Outlook-Message" --u--> "libs/perl-email-libs"
 "apps/eselect-emacs" --u--> "layers/system-x"
 "apps/eselect-emacs" --u--> "apps/eselect-ctags"
 "apps/extreme-tuxracer" --u--> "layers/X"
@@ -5061,12 +5844,13 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/filezilla" --u--> "libs/wxGTK"
 "apps/foot" --u--> "layers/X"
 "apps/foot" --u--> "libs/libutf8proc"
-"apps/fooyin" --u--> "layers/qt"
+"apps/fooyin" --u--> "layers/kde-common"
 "apps/fooyin" --u--> "libs/kdsingleapplication"
 "apps/fooyin" --u--> "libs/libebur128"
 "apps/gftp" --u--> "layers/X"
 "apps/gftp" --u--> "libs/gtk2"
 "apps/ghostty" --u--> "layers/gnome-common"
+"apps/ghostty" --u--> "libs/gtk4-layer-shell"
 "apps/ghostty" --u--> "libs/oniguruma"
 "apps/git-cola" --u--> "layers/qt"
 "apps/git-cola" --u--> "libs/qtpy"
@@ -5078,7 +5862,9 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/gkrellm" --u--> "apps/hddtemp"
 "apps/gkrellm" --u--> "libs/gtk2"
 "apps/gnuchess" --u--> "layers/system-x"
-"apps/gopls" --u--> "layers/system-x"
+"apps/google-antigravity" --u--> "layers/X"
+"apps/google-antigravity-cli" --u--> "layers/sys-fs"
+"apps/gopls" --u--> "layers/sys-fs"
 "apps/gopls" --u--> "apps/go"
 "apps/guvcview" --u--> "layers/X"
 "apps/guvcview" --u--> "libs/libsfml"
@@ -5086,9 +5872,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/handbrake" --u--> "libs/svt-av1"
 "apps/handbrake" --u--> "libs/zimg"
 "apps/hardinfo2" --u--> "layers/X"
+"apps/hardinfo2" --u--> "apps/flatpak"
 "apps/hardinfo2" --u--> "apps/luajit"
-"apps/hexchat" --u--> "layers/gnome-common"
-"apps/hexchat" --u--> "libs/gtk2"
+"apps/hardinfo2" --u--> "libs/cJSON"
+"apps/httraqt" --u--> "layers/qt"
+"apps/httraqt" --u--> "apps/httrack"
 "apps/libiodbc" --u--> "layers/system-x"
 "apps/libiodbc-gui" --u--> "layers/X"
 "apps/libiodbc-gui" --u--> "libs/gtk2"
@@ -5100,7 +5888,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/kalgebra" --u--> "libs/analitza"
 "apps/kate" --u--> "layers/kde-common"
 "apps/kate" --u--> "libs/qgpgme"
-"apps/keepassxc" --u--> "layers/kde-kf5"
+"apps/keepassxc" --u--> "layers/qt"
+"apps/keepassxc" --u--> "libs/botan"
 "apps/keepassxc" --u--> "libs/zxcvbn-c"
 "apps/kget" --u--> "layers/kde-common"
 "apps/kget" --u--> "libs/libktorrent"
@@ -5108,6 +5897,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/kid3" --u--> "layers/kde-common"
 "apps/kid3" --u--> "libs/id3lib"
 "apps/kid3" --u--> "libs/libmp4v2"
+"apps/krdc" --u--> "layers/kde-common"
+"apps/krdc" --u--> "apps/freerdp-server"
 "apps/krdp" --u--> "layers/plasma"
 "apps/krdp" --u--> "apps/freerdp-server"
 "apps/krename" --u--> "layers/kde-common"
@@ -5121,6 +5912,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/lash" --u--> "libs/gtk2"
 "apps/links" --u--> "layers/X"
 "apps/links" --u--> "libs/gpm"
+"apps/ly" --u--> "layers/X"
+"apps/ly" --u--> "apps/brightnessctl"
 "apps/mage" --u--> "layers/system-x"
 "apps/mage" --u--> "apps/go"
 "apps/mangohud" --u--> "layers/X"
@@ -5129,6 +5922,9 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/mangohud" --u--> "libs/stb"
 "apps/mangohud" --u--> "fonts/lato"
 "apps/mangohud" --u--> "kernel-modules/nvidia-drivers-lts"
+"apps/marknote" --u--> "layers/kde-common"
+"apps/marknote" --u--> "libs/analitza"
+"apps/marknote" --u--> "libs/kmime"
 "apps/mc" --u--> "layers/system-x"
 "apps/mc" --u--> "libs/gpm"
 "apps/megaglest" --u--> "layers/gnome-common"
@@ -5136,6 +5932,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/megaglest" --u--> "libs/libftgl"
 "apps/megaglest" --u--> "libs/libircclient"
 "apps/megaglest" --u--> "libs/wxGTK"
+"apps/meshcore-cli" --u--> "layers/sys-fs"
+"apps/meshcore-cli" --u--> "libs/wcwidth"
+"apps/meshy" --u--> "layers/gnome-common"
+"apps/meshy" --u--> "libs/python-msgpack"
+"apps/meshy" --u--> "apps/zbar"
 "apps/milkytracker" --u--> "layers/X"
 "apps/milkytracker" --u--> "libs/rtmidi"
 "apps/minicom" --u--> "layers/system-x"
@@ -5158,13 +5959,22 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/nbfc-qt" --u--> "layers/qt"
 "apps/nbfc-qt" --u--> "apps/nbfc-linux"
 "apps/net-snmp" --u--> "layers/perl-libs"
-"apps/nwipe" --u--> "layers/sys-fs"
+"apps/net-snmp" --u--> "libs/TermReadKey"
+"apps/noctalia" --u--> "layers/qt"
+"apps/noctalia" --u--> "libs/nlohmann_json"
+"apps/noctalia" --u--> "libs/sdbus-cpp"
+"apps/noctalia" --u--> "libs/stb"
+"apps/noctalia" --u--> "libs/tomlplusplus"
+"apps/nushell" --u--> "layers/X"
+"apps/nushell" --u--> "libs/libgit2"
+"apps/nwipe" --u--> "layers/X"
 "apps/nwipe" --u--> "libs/libconfig"
 "apps/nwjs" --u--> "layers/X"
 "apps/nwjs" --u--> "libs/ffmpeg-chromium"
 "apps/obs-studio" --u--> "layers/qt"
 "apps/obs-studio" --u--> "apps/luajit"
 "apps/obs-studio" --u--> "libs/asio"
+"apps/obs-studio" --u--> "libs/cJSON"
 "apps/obs-studio" --u--> "libs/mbedtls"
 "apps/obs-studio" --u--> "libs/nlohmann_json"
 "apps/obs-studio" --u--> "apps/rnnoise"
@@ -5172,7 +5982,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/obs-studio" --u--> "libs/websocketpp"
 "apps/oh-my-posh" --u--> "layers/X"
 "apps/oh-my-posh" --u--> "fonts/fontawesome"
-"apps/okteta" --u--> "layers/kde-common"
 "apps/OpenLinkHub" --u--> "layers/system-x"
 "apps/openjade" --u--> "layers/system-x"
 "apps/openjade" --u--> "libs/sgml-common"
@@ -5184,12 +5993,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/openrgb" --u--> "libs/stb"
 "apps/opera" --u--> "layers/X"
 "apps/opera" --u--> "libs/ffmpeg-chromium"
-"apps/oversteer" --u--> "layers/sci-libs"
-"apps/oversteer" --u--> "libs/xsimd"
+"apps/pass" --u--> "layers/X"
+"apps/pass" --u--> "apps/xclip"
+"apps/pass" --u--> "apps/tree"
 "apps/pcem" --u--> "layers/gnome-common"
 "apps/pcem" --u--> "libs/wxGTK"
-"apps/pdfarranger" --u--> "layers/X"
-"apps/pdfarranger" --u--> "libs/python-deprecated"
 "apps/pdftk" --u--> "layers/java"
 "apps/pdftk" --u--> "libs/bcprov"
 "apps/pdftk" --u--> "apps/java-commons"
@@ -5203,9 +6011,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/pip" --u--> "libs/typing-extensions"
 "apps/plymouth-kcm" --u--> "layers/kde-common"
 "apps/plymouth-kcm" --u--> "apps/grub"
+"apps/poedit" --u--> "layers/gnome-common"
+"apps/poedit" --u--> "libs/gtk-spell"
+"apps/poedit" --u--> "libs/wxGTK"
 "apps/postgresql" --u--> "layers/sys-fs"
 "apps/postgresql" --u--> "libs/ossp-uuid"
-"apps/postgresql" --u--> "apps/numactl"
 "apps/postgresql" --u--> "entity/postgres"
 "apps/powerpanel" --u--> "layers/gnome-common"
 "apps/powerpanel" --u--> "libs/openssl-compat"
@@ -5229,11 +6039,17 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/qutebrowser" --u--> "libs/beautifulsoup4"
 "apps/qutebrowser" --u--> "libs/colorama"
 "apps/qutebrowser" --u--> "libs/chrome-binary-plugins"
+"apps/regexxer" --u--> "layers/gnome-common"
+"apps/regexxer" --u--> "libs/gtksourceview"
 "apps/remmina" --u--> "layers/gnome-common"
 "apps/remmina" --u--> "layers/qemu"
+"apps/retext" --u--> "layers/qt"
+"apps/retext" --u--> "libs/markdown"
 "apps/rssguard" --u--> "layers/qt"
 "apps/rssguard" --u--> "apps/go"
-"apps/rust-bin" --u--> "layers/sys-fs"
+"apps/snapper-gui" --u--> "layers/gnome-common"
+"apps/snapper-gui" --u--> "libs/gtksourceview"
+"apps/starship" --u--> "layers/sys-fs"
 "apps/schismtracker" --u--> "layers/X"
 "apps/schismtracker" --u--> "libs/libutf8proc"
 "apps/shntool" --u--> "layers/X"
@@ -5252,15 +6068,17 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/solaar" --u--> "layers/X"
 "apps/solaar" --u--> "libs/typing-extensions"
 "apps/soundconverter" --u--> "layers/gnome-common"
+"apps/spotify-player" --u--> "layers/X"
+"apps/spotify-player" --u--> "libs/libsixel"
 "apps/strawberry" --u--> "layers/kde-common"
 "apps/strawberry" --u--> "libs/kdsingleapplication"
 "apps/strawberry" --u--> "libs/libebur128"
 "apps/strawberry" --u--> "libs/libgpod"
-"apps/tesseract" --u--> "layers/X"
-"apps/tesseract" --u--> "libs/leptonica"
+"apps/systemd-pilot" --u--> "layers/gnome-common"
+"apps/systemd-pilot" --u--> "libs/jeepney"
 "apps/tigervnc" --u--> "layers/X"
 "apps/tigervnc" --u--> "libs/fltk"
-"apps/tor" --u--> "layers/system-x"
+"apps/tor" --u--> "layers/sys-fs"
 "apps/tor" --u--> "entity/tor"
 "apps/tor" --u--> "libs/sgml-common"
 "apps/transmission" --u--> "layers/X"
@@ -5277,7 +6095,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/vkeybd" --u--> "layers/X"
 "apps/vkeybd" --u--> "apps/tk"
 "apps/vkeybd" --u--> "apps/lash"
+"apps/w3m" --u--> "layers/X"
+"apps/w3m" --u--> "libs/compface"
+"apps/w3m" --u--> "libs/gpm"
 "apps/warzone2100" --u--> "layers/X"
+"apps/warzone2100" --u--> "libs/libsdl3"
 "apps/warzone2100" --u--> "libs/physfs"
 "apps/waydroid-gapps" --u--> "layers/X"
 "apps/waydroid-gapps" --u--> "apps/lxc"
@@ -5287,10 +6109,18 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/wine-staging" --u--> "libs/vdf"
 "apps/wine-staging" --u--> "layers/perl-libs"
 "apps/wine-staging" --u--> "entity/rtkit"
+"apps/waynergy" --u--> "layers/wlroots"
+"apps/waynergy" --u--> "apps/wl-clipboard"
+"apps/waynergy" --u--> "libs/libretls"
 "apps/wxhexeditor" --u--> "layers/gnome-common"
-"apps/wxhexeditor" --u--> "libs/wxGTK"
 "apps/wxhexeditor" --u--> "libs/mhash"
+"apps/wxhexeditor" --u--> "libs/udis86"
+"apps/wxhexeditor" --u--> "libs/wxGTK"
 "apps/yamllint" --u--> "layers/sys-fs"
+"apps/zoom" --u--> "layers/kde-common"
+"apps/zoom" --u--> "libs/quazip"
+"apps/zsnes" --u--> "layers/X"
+"apps/zsnes" --u--> "libs/libsdl3"
 "libs/indilib" --u--> "layers/X"
 "libs/indilib" --u--> "libs/cfitsio"
 "libs/indilib" --u--> "libs/cpp-httplib"
@@ -5336,10 +6166,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/calibre" --u--> "libs/css-parser"
 "apps/calibre" --u--> "libs/feedparser"
 "apps/calibre" --u--> "libs/fonttools"
+"apps/calibre" --u--> "libs/jeepney"
+"apps/calibre" --u--> "libs/markdown"
 "apps/calibre" --u--> "libs/mathjax"
 "apps/calibre" --u--> "libs/python-msgpack"
 "apps/calibre" --u--> "libs/regex"
-"apps/calibre" --u--> "libs/python-deprecated"
 "apps/cantor" --u--> "layers/kde-common"
 "apps/cantor" --u--> "apps/luajit"
 "apps/cantor" --u--> "libs/analitza"
@@ -5360,12 +6191,13 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/emacs" --u--> "libs/tree-sitter"
 "apps/emacs" --u--> "entity/mail"
 "apps/fastfetch" --u--> "layers/X"
-"apps/fastfetch" --u--> "apps/yyjson"
+"apps/fastfetch" --u--> "libs/yyjson"
 "apps/fastfetch" --u--> "apps/chafa"
 "apps/fastfetch" --u--> "apps/ddcutil"
 "apps/feather" --u--> "layers/qt"
 "apps/feather" --u--> "libs/czmq"
 "apps/feather" --u--> "apps/tor"
+"apps/feather" --u--> "apps/zbar"
 "apps/fluidsynth" --u--> "layers/X"
 "apps/fluidsynth" --u--> "libs/ladspa-sdk"
 "apps/fluidsynth" --u--> "libs/libsdl3"
@@ -5384,7 +6216,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/geany" --u--> "libs/gtk-spell"
 "apps/geany" --u--> "libs/libgit2"
 "apps/gnome-nettool" --u--> "layers/gnome-common"
-"apps/gnome-nettool" --u--> "apps/bind-tools"
+"apps/gnome-nettool" --u--> "apps/bind"
 "apps/gnome-nettool" --u--> "apps/netkit-fingerd"
 "apps/gnome-nettool" --u--> "apps/nmap"
 "apps/gnuplot" --u--> "layers/gnome-common"
@@ -5400,17 +6232,17 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/gnuradio" --u--> "libs/volk"
 "apps/goverlay" --u--> "layers/qt"
 "apps/goverlay" --u--> "apps/mangohud"
+"apps/helix" --u--> "apps/luajit"
+"apps/helix" --u--> "libs/libutf8proc"
 "apps/helm-synthesizer" --u--> "layers/X"
 "apps/helm-synthesizer" --u--> "libs/lv2"
-"apps/hplip" --u--> "layers/kde-kf5"
+"apps/hplip" --u--> "layers/qt"
 "apps/hplip" --u--> "libs/reportlab"
 "apps/hplip" --u--> "apps/net-snmp"
 "apps/k3b" --u--> "layers/kde-common"
 "apps/k3b" --u--> "apps/dvd-rw-tools"
 "apps/k3b" --u--> "apps/cdrdao"
 "apps/k3b" --u--> "apps/vcdimager"
-"apps/kalarm" --u--> "layers/kde-pim"
-"apps/kalarm" --u--> "apps/mpv"
 "apps/kdegames" --u--> "layers/kde-common"
 "apps/kdegames" --u--> "libs/qtpy"
 "apps/kdegames" --u--> "apps/gnuchess"
@@ -5445,16 +6277,16 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/mediainfo-gui" --u--> "layers/gnome-common"
 "apps/mediainfo-gui" --u--> "libs/wxGTK"
 "apps/mediainfo-gui" --u--> "apps/mediainfo"
-"apps/megasync" --u--> "layers/kde-kf5"
-"apps/megasync" --u--> "libs/freeimage"
-"apps/megasync" --u--> "libs/libmediainfo"
+"apps/meshtasticd" --u--> "layers/X"
+"apps/meshtasticd" --u--> "apps/i2c-tools"
+"apps/meshtasticd" --u--> "libs/libgpiod"
 "apps/mixxx" --u--> "layers/qt"
 "apps/mixxx" --u--> "libs/libebur128"
 "apps/mixxx" --u--> "libs/libsoundtouch"
 "apps/mixxx" --u--> "libs/hidapi"
 "apps/mixxx" --u--> "libs/rubberband"
 "apps/nagios" --u--> "layers/perl-libs"
-"apps/nagios" --u--> "apps/bind-tools"
+"apps/nagios" --u--> "apps/bind"
 "apps/nagios" --u--> "apps/fping"
 "apps/nagios" --u--> "apps/net-snmp"
 "apps/nagios" --u--> "entity/nagios"
@@ -5463,8 +6295,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/neovim" --u--> "libs/libutf8proc"
 "apps/neovim" --u--> "libs/tree-sitter"
 "apps/nmapsi" --u--> "layers/qt"
-"apps/nmapsi" --u--> "apps/bind-tools"
+"apps/nmapsi" --u--> "apps/bind"
 "apps/nmapsi" --u--> "apps/nmap"
+"apps/noctalia-greeter" --u--> "layers/wlroots"
+"apps/noctalia-greeter" --u--> "apps/noctalia"
+"apps/noctalia-greeter" --u--> "libs/stb"
 "apps/nordvpn" --u--> "layers/X"
 "apps/openra" --u--> "layers/X"
 "apps/openra" --u--> "apps/dotnet-sdk-6"
@@ -5472,6 +6307,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/plasma-firewall" --u--> "apps/ufw"
 "apps/popcorntime" --u--> "layers/X"
 "apps/popcorntime" --u--> "apps/nwjs"
+"apps/pwsh" --u--> "layers/sys-fs"
+"apps/pwsh" --u--> "apps/dotnet-sdk-10"
 "apps/q4wine" --u--> "layers/qt"
 "apps/q4wine" --u--> "apps/icoutils"
 "apps/qsampler" --u--> "layers/qt"
@@ -5494,8 +6331,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/scribus" --u--> "layers/office-common"
 "apps/scribus" --u--> "apps/podofo"
 "apps/scribus" --u--> "libs/libvisio"
-"apps/skanpage" --u--> "layers/kde-common"
-"apps/skanpage" --u--> "apps/tesseract"
 "apps/sqlitebrowser" --u--> "layers/kde-common"
 "apps/sqlitebrowser" --u--> "apps/qhexedit2"
 "apps/sqlitebrowser" --u--> "libs/qscintilla"
@@ -5503,6 +6338,8 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/terminatorx" --u--> "libs/ladspa-sdk"
 "apps/terminatorx" --u--> "libs/liblrdf"
 "apps/terminatorx" --u--> "libs/cmt-plugins"
+"apps/timeshift" --u--> "layers/gnome-common"
+"apps/toilet" --u--> "libs/libcaca"
 "apps/timidity" --u--> "layers/X"
 "apps/timidity" --u--> "libs/gtk2"
 "apps/timidity" --u--> "entity/audio"
@@ -5514,8 +6351,10 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/tokodon" --u--> "layers/kde-common"
 "apps/tokodon" --u--> "apps/luajit"
 "apps/tokodon" --u--> "apps/mpv"
-"apps/x2goclient" --u--> "layers/kde-kf5"
-"apps/x2goclient" --u--> "apps/nx"
+"apps/vit" --u--> "layers/sys-fs"
+"apps/vit" --u--> "libs/tasklib"
+"apps/vit" --u--> "libs/typing-extensions"
+"apps/vit" --u--> "libs/wcwidth"
 "apps/x2goserver" --u--> "layers/perl-libs"
 "apps/x2goserver" --u--> "apps/nx"
 "apps/x2goserver" --u--> "apps/xwininfo"
@@ -5524,10 +6363,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/x2goserver" --u--> "fonts/font-cursor-misc"
 "apps/xemacs" --u--> "layers/X"
 "apps/xemacs" --u--> "apps/eselect-emacs"
-"apps/xemacs" --u--> "libs/nas"
+"apps/xemacs" --u--> "libs/compface"
 "apps/xemacs" --u--> "libs/gpm"
 "apps/xemacs" --u--> "libs/libXaw3d"
 "apps/xemacs" --u--> "libs/motif"
+"apps/xemacs" --u--> "libs/nas"
 "apps/xmms2" --u--> "layers/X"
 "apps/xmms2" --u--> "libs/game-music-emu"
 "apps/xmms2" --u--> "libs/libao"
@@ -5537,8 +6377,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/xmms2" --u--> "apps/fluidsynth"
 "apps/xmms2" --u--> "libs/mac"
 "apps/xscreensaver" --u--> "layers/X"
+"apps/xscreensaver" --u--> "apps/grim"
 "apps/xscreensaver" --u--> "apps/xwininfo"
 "apps/xscreensaver" --u--> "libs/motif"
+"apps/yazi" --u--> "layers/sys-fs"
+"apps/yazi" --u--> "libs/oniguruma"
 "apps/yoshimi" --u--> "layers/X"
 "apps/yoshimi" --u--> "libs/mxml"
 "apps/yoshimi" --u--> "libs/lv2"
@@ -5557,11 +6400,19 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "libs/sdl" --u--> "layers/X"
 "libs/sdl" --u--> "libs/libmikmod"
 "libs/sdl" --u--> "libs/smpeg"
-"libs/sdl" --u--> "apps/timidity"
+"libs/sdl" --u--> "apps/fluidsynth"
 "libs/sdl2" --u--> "layers/X"
-"libs/sdl2" --u--> "apps/timidity"
+"libs/sdl2" --u--> "apps/fluidsynth"
+"apps/86Box" --u--> "layers/qt"
+"apps/86Box" --u--> "layers/qemu"
+"apps/86Box" --u--> "apps/fluidsynth"
+"apps/86Box" --u--> "libs/libsdl3"
+"apps/86Box" --u--> "libs/munt-mt32emu"
+"apps/86Box" --u--> "libs/rtmidi"
 "apps/antimicrox" --u--> "layers/qt"
 "apps/antimicrox" --u--> "libs/sdl2"
+"apps/asusctl" --u--> "layers/X"
+"apps/asusctl" --u--> "libs/sdl2"
 "apps/audacious" --u--> "layers/qt"
 "apps/audacious" --u--> "libs/libbs2b"
 "apps/audacious" --u--> "libs/libsidplayfp"
@@ -5581,9 +6432,6 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/flacon" --u--> "layers/qt"
 "apps/flacon" --u--> "apps/mediainfo"
 "apps/gcdemu" --u--> "apps/cdemu"
-"apps/goneovim" --u--> "layers/X"
-"apps/goneovim" --u--> "apps/neovim"
-"apps/goneovim" --u--> "libs/tiff-compat"
 "apps/gradience" --u--> "layers/gnome-common"
 "apps/gradience" --u--> "libs/build"
 "apps/gradience" --u--> "libs/reportlab"
@@ -5615,7 +6463,11 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/moc" --u--> "libs/libsidplay"
 "apps/moc" --u--> "apps/sndio"
 "apps/moc" --u--> "apps/timidity"
+"apps/neovide" --u--> "layers/X"
+"apps/neovide" --u--> "apps/neovim"
 "apps/nomacs" --u--> "layers/qt"
+"apps/notmuch" --u--> "layers/kde-common"
+"apps/notmuch" --u--> "layers/gnome-common"
 "apps/octave" --u--> "layers/gnome-common"
 "apps/octave" --u--> "layers/kde-common"
 "apps/octave" --u--> "layers/office-common"
@@ -5636,10 +6488,10 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/pidgin" --u--> "libs/farstream"
 "apps/pidgin" --u--> "libs/gst-plugins-v4l2"
 "apps/pidgin" --u--> "libs/gtk-spell"
+"apps/ppsspp" --u--> "layers/X"
+"apps/ppsspp" --u--> "libs/sdl2"
 "apps/qsynth" --u--> "layers/qt"
 "apps/qsynth" --u--> "apps/fluidsynth"
-"apps/RcloneBrowser" --u--> "layers/qt"
-"apps/RcloneBrowser" --u--> "apps/rclone"
 "apps/sauerbraten" --u--> "entity/sauerbraten"
 "apps/sauerbraten" --u--> "layers/X"
 "apps/sauerbraten" --u--> "libs/enet"
@@ -5648,12 +6500,9 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/stellarium" --u--> "libs/indilib"
 "apps/stellarium" --u--> "libs/qxlsx"
 "apps/stellarium" --u--> "libs/tbb"
-"apps/86Box" --u--> "layers/qt"
-"apps/86Box" --u--> "layers/qemu"
-"apps/86Box" --u--> "apps/fluidsynth"
-"apps/86Box" --u--> "libs/libsdl3"
-"apps/86Box" --u--> "libs/munt-mt32emu"
-"apps/86Box" --u--> "libs/rtmidi"
+"apps/wesnoth" --u--> "entity/wesnoth"
+"apps/wesnoth" --u--> "layers/X"
+"apps/wesnoth" --u--> "libs/sdl2"
 "libs/mlt" --u--> "layers/kde-common"
 "libs/mlt" --u--> "libs/ladspa-sdk"
 "libs/mlt" --u--> "libs/libebur128"
@@ -5679,6 +6528,9 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/graphviz" --u--> "apps/tk"
 "apps/gqrx" --u--> "apps/gnuradio"
 "apps/gqrx" --u--> "libs/rtl-sdr"
+"apps/neomutt" --u--> "apps/notmuch"
+"apps/neomutt" --u--> "libs/qgpgme"
+"apps/neomutt" --u--> "apps/tk"
 "apps/sdrpp" --u--> "layers/X"
 "apps/sdrpp" --u--> "libs/glfw"
 "apps/sdrpp" --u--> "libs/rtaudio"
@@ -5697,11 +6549,12 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/neverball" --u--> "libs/sdl2"
 "apps/neverball" --u--> "libs/physfs"
 "apps/nut" --u--> "layers/X"
-"apps/nut" --u--> "entity/uucp"
 "apps/nut" --u--> "entity/nut"
+"apps/nut" --u--> "entity/uucp"
 "apps/nut" --u--> "apps/i2c-tools"
 "apps/nut" --u--> "apps/nagios"
 "apps/nut" --u--> "apps/net-snmp"
+"apps/nut" --u--> "libs/libgpiod"
 "apps/warmux" --u--> "layers/X"
 "apps/warmux" --u--> "libs/sdl"
 "libs/gtkmm" --u--> "layers/X"
@@ -5728,7 +6581,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/deluge" --u--> "layers/X"
 "apps/deluge" --u--> "entity/deluge"
 "apps/deluge" --u--> "libs/twisted"
-"apps/deluge" --u--> "libs/pygame"
+"apps/deluge" --u--> "libs/pkg-resources"
 "apps/doxygen" --u--> "layers/kde-common"
 "apps/doxygen" --u--> "development/gcc"
 "apps/doxygen" --u--> "apps/graphviz"
@@ -5746,8 +6599,7 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/lyx" --u--> "apps/dia"
 "apps/lyx" --u--> "apps/gnumeric"
 "apps/lyx" --u--> "apps/graphviz"
-"apps/museseq" --u--> "layers/qt"
-"apps/museseq" --u--> "layers/kde-kf5"
+"apps/museseq" --u--> "layers/qt5"
 "apps/museseq" --u--> "apps/fluidsynth"
 "apps/museseq" --u--> "apps/lash"
 "apps/museseq" --u--> "libs/dssi"
@@ -5757,6 +6609,14 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/museseq" --u--> "libs/lilv"
 "apps/museseq" --u--> "libs/rtaudio"
 "apps/museseq" --u--> "libs/rubberband"
+"apps/mutt-wizard" --u--> "layers/qt"
+"apps/mutt-wizard" --u--> "apps/pass"
+"apps/mutt-wizard" --u--> "apps/neomutt"
+"apps/mutt-wizard" --u--> "apps/msmtp"
+"apps/mutt-wizard" --u--> "apps/isync"
+"apps/mutt-wizard" --u--> "apps/abook"
+"apps/mutt-wizard" --u--> "apps/lynx"
+"apps/mutt-wizard" --u--> "apps/notmuch"
 "apps/mypaint" --u--> "layers/X"
 "apps/mypaint" --u--> "libs/python-protobuf"
 "apps/mypaint" --u--> "libs/libmypaint"
@@ -5782,10 +6642,24 @@ entity "umbrello" as apps/umbrello << (a,#FF00FF) >> {
 "apps/ardour" --u--> "libs/libsoundtouch"
 "apps/ardour" --u--> "libs/lilv"
 "apps/ardour" --u--> "libs/rubberband"
-"apps/krita" --u--> "layers/kde-apps-minimal"
+"apps/easyeffects" --u--> "layers/kde-common"
+"apps/easyeffects" --u--> "libs/nlohmann_json"
+"apps/easyeffects" --u--> "libs/tbb"
+"apps/easyeffects" --u--> "libs/ladspa-sdk"
+"apps/easyeffects" --u--> "libs/libbs2b"
+"apps/easyeffects" --u--> "libs/libebur128"
+"apps/easyeffects" --u--> "libs/liblo"
+"apps/easyeffects" --u--> "libs/libsoundtouch"
+"apps/easyeffects" --u--> "libs/lilv"
+"apps/easyeffects" --u--> "apps/rnnoise"
+"apps/easyeffects" --u--> "apps/calf"
+"apps/krita" --u--> "layers/kde-common"
+"apps/krita" --u--> "layers/sci-libs"
+"apps/krita" --u--> "libs/babl-gegl"
 "apps/krita" --u--> "libs/libmypaint"
 "apps/krita" --u--> "libs/mlt"
 "apps/krita" --u--> "libs/ocio-oiio"
+"apps/krita" --u--> "libs/quazip"
 "apps/krita" --u--> "libs/xsimd"
 "apps/qtractor" --u--> "layers/qt"
 "apps/qtractor" --u--> "libs/aubio"
