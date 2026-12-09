@@ -5497,6 +5497,33 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-cline
+    category: "apps"
+    name: "cline"
+    version: "3.0.76"
+    uri:
+      - https://cline.bot/ https://github.com/cline/cline
+    license: "Apache-2.0"
+    description: "Cline, an autonomous AI coding agent for the terminal"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-util/cline-bin
+    overlays:
+      - enable: "bentoo"
+    provides:
+      - category: "dev-util"
+        name: "cline-bin"
+        version: ">=0"
+    atoms:
+      - atom: "dev-util/cline-bin"
+        license: "Apache-2.0"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
   - &apps-cloudflare-warp
     category: "apps"
     name: "cloudflare-warp"
