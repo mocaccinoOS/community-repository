@@ -19793,6 +19793,36 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-herdr
+    category: "apps"
+    name: "herdr"
+    version: "0.9.5"
+    uri:
+      - https://herdr.dev
+      - https://github.com/herdrdev/herdr
+    license: "Apache-2.0 MIT 0BSD Unicode-3.0 Unicode-DFS-2016 WTFPL-2 ZLIB || ( Apache-2.0 BSD-2 ) || ( Apache-2.0 Boost-1.0 )"
+    description: "Terminal workspace manager for AI coding agents"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-util/herdr
+    overlays:
+      - enable: "gentoo-zh"
+    provides:
+      - category: "dev-util"
+        name: "herdr"
+        version: ">=0"
+    atoms:
+      - atom: "dev-util/herdr"
+        accept_keywords: "~amd64"
+    inner_build_reqs:
+      - dev-lang/rust-bin
+      - dev-lang/zig-bin:0.16
+    requires:
+      - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
   # User interface no longer available for hplip (Qt5 is dead)
   - category: "apps"
     name: "hplip"
