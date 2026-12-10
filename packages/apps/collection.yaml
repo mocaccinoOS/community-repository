@@ -12088,6 +12088,47 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-librewolf
+    category: "apps"
+    name: "librewolf"
+    version: "162.0_p1"
+    uri:
+      - https://librewolf.net/
+    license: "MPL-2.0 GPL-2 LGPL-2.1"
+    description: "LibreWolf Web Browser"
+    labels:
+      appstream.id: "io.gitlab.librewolf-community"
+      emerge.jobs: "1"
+      emerge.packages: >-
+        www-client/librewolf
+    overlays:
+      - enable: "librewolf"
+    provides:
+      - category: "www-client"
+        name: "librewolf"
+        version: ">=0"
+    atoms:
+      - atom: "www-client/librewolf"
+        use: "clang hardened system-av1 system-harfbuzz system-icu system-jpeg system-libevent system-libvpx system-webp X gmp-autoupdate jumbo-build"
+        accept_keywords: "~amd64"
+    env:
+      - LLVM_VERSION=22
+    portage_env: |
+      USE="-llvm_slot_20 -llvm_slot_21 llvm_slot_22 -llvm_slot_23"
+    inner_build_reqs:
+      - dev-build/autoconf:2.1
+      - llvm-core/lld:${LLVM_VERSION}
+      - llvm-core/lld-toolchain-symlinks:${LLVM_VERSION}
+      - >=dev-lang/rust-bin-1.95.0
+      - dev-util/cbindgen
+      - net-libs/nodejs
+      - dev-lang/nasm
+      - virtual/freedesktop-icon-theme
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   - &apps-trash-cli
     category: "apps"
     name: "trash-cli"
