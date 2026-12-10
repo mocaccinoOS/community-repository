@@ -19826,7 +19826,7 @@ packages:
   - &apps-heroic-bin
     category: "apps"
     name: "heroic-bin"
-    version: "2.22.4"
+    version: "2.22.4+1"
     uri:
       - https://heroicgameslauncher.com
       - https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher
@@ -19844,8 +19844,11 @@ packages:
     atoms:
       - atom: "games-util/heroic-bin"
         accept_keywords: "~amd64"
+    inner_build_reqs:
+      - media-fonts/freefont
     requires:
       - <<: *layers-X
+      - <<: *fonts-freefont
     build_requires:
       - <<: *layers-X
 
