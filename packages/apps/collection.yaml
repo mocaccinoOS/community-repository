@@ -19823,6 +19823,32 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-heroic-bin
+    category: "apps"
+    name: "heroic-bin"
+    version: "2.22.4"
+    uri:
+      - https://heroicgameslauncher.com
+      - https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher
+    license: "GPL-3+"
+    description: "GOG and Epic Games Launcher for Linux"
+    labels:
+      appstream.id: "com.heroicgameslauncher.hgl"
+      emerge.jobs: "1"
+      emerge.packages: >-
+        games-util/heroic-bin
+    provides:
+      - category: "games-util"
+        name: "heroic-bin"
+        version: ">=0"
+    atoms:
+      - atom: "games-util/heroic-bin"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   # User interface no longer available for hplip (Qt5 is dead)
   - category: "apps"
     name: "hplip"
