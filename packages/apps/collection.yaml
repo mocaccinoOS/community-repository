@@ -22093,6 +22093,34 @@ packages:
     build_requires:
       - <<: *layers-qt
 
+  - &apps-musikcube
+    category: "apps"
+    name: "musikcube"
+    version: "3.0.5"
+    uri:
+      - https://github.com/clangen/musikcube
+    license: "BSD"
+    description: "Excellent terminal music player, support almost every known sound system"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        media-sound/musikcube
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "media-sound"
+        name: "musikcube"
+        version: ">=0"
+    atoms:
+      - atom: "media-sound/musikcube"
+        use: "alsa libopenmpt mpris"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+      - <<: *libs-libopenmpt
+    build_requires:
+      - <<: *layers-X
+
   - &apps-calf
     category: "apps"
     name: "calf"
