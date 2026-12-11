@@ -10857,6 +10857,42 @@ packages:
     build_requires:
       - <<: *layers-qt
 
+  - &apps-rtorrent
+    category: "apps"
+    name: "rtorrent"
+    version: "0.16.28-r1"
+    uri:
+      - https://rtorrent.net
+    license: "GPL-2"
+    description: "BitTorrent Client using libtorrent"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-libs/udns
+        net-libs/libtorrent
+        net-p2p/rtorrent
+    provides:
+      - category: "net-libs"
+        name: "udns"
+        version: ">=0"
+      - category: "net-libs"
+        name: "libtorrent"
+        version: ">=0"
+      - category: "net-p2p"
+        name: "rtorrent"
+        version: ">=0"
+    atoms:
+      - atom: "net-libs/udns"
+        use: "tools"
+      - atom: "net-libs/libtorrent"
+      - atom: "net-p2p/rtorrent"
+        use: "ncurses"
+    requires:
+      - <<: *layers-system-x
+      - <<: *libs-nlohmann_json
+    build_requires:
+      - <<: *layers-system-x
+
   - &apps-qdirstat
     category: "apps"
     name: "qdirstat"
