@@ -2585,6 +2585,29 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &libs-libnet
+    category: "libs"
+    name: "libnet"
+    version: "1.3-r1"
+    uri:
+      - https://github.com/libnet/libnet
+    license: "BSD BSD-2"
+    description: "Library for commonly used low-level network functions"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-libs/libnet
+    provides:
+      - category: "net-libs"
+        name: "libnet"
+        version: ">=0"
+    atoms:
+      - atom: "net-libs/libnet"
+    requires:
+      - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
   - &libs-libopusenc
     category: "libs"
     name: "libopusenc"
@@ -13776,29 +13799,6 @@ packages:
       - <<: *libs-tinyxml2
     build_requires:
       - <<: *layers-X
-
-  - &libs-libnet
-    category: "libs"
-    name: "libnet"
-    version: "1.3-r1"
-    uri:
-      - https://github.com/libnet/libnet
-    license: "BSD BSD-2"
-    description: "Library for commonly used low-level network functions"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        net-libs/libnet
-    provides:
-      - category: "net-libs"
-        name: "libnet"
-        version: ">=0"
-    atoms:
-      - atom: "net-libs/libnet"
-    requires:
-      - <<: *layers-system-x
-    build_requires:
-      - <<: *layers-system-x
 
   - &libs-libmikmod
     category: "libs"
