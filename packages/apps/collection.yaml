@@ -18387,32 +18387,6 @@ packages:
     build_requires:
       - <<: *layers-X
 
-  - &apps-dopewars
-    category: "apps"
-    name: "dopewars"
-    version: "1.6.2-r1"
-    uri:
-      - https://dopewars.sourceforge.io/
-    license: "GPL-2+"
-    description: "Re-Write of the game Drug Wars"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        games-strategy/dopewars
-    provides:
-      - category: "games-strategy"
-        name: "dopewars"
-        version: ">=0"
-    atoms:
-      - atom: "games-strategy/dopewars"
-        use: "ncurses sdl -gtk -gnome"
-        accept_keywords: "~amd64"
-    requires:
-      - <<: *layers-X
-      - <<: *libs-sdl2
-    build_requires:
-      - <<: *layers-X
-
   - &apps-waydroid-gapps
     category: "apps"
     name: "waydroid-gapps"
@@ -21960,6 +21934,32 @@ packages:
       # - <<: *apps-timidity
     requires:
       - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
+  - &apps-dopewars
+    category: "apps"
+    name: "dopewars"
+    version: "1.6.2-r1"
+    uri:
+      - https://dopewars.sourceforge.io/
+    license: "GPL-2+"
+    description: "Re-Write of the game Drug Wars"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        games-strategy/dopewars
+    provides:
+      - category: "games-strategy"
+        name: "dopewars"
+        version: ">=0"
+    atoms:
+      - atom: "games-strategy/dopewars"
+        use: "ncurses sdl -gtk -gnome"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+      - <<: *libs-sdl2
     build_requires:
       - <<: *layers-X
 
