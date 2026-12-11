@@ -6535,6 +6535,32 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-ettercap
+    category: "apps"
+    name: "ettercap"
+    version: "0.8.5.2"
+    uri:
+      - https://github.com/Ettercap/ettercap
+    license: "GPL-2+"
+    description: "Suite for man in the middle attacks"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-analyzer/ettercap
+    provides:
+      - category: "net-analyzer"
+        name: "ettercap"
+        version: ">=0"
+    atoms:
+      - atom: "net-analyzer/ettercap"
+        use: "ncurses plugins -gtk -geoip -ipv6"
+    requires:
+      - <<: *layers-sys-fs
+      - <<: *libs-libnet
+    build_requires:
+      - <<: *layers-sys-fs
+
+
   - category: "apps"
     name: "ext4magic"
     version: "0.3.2-r2+1"
@@ -9557,31 +9583,6 @@ packages:
       - <<: *layers-system-x
     build_requires:
       - <<: *layers-system-x
-
-  - &apps-ettercap
-    category: "apps"
-    name: "ettercap"
-    version: "0.8.5.2"
-    uri:
-      - https://github.com/Ettercap/ettercap
-    license: "GPL-2+"
-    description: "Suite for man in the middle attacks"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        net-analyzer/ettercap
-    provides:
-      - category: "net-analyzer"
-        name: "ettercap"
-        version: ">=0"
-    atoms:
-      - atom: "net-analyzer/ettercap"
-        use: "ncurses plugins -gtk -geoip -ipv6"
-    requires:
-      - <<: *layers-sys-fs
-      - <<: *libs-libnet
-    build_requires:
-      - <<: *layers-sys-fs
 
   - &apps-nmap
     category: "apps"
