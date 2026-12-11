@@ -13434,6 +13434,32 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-zellij
+    category: "apps"
+    name: "zellij"
+    version: "0.46.1"
+    uri:
+      - https://zellij.dev/
+      - https://github.com/zellij-org/zellij
+    license: "MIT"
+    description: "A terminal workspace with batteries included"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-misc/zellij
+    provides:
+      - category: "app-misc"
+        name: "zellij"
+        version: ">=0"
+    atoms:
+      - atom: "app-misc/zellij"
+        use: "system-sqlite"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
   - category: "apps"
     name: "zoitechat"
     version: "2.19.1"
