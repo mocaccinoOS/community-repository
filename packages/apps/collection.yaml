@@ -22019,21 +22019,43 @@ packages:
       - <<: *buildbase-mocaccino-lts-sources
     requires_final_images: true
 
+  - &libs-libopenmpt
+    category: "libs"
+    name: "libopenmpt"
+    version: "0.8.6"
+    uri:
+      - https://lib.openmpt.org/libopenmpt/
+    license: "BSD"
+    description: "Library to decode tracked music files (modules)"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        media-libs/libopenmpt
+    provides:
+      - category: "media-libs"
+        name: "libopenmpt"
+        version: ">=0"
+    atoms:
+      - atom: "media-libs/libopenmpt"
+        use: "mp3 ogg vorbis zlib"
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   - category: "apps"
     name: "audacious"
-    version: "4.6.2"
+    version: "4.6.2+1"
     uri:
       - https://audacious-media-player.org
       - http://ampache-browser.org
       - https://github.com/ampache-browser/ampache_browser
       - http://bio2jack.sourceforge.net/
-      - https://lib.openmpt.org/libopenmpt/
     license: "BSD BSD-2 LGPL-2.1 GPL-2+ GPL-3 GPL-3+"
     description: |
       Audacious Player - Your music, your way, no exceptions
       Ampache desktop client library
       A library for porting blocked I/O OSS/ALSA audio applications to JACK
-      Library to decode tracked music files (modules)
     labels:
       appstream.id: "org.atheme.audacious"
       emerge.jobs: "1"
@@ -22050,9 +22072,6 @@ packages:
       - category: "media-libs"
         name: "ampache_browser"
         version: ">=0"
-      - category: "media-libs"
-        name: "libopenmpt"
-        version: ">=0"
       - category: "virtual"
         name: "freedesktop-icon-theme"
         version: ">=0"
@@ -22065,13 +22084,12 @@ packages:
         use: "aac alsa ampache bs2b cdda cue ffmpeg flac fluidsynth gme http jack openmpt lame libnotify libsamplerate mms modplug mp3 nls opengl pulseaudio qt6 scrobbler sdl sid sndfile soxr speedpitch streamtuner vorbis wavpack # gtk lirc"
       - atom: "media-libs/ampache_browser"
         use: "nls qt6 # gtk"
-      - atom: "media-libs/libopenmpt"
-        use: "examples mp3 ogg vorbis zlib"
     requires:
       - <<: *layers-qt
       - <<: *libs-libbs2b
       - <<: *libs-libsidplayfp
       - <<: *apps-fluidsynth
+      - <<: *libs-libopenmpt
     build_requires:
       - <<: *layers-qt
 
