@@ -6587,6 +6587,32 @@ packages:
     build_requires:
       - <<: *layers-sys-fs
 
+  - &apps-eza
+    category: "apps"
+    name: "eza"
+    version: "0.23.4"
+    uri:
+      - https://eza.rocks
+      - https://github.com/eza-community/eza
+    license: "EUPL-1.2"
+    description: "A modern, maintained replacement for ls"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        sys-apps/eza
+    provides:
+      - category: "sys-apps"
+        name: "eza"
+        version: ">=0"
+    atoms:
+      - atom: "sys-apps/eza"
+        use: "git"
+    requires:
+      - <<: *layers-X
+      - <<: *libs-libgit2
+    build_requires:
+      - <<: *layers-X
+
 
   - category: "apps"
     name: "ext4magic"
