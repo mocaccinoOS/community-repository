@@ -4726,6 +4726,33 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-arduino-ide
+    category: "apps"
+    name: "arduino-ide"
+    version: "2.3.11"
+    uri:
+      - https://www.arduino.cc/en/software
+      - https://github.com/arduino/arduino-ide
+    license: "AGPL-3"
+    description: "Arduino IDE 2.x - A modern open-source IDE for Arduino development"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-embedded/arduino-ide
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "dev-embedded"
+        name: "arduino-ide"
+        version: ">=0"
+    atoms:
+      - atom: "dev-embedded/arduino-ide"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   - &apps-argouml
     category: "apps"
     name: "argouml"
