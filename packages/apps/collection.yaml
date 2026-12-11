@@ -9558,31 +9558,6 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
-  - &apps-arping
-    category: "apps"
-    name: "arping"
-    version: "2.25"
-    uri:
-      - https://www.habets.pp.se/synscan/programs.php?prog=arping
-    license: "GPL-2+"
-    description: "Utility to see if a specific IP is taken and what MAC owns it"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        net-analyzer/arping
-    provides:
-      - category: "net-analyzer"
-        name: "arping"
-        version: ">=0"
-    atoms:
-      - atom: "net-analyzer/arping"
-        use: "seccomp"
-    requires:
-      - <<: *layers-sys-fs
-      - <<: *libs-libnet
-    build_requires:
-      - <<: *layers-sys-fs
-
   - &apps-ettercap
     category: "apps"
     name: "ettercap"
