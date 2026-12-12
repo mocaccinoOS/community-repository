@@ -9496,6 +9496,30 @@ packages:
     build_requires:
       - <<: *layers-sys-fs
 
+  - &apps-mtr
+    category: "apps"
+    name: "mtr"
+    version: "0.96-r1"
+    uri:
+      - https://www.bitwizard.nl/mtr/
+    license: "GPL-2"
+    description: "My TraceRoute, an Excellent network diagnostic tool"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-analyzer/mtr
+    provides:
+      - category: "net-analyzer"
+        name: "mtr"
+        version: ">=0"
+    atoms:
+      - atom: "net-analyzer/mtr"
+        use: "ipinfo ipv6"
+    requires:
+      - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
   - &apps-mullvad-browser-bin
     category: "apps"
     name: "mullvad-browser-bin"
