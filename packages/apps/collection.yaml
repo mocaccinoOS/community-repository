@@ -5648,6 +5648,38 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-clamui
+    category: "apps"
+    name: "clamui"
+    version: "0.6.2"
+    uri:
+      - https://github.com/linx-systems/clamui
+      - https://clamui.com
+    license: "MIT"
+    description: "Desktop interface for the ClamAV antivirus scanner"
+    labels:
+      appstream.id: "io.github.linx_systems.ClamUI"
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-antivirus/clamui
+    overlays:
+      - enable: "Miezhiko"
+    provides:
+      - category: "app-antivirus"
+        name: "clamui"
+        version: ">=0"
+    atoms:
+      - atom: "app-antivirus/clamui"
+        accept_keywords: "~amd64"
+    inner_build_reqs:
+      - net-libs/nodejs
+      - sys-apps/yarn
+    requires:
+      - <<: *layers-gnome-common
+      - <<: *apps-clamav
+    build_requires:
+      - <<: *layers-gnome-common
+
   - &apps-cline
     category: "apps"
     name: "cline"
