@@ -4116,6 +4116,33 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &libs-urwid
+    category: "libs"
+    name: "urwid"
+    version: "5.2.1"
+    uri:
+      - https://urwid.org/
+      - https://pypi.org/project/urwid/
+    license: "LGPL-2.1"
+    description: "Curses-based user interface library for Python"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-python/urwid
+    provides:
+      - category: "dev-python"
+        name: "urwid"
+        version: ">=0"
+    atoms:
+      - atom: "dev-python/urwid"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-system-x
+      - <<: *libs-typing-extensions
+      - <<: *libs-wcwidth
+    build_requires:
+      - <<: *layers-system-x
+
   - &libs-utfcpp
     category: "libs"
     name: "utfcpp"
@@ -11605,6 +11632,33 @@ packages:
       - <<: *layers-X
     build_requires:
       - <<: *layers-X
+
+  - &apps-s-tui
+    category: "apps"
+    name: "s-tui"
+    version: "1.5.0"
+    uri:
+      - https://amanusk.github.io/s-tui/
+    license: "GPL-2"
+    description: "Stress-Terminal UI monitoring tool"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-admin/s-tui
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "app-admin"
+        name: "s-tui"
+        version: ">=0"
+    atoms:
+      - atom: "app-admin/s-tui"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-sys-fs
+      - <<: *libs-urwid
+    build_requires:
+      - <<: *layers-sys-fs
 
   - &apps-scour
     category: "apps"
@@ -21857,7 +21911,7 @@ packages:
 
   - category: "apps"
     name: "vit"
-    version: "2.3.5+1"
+    version: "2.3.5+2"
     uri:
       - https://github.com/vit-project/vit
     license: "MIT"
@@ -21870,15 +21924,13 @@ packages:
       - category: "app-misc"
         name: "vit"
         version: ">=0"
-      - category: "dev-python"
-        name: "urwid"
-        version: ">=0"
     atoms:
       - atom: "app-misc/vit"
         accept_keywords: "~amd64"
     requires:
       - <<: *layers-sys-fs
       - <<: *libs-tasklib
+      - <<: *libs-urwid
       - <<: *libs-typing-extensions
       - <<: *libs-wcwidth
     build_requires:
