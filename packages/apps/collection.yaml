@@ -8948,6 +8948,34 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-lazygit
+    category: "apps"
+    name: "lazygit"
+    version: "0.67.0"
+    uri:
+      - https://github.com/jesseduffield/lazygit
+    license: "MIT"
+    description: "Simple terminal UI for git commands"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-vcs/lazygit
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "dev-vcs"
+        name: "lazygit"
+        version: ">=0"
+    atoms:
+      - atom: "dev-vcs/lazygit"
+        accept_keywords: "~amd64"
+    inner_build_reqs:
+      - dev-lang/go
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - &apps-leocad
     category: "apps"
     name: "leocad"
