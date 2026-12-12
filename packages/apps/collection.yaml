@@ -13615,6 +13615,31 @@ packages:
     build_requires:
       - <<: *layers-gnome-common
 
+
+  - &apps-zoxide
+    category: "apps"
+    name: "zoxide"
+    version: "0.11.0"
+    uri:
+      - https://github.com/ajeetdsouza/zoxide
+    license: "MIT"
+    description: "A smarter cd command for your terminal"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-shells/zoxide
+    provides:
+      - category: "app-shells"
+        name: "zoxide"
+        version: ">=0"
+    atoms:
+      - atom: "app-shells/zoxide"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - category: "apps"
     name: "zsh"
     version: "5.9.2"
