@@ -15529,6 +15529,29 @@ packages:
     build_requires:
       - <<: *layers-gnome-common
 
+  - &apps-git-delta
+    category: "apps"
+    name: "git-delta"
+    version: "0.19.2"
+    uri:
+      - https://github.com/dandavison/delta
+    license: "MIT"
+    description: "Syntax-highlighting pager for git"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-util/git-delta
+    provides:
+      - category: "dev-util"
+        name: "git-delta"
+        version: ">=0"
+    requires:
+      - <<: *layers-sys-fs
+      - <<: *libs-libgit2
+      - <<: *libs-oniguruma
+    build_requires:
+      - <<: *layers-sys-fs
+
   # Install additional packages for optional runtime features:
   #   dev-python/notify2 for enable desktop notifications
   #   dev-python/send2trash for enables Send to Trash feature
