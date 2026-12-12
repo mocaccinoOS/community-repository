@@ -4116,33 +4116,6 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
-  - &libs-urwid
-    category: "libs"
-    name: "urwid"
-    version: "5.2.1"
-    uri:
-      - https://urwid.org/
-      - https://pypi.org/project/urwid/
-    license: "LGPL-2.1"
-    description: "Curses-based user interface library for Python"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        dev-python/urwid
-    provides:
-      - category: "dev-python"
-        name: "urwid"
-        version: ">=0"
-    atoms:
-      - atom: "dev-python/urwid"
-        accept_keywords: "~amd64"
-    requires:
-      - <<: *layers-system-x
-      - <<: *libs-typing-extensions
-      - <<: *libs-wcwidth
-    build_requires:
-      - <<: *layers-system-x
-
   - &libs-utfcpp
     category: "libs"
     name: "utfcpp"
@@ -4313,6 +4286,33 @@ packages:
         use: "native-extensions verify-provenance"
     requires:
       - <<: *layers-system-x
+    build_requires:
+      - <<: *layers-system-x
+
+  - &libs-urwid
+    category: "libs"
+    name: "urwid"
+    version: "5.2.1"
+    uri:
+      - https://urwid.org/
+      - https://pypi.org/project/urwid/
+    license: "LGPL-2.1"
+    description: "Curses-based user interface library for Python"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-python/urwid
+    provides:
+      - category: "dev-python"
+        name: "urwid"
+        version: ">=0"
+    atoms:
+      - atom: "dev-python/urwid"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-system-x
+      - <<: *libs-typing-extensions
+      - <<: *libs-wcwidth
     build_requires:
       - <<: *layers-system-x
 
