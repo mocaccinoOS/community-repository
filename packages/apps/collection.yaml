@@ -8090,6 +8090,27 @@ packages:
     build_requires:
       - <<: *layers-X
 
+  - &apps-iftop
+    category: "apps"
+    name: "iftop"
+    version: "1.0_pre4-r5"
+    uri:
+      - https://pdw.ex-parrot.com/iftop/
+    license: "GPL-2"
+    description: "Display bandwidth usage on an interface"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-analyzer/iftop
+    provides:
+      - category: "net-analyzer"
+        name: "iftop"
+        version: ">=0"
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - &apps-igt-gpu-tools
     category: "apps"
     name: "igt-gpu-tools"
