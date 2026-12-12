@@ -7902,6 +7902,30 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-hyperfine
+    category: "apps"
+    name: "hyperfine"
+    version: "2.0.0"
+    uri:
+      - https://github.com/sharkdp/hyperfine
+    license: "Apache-2.0 MIT"
+    description: "A command-line benchmarking tool"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-benchmarks/hyperfine
+    provides:
+      - category: "app-benchmarks"
+        name: "hyperfine"
+        version: ">=0"
+    atoms:
+      - atom: "app-benchmarks/hyperfine"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - &apps-httrack
     category: "apps"
     name: "httrack"
