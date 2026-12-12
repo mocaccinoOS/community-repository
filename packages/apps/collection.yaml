@@ -9527,6 +9527,34 @@ packages:
       - <<: *layers-kde-common
 
   - category: "apps"
+    name: "markpad"
+    version: "2.9.4"
+    uri:
+      - https://markpad.dev
+    license: "BSD MITNFA"
+    description: "Lightweight Markdown viewer and text editor"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-editors/markpad
+    overlays:
+      - enable: "mocaccino-overlay"
+    provides:
+      - category: "app-editors"
+        name: "markpad"
+        version: ">=0"
+    atoms:
+      - atom: "app-editors/markpad"
+        license: "MITNFA"
+        accept_keywords: "~amd64"
+    inner_build_reqs:
+      - net-libs/nodejs
+    requires:
+      - <<: *layers-gnome-common
+    build_requires:
+      - <<: *layers-gnome-common
+
+  - category: "apps"
     name: "mcron"
     version: "0.7.2"
     uri:
