@@ -4676,30 +4676,6 @@ packages:
     build_requires:
       - <<: *buildbase-sys-fs
 
-  - &apps-astyle
-    category: "apps"
-    name: "astyle"
-    version: "3.6.7"
-    uri:
-      - http://astyle.sourceforge.net/
-    license: "MIT"
-    description: "Artistic Style is a re-indenter and reformatter for C++, C and Java source code"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        dev-util/astyle
-    provides:
-      - category: "dev-util"
-        name: "astyle"
-        version: ">=0"
-    atoms:
-      - atom: "dev-util/astyle"
-        use: "java"
-    requires:
-      - <<: *layers-java
-    build_requires:
-      - <<: *layers-java
-
   - &apps-apcupsd
     category: "apps"
     name: "apcupsd"
@@ -4777,6 +4753,55 @@ packages:
       - <<: *layers-java
     build_requires:
       - <<: *layers-java
+
+  - &apps-astyle
+    category: "apps"
+    name: "astyle"
+    version: "3.6.7"
+    uri:
+      - http://astyle.sourceforge.net/
+    license: "MIT"
+    description: "Artistic Style is a re-indenter and reformatter for C++, C and Java source code"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        dev-util/astyle
+    provides:
+      - category: "dev-util"
+        name: "astyle"
+        version: ">=0"
+    atoms:
+      - atom: "dev-util/astyle"
+        use: "java"
+    requires:
+      - <<: *layers-java
+    build_requires:
+      - <<: *layers-java
+
+  - &apps-atuin
+    category: "apps"
+    name: "atuin"
+    version: "18.24.5"
+    uri:
+      - https://atuin.sh
+      - https://github.com/atuinsh/atuin
+    license: "MIT"
+    description: "Shell history manager supporting encrypted synchronisation"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        app-shells/atuin
+    provides:
+      - category: "app-shells"
+        name: "atuin"
+        version: ">=0"
+    atoms:
+      - atom: "app-shells/atuin"
+        use: "client daemon sync system-sqlite -server -ai"
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
 
   - &apps-argyllcms
     category: "apps"
