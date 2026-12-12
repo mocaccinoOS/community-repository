@@ -4844,6 +4844,27 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-bandwhich
+    category: "apps"
+    name: "bandwhich"
+    version: "0.23.1"
+    uri:
+      - https://github.com/imsnif/bandwhich
+    license: "MIT"
+    description: "Terminal bandwidth utilization tool"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-analyzer/bandwhich
+    provides:
+      - category: "net-analyzer"
+        name: "bandwhich"
+        version: ">=0"
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - &apps-badwolf
     category: "apps"
     name: "badwolf"
