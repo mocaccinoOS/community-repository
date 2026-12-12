@@ -7124,6 +7124,34 @@ packages:
     build_requires:
       - <<: *layers-gnome-common
 
+  - &apps-gdu
+    category: "apps"
+    name: "gdu"
+    version: "5.39.0"
+    uri:
+      - https://github.com/dundee/gdu
+    license: "Apache-2.0 BSD BSD-2 MIT"
+    description: "Fast disk usage analyzer with console interface written in Go"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        sys-fs/gdu
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "sys-fs"
+        name: "gdu"
+        version: ">=0"
+    atoms:
+      - atom: "sys-fs/gdu"
+        accept_keywords: "~amd64"
+    inner_build_reqs:
+      - dev-lang/go
+    requires:
+      - <<: *layers-sys-fs
+    build_requires:
+      - <<: *layers-sys-fs
+
   - category: "apps"
     name: "geeqie"
     version: "2.6.1-r1+3"
