@@ -9093,6 +9093,34 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - &apps-lact
+    category: "apps"
+    name: "lact"
+    version: "0.10.1"
+    uri:
+      - https://github.com/ilya-zlobintsev/LACT
+    license: "MIT"
+    description: "Linux GPU Control Application"
+    labels:
+      appstream.id: "io.github.ilya_zlobintsev.LACT"
+      emerge.jobs: "1"
+      emerge.packages: >-
+        sys-apps/lact
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "sys-apps"
+        name: "lact"
+        version: ">=0"
+    atoms:
+      - atom: "sys-apps/lact"
+        use: "gui video_cards_nvidia -test"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-gnome-common
+    build_requires:
+      - <<: *layers-gnome-common
+
   - &apps-lazygit
     category: "apps"
     name: "lazygit"
