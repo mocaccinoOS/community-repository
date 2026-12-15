@@ -12344,6 +12344,32 @@ packages:
     build_requires:
       - <<: *layers-sys-fs
 
+  - category: "apps"
+    name: "tailtray"
+    version: "0.2.33"
+    uri:
+      - https://github.com/SneWs/tail-tray
+    license: "GPL-3"
+    description: "Tailscale tray menu and UI"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        net-vpn/tailtray
+    overlays:
+      - enable: "mocaccino-overlay"
+    provides:
+      - category: "net-vpn"
+        name: "tailtray"
+        version: ">=0"
+    atoms:
+      - atom: "net-vpn/tailtray"
+        accept_keywords: "~amd64"
+        use: "notifications"
+    requires:
+      - <<: *layers-kde-common
+    build_requires:
+      - <<: *layers-kde-common
+
   - &apps-task
     category: "apps"
     name: "task"
