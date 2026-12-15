@@ -24568,6 +24568,33 @@ packages:
     requires_final_images: true
 
   - category: "apps"
+    name: "logi-wheel-gui"
+    version: "0.42.6"
+    uri:
+      - https://github.com/mescon/logitech-trueforce-linux-driver
+    license: "GPL-3+"
+    description: "Desktop GUI for Logitech TrueForce wheels (RS50, G PRO, G923)"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        games-util/logi-wheel-gui
+    overlays:
+      - enable: "mocaccino-overlay"
+    provides:
+      - category: "games-util"
+        name: "logi-wheel-gui"
+        version: ">=0"
+    atoms:
+      - atom: "games-util/logi-wheel-gui"
+        accept_keywords: "~amd64"
+    prepare:
+      - sed -i '/>=games-util\/logitech-trueforce-modules-/d' /var/db/repos/mocaccino-overlay/games-util/logi-wheel-gui/logi-wheel-gui-*.ebuild
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-gnome-common
+
+  - category: "apps"
     name: "logitech-linux-rpm-led"
     version: "1.3.4"
     uri:
