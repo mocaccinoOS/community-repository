@@ -7962,6 +7962,32 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
+  - category: "apps"
+    name: "hummingbird"
+    version: "0.4.1"
+    uri:
+      - https://github.com/hummingbird-player/hummingbird
+    license: "Apache-2.0"
+    description: "Modern music player written in Rust using GPUI"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        media-sound/hummingbird
+    overlays:
+      - enable: "mocaccino-overlay"
+    provides:
+      - category: "media-sound"
+        name: "hummingbird"
+        version: ">=0"
+    atoms:
+      - atom: "media-sound/hummingbird"
+        accept_keywords: "~amd64"
+        use: "libre-services"
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   - &apps-hyperfine
     category: "apps"
     name: "hyperfine"
