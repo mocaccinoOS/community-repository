@@ -4316,33 +4316,6 @@ packages:
     build_requires:
       - <<: *layers-system-x
 
-  - &libs-urwid
-    category: "libs"
-    name: "urwid"
-    version: "5.2.1"
-    uri:
-      - https://urwid.org/
-      - https://pypi.org/project/urwid/
-    license: "LGPL-2.1"
-    description: "Curses-based user interface library for Python"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        dev-python/urwid
-    provides:
-      - category: "dev-python"
-        name: "urwid"
-        version: ">=0"
-    atoms:
-      - atom: "dev-python/urwid"
-        accept_keywords: "~amd64"
-    requires:
-      - <<: *layers-system-x
-      - <<: *libs-typing-extensions
-      - <<: *libs-wcwidth
-    build_requires:
-      - <<: *layers-system-x
-
   - &libs-wxGTK
     category: "libs"
     name: "wxGTK"
@@ -15800,28 +15773,6 @@ packages:
   # Install additional packages for optional runtime features:
   #   dev-python/notify2 for enable desktop notifications
   #   dev-python/send2trash for enables Send to Trash feature
-  - &apps-git-delta
-    category: "apps"
-    name: "git-delta"
-    version: "0.19.2"
-    uri:
-      - https://github.com/dandavison/delta
-    license: "MIT"
-    description: "Syntax-highlighting pager for git"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        dev-util/git-delta
-    provides:
-      - category: "dev-util"
-        name: "git-delta"
-        version: ">=0"
-    requires:
-      - <<: *layers-sys-fs
-      - <<: *libs-libgit2
-      - <<: *libs-oniguruma
-    build_requires:
-      - <<: *layers-sys-fs
 
   - &apps-git-cola
     category: "apps"
