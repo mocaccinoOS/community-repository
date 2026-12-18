@@ -11529,6 +11529,9 @@ packages:
         dev-qt/qt-creator
     provides:
       - category: "dev-qt"
+        name: "qtcanvaspainter"
+        version: ">=0"
+      - category: "dev-qt"
         name: "qt-creator"
         version: ">=0"
       - category: "dev-qt"
@@ -17607,6 +17610,9 @@ packages:
       - category: "app-emulation"
         name: "pcem"
         version: ">=0"
+      - category: "net-libs"
+        name: "libslirp"
+        version: ">=0"
     atoms:
       - atom: "app-emulation/pcem"
         use: "alsa networking"
@@ -18394,6 +18400,9 @@ packages:
         version: ">=0"
       - category: "dev-libs"
         name: "dulwich"
+        version: ">=0"
+      - category: "dev-libs"
+        name: "unidecode"
         version: ">=0"
     atoms:
       - atom: "app-text/sigil"
@@ -22785,6 +22794,7 @@ packages:
         use: "activities charts crypt fontconfig gemini gsl import-filter lcms okular pdf phonon spacenav truetype X karbon sheets stage words"
         accept_keywords: "~amd64"
     inner_build_reqs:
+      # okular in layers/plasma
       - kde-apps/okular
       - kde-frameworks/extra-cmake-modules
     requires:
@@ -22793,7 +22803,6 @@ packages:
       - <<: *apps-pstoedit
       - <<: *libs-libvisio
     build_requires:
-      # okular in layers/plasma
       - <<: *buildbase-kde-common
       - <<: *layerbase-office-common
     requires_final_images: true
