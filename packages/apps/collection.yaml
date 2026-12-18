@@ -24586,7 +24586,7 @@ packages:
 
   - category: "apps"
     name: "logi-wheel-gui"
-    version: "0.42.6"
+    version: 0.42.6+1
     uri:
       - https://github.com/mescon/logitech-trueforce-linux-driver
     license: "GPL-3+"
@@ -24599,9 +24599,14 @@ packages:
       - enable: "mocaccino-overlay"
     provides:
       - category: "games-util"
+        name: "logi-wheel"
+        version: ">=0"
+      - category: "games-util"
         name: "logi-wheel-gui"
         version: ">=0"
     atoms:
+      - atom: "games-util/logi-wheel"
+        accept_keywords: "~amd64"
       - atom: "games-util/logi-wheel-gui"
         accept_keywords: "~amd64"
     prepare:
@@ -24609,7 +24614,7 @@ packages:
     requires:
       - <<: *layers-X
     build_requires:
-      - <<: *layers-gnome-common
+      - <<: *layers-X
 
   - category: "apps"
     name: "logitech-linux-rpm-led"
