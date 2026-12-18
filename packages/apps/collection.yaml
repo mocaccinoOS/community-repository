@@ -17598,7 +17598,7 @@ packages:
 
   - category: "apps"
     name: "pcem"
-    version: "17_p20261212"
+    version: "17_p20261212+1"
     uri:
       - https://pcem-emulator.co.uk/
     license: "GPL-2+"
@@ -17611,18 +17611,18 @@ packages:
       - category: "app-emulation"
         name: "pcem"
         version: ">=0"
-      - category: "net-libs"
-        name: "libslirp"
-        version: ">=0"
     atoms:
       - atom: "app-emulation/pcem"
         use: "alsa networking"
         accept_keywords: "~amd64"
     requires:
       - <<: *layers-gnome-common
+      - <<: *layers-qemu
       - <<: *libs-wxGTK
     build_requires:
-      - <<: *layers-gnome-common
+      - <<: *buildbase-gnome-common
+      - <<: *buildbase-qemu
+    requires_final_images: true
 
   - category: "apps"
     name: "pdftk"
