@@ -7205,34 +7205,6 @@ packages:
     build_requires:
       - <<: *layers-X
 
-  - category: "apps"
-    name: "gamescope"
-    version: "3.17.3"
-    uri:
-      - https://github.com/ValveSoftware/gamescope
-    license: "BSD-2"
-    description: "Efficient micro-compositor for running games"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        gui-wm/gamescope
-    provides:
-      - category: "gui-wm"
-        name: "gamescope"
-        version: ">=0"
-    atoms:
-      - atom: "gui-wm/gamescope"
-        accept_keywords: "~amd64"
-        use: "avif libei pipewire sdl wsi-layer -gui"
-    requires:
-      - <<: *layers-wlroots
-      - <<: *apps-luajit
-      - <<: *libs-stb
-    build_requires:
-      - <<: *layers-wlroots
-      - <<: *apps-luajit
-      - <<: *libs-stb
-
   - &apps-gaupol
     category: "apps"
     name: "gaupol"
@@ -9454,6 +9426,34 @@ packages:
       - <<: *layers-system-x
     build_requires:
       - <<: *layers-system-x
+
+  - category: "apps"
+    name: "gamescope"
+    version: "3.17.3"
+    uri:
+      - https://github.com/ValveSoftware/gamescope
+    license: "BSD-2"
+    description: "Efficient micro-compositor for running games"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        gui-wm/gamescope
+    provides:
+      - category: "gui-wm"
+        name: "gamescope"
+        version: ">=0"
+    atoms:
+      - atom: "gui-wm/gamescope"
+        accept_keywords: "~amd64"
+        use: "avif libei pipewire sdl wsi-layer -gui"
+    requires:
+      - <<: *layers-wlroots
+      - <<: *apps-luajit
+      - <<: *libs-stb
+    build_requires:
+      - <<: *layers-wlroots
+      - <<: *apps-luajit
+      - <<: *libs-stb
 
   - &apps-lynx
     category: "apps"
