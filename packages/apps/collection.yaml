@@ -5164,7 +5164,7 @@ packages:
   - &apps-bottom
     category: "apps"
     name: "bottom"
-    version: "0.14.9"
+    version: "0.14.9+1"
     uri:
       - https://github.com/ClementTsang/bottom
     license: "Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD BSD-2 MIT MPL-2.0 Unlicense ZLIB"
@@ -5177,8 +5177,8 @@ packages:
       - category: "sys-process"
         name: "bottom"
         version: ">=0"
-    # inner_build_reqs:
-    # - dev-lang/rust-bin
+    inner_build_reqs:
+    - dev-lang/rust-bin
     requires:
       - <<: *layers-system-x
     build_requires:
@@ -22829,7 +22829,7 @@ packages:
 
   - category: "apps"
     name: "calligra"
-    version: "26.08.1+2"
+    version: "26.08.1+1"
     uri:
       - https://calligra.org/
     license: "GPL-2"
@@ -23690,6 +23690,32 @@ packages:
   #   build_requires:
   #   - <<: *layers-qt
 
+  - &apps-redeclipse
+    category: "apps"
+    name: "redeclipse"
+    version: "2.0.0-r1"
+    uri:
+      - https://www.redeclipse.net
+    license: "ZLIB CC-BY-SA-4.0"
+    description: "First-person ego-shooter, built as a total conversion of Cube Engine 2"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        games-fps/redeclipse
+    provides:
+      - category: "games-fps"
+        name: "redeclipse"
+        version: ">=0"
+    atoms:
+      - atom: "games-fps/redeclipse"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+      - <<: *libs-enet
+      - <<: *libs-sdl2
+    build_requires:
+      - <<: *layers-X
+
   - &apps-sauerbraten
     category: "apps"
     name: "sauerbraten"
@@ -23711,6 +23737,10 @@ packages:
       - atom: "games-fps/sauerbraten"
         accept_keywords: "~amd64"
         license: "freedist"
+    prepare:
+      - cp -r tree/games-fps/sauerbraten /var/db/repos/gentoo/games-fps
+      - sed -i -e '/PATCHES=(/{:a; n; /^)$/!ba; s//\t"${FILESDIR}"\/gcc16.patch\n&/; }' /var/db/repos/gentoo/games-fps/sauerbraten/sauerbraten-*.ebuild
+      - find /var/db/repos/gentoo/games-fps/sauerbraten/ -type f -name "sauerbraten-*.ebuild" -exec ebuild {} manifest \;
     inner_build_reqs:
       - acct-group/sauerbraten
     requires:
@@ -24241,7 +24271,7 @@ packages:
   - &apps-nut
     category: "apps"
     name: "nut"
-    version: "2.8.5"
+    version: "2.8.5+1"
     uri:
       - https://www.networkupstools.org
       - https://www.gnu.org/software/freeipmi/
@@ -24274,6 +24304,7 @@ packages:
       - acct-group/uucp
       - virtual/libusb:0
       - app-text/asciidoc
+      - sec-keys/openpgp-keys-nut
     requires:
       - <<: *layers-X
       - category: "entity"
