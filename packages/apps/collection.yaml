@@ -23709,6 +23709,10 @@ packages:
     atoms:
       - atom: "games-fps/redeclipse"
         accept_keywords: "~amd64"
+    prepare:
+      - cp -r tree/games-fps/redeclipse /var/db/repos/gentoo/games-fps
+      - sed -i -e '/^src_prepare() {/i PATCHES=(\n\t"${FILESDIR}/gcc16.patch"\n)\n' /var/db/repos/gentoo/games-fps/redeclipse/redeclipse-*.ebuild
+      - find /var/db/repos/gentoo/games-fps/redeclipse/ -type f -name "redeclipse-*.ebuild" -exec ebuild {} manifest \;
     requires:
       - <<: *layers-X
       - <<: *libs-enet
