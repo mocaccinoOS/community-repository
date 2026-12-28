@@ -4,9 +4,9 @@ stubs:
 ## layers refs ###
 ################################################################################################################################################################
 
-  - &layers-system-x
+  - &layers-core
     category: "layers"
-    name: "system-x"
+    name: "core"
     version: ">=0"
 
   - &layers-sys-fs
@@ -264,7 +264,7 @@ packages:
   - &libs-fonttools
     category: "libs"
     name: "fonttools"
-    version: "4.68.0"
+    version: "4.69.1"
     uri:
       - https://github.com/fonttools/fonttools/
     license: "BSD"
@@ -367,9 +367,9 @@ packages:
     inner_build_reqs:
       - dev-lang/yasm
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
   - &libs-nlohmann_json
     category: "libs"
@@ -388,9 +388,9 @@ packages:
         name: "nlohmann_json"
         version: ">=0"
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
   - &libs-qgpgme
     category: "libs"
@@ -419,30 +419,6 @@ packages:
       - <<: *layers-qt
     build_requires:
       - <<: *layers-qt
-
-  - &libs-gtk4-layer-shell
-    category: "libs"
-    name: "gtk4-layer-shell"
-    version: "1.3.0"
-    uri:
-      - https://github.com/wmww/gtk4-layer-shell
-    license: "MIT"
-    description: "A library for using the Layer Shell Wayland protocol with GTK4"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        gui-libs/gtk4-layer-shell
-    provides:
-      - category: "gui-libs"
-        name: "gtk4-layer-shell"
-        version: ">=0"
-    atoms:
-      - atom: "gui-libs/gtk4-layer-shell"
-        use: "introspection"
-    requires:
-      - <<: *layers-X
-    build_requires:
-      - <<: *layers-X
 
   - &libs-raptor
     category: "libs"
@@ -492,9 +468,9 @@ packages:
       - dev-build/cmake
       - dev-build/meson
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
   - &libs-tomlplusplus
     category: "libs"
@@ -513,9 +489,9 @@ packages:
         name: "tomlplusplus"
         version: ">=0"
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
   - &libs-yyjson
     category: "libs"
@@ -534,9 +510,9 @@ packages:
         name: "yyjson"
         version: ">=0"
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
   - &libs-udis86
     category: "libs"
@@ -555,9 +531,9 @@ packages:
         name: "udis86"
         version: ">=0"
     requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
     build_requires:
-      - <<: *layers-system-x
+      - <<: *layers-core
 
 ################################################################################################################################################################
 ### dep 0 apps ###
@@ -605,7 +581,7 @@ packages:
   - &def-office-common
     category: "layers"
     name: "office-common"
-    version: "26.12+2"
+    version: "26.12+3"
     uri:
       - https://wiki.documentfoundation.org/DLP/Libraries/libabw
       - https://bitbucket.org/tagoh/liblangtag/wiki/Home
@@ -748,7 +724,7 @@ packages:
   - &def-sci-libs
     category: "layers"
     name: "sci-libs"
-    version: "26.12+2"
+    version: "26.12+3"
     uri:
       - https://xerces.apache.org/xerces-c/
       - https://matplotlib.org/
@@ -952,7 +928,7 @@ packages:
   - &def-perl-libs
     category: "layers"
     name: "perl-libs"
-    version: "26.12"
+    version: "26.12+1"
     uri:
       - https://metacpan.org/release/Carp-Always
       - https://metacpan.org/release/Class-Accessor
@@ -1125,7 +1101,7 @@ packages:
   - &def-ruby
     category: "layers"
     name: "ruby"
-    version: "3.3.14+1"
+    version: "3.3.14+2"
     uri:
       - https://www.ruby-lang.org/
     license: "Ruby-BSD BSD-2"
@@ -2028,7 +2004,7 @@ packages:
   - &def-wayfire
     category: "layers"
     name: "wayfire"
-    version: "0.11.0-r1"
+    version: "0.11.0-r1+1"
     uri:
       - https://github.com/WayfireWM/wayfire
     license: "MIT"
@@ -2067,7 +2043,6 @@ packages:
     requires:
       - <<: *layers-wlroots
       - <<: *apps-grim
-      - <<: *libs-gtk4-layer-shell
       - <<: *libs-nlohmann_json
       - <<: *libs-yyjson
     build_requires:
