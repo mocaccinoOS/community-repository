@@ -12838,6 +12838,31 @@ packages:
     build_requires:
       - <<: *layers-gnome-common
 
+  - category: "apps"
+    name: "umu-launcher"
+    version: "1.4.4"
+    uri:
+      - https://github.com/Open-Wine-Components/umu-launcher
+    license: "GPL-3"
+    description: "Unified launcher for Windows games on Linux"
+    labels:
+      emerge.jobs: "1"
+      emerge.packages: >-
+        games-util/umu-launcher
+    overlays:
+      - enable: "guru"
+    provides:
+      - category: "games-util"
+        name: "umu-launcher"
+        version: ">=0"
+    atoms:
+      - atom: "games-util/umu-launcher"
+        accept_keywords: "~amd64"
+    requires:
+      - <<: *layers-X
+    build_requires:
+      - <<: *layers-X
+
   - &apps-usbmuxd
     category: "apps"
     name: "usbmuxd"
@@ -25734,28 +25759,3 @@ packages:
       - <<: *apps-kdevelop
     build_requires:
       - <<: *layers-kde-common
-
-  - category: "apps"
-    name: "umu-launcher"
-    version: "1.4.4"
-    uri:
-      - https://github.com/Open-Wine-Components/umu-launcher
-    license: "GPL-3"
-    description: "Unified launcher for Windows games on Linux"
-    labels:
-      emerge.jobs: "1"
-      emerge.packages: >-
-        games-util/umu-launcher
-    overlays:
-      - enable: "guru"
-    provides:
-      - category: "games-util"
-        name: "umu-launcher"
-        version: ">=0"
-    atoms:
-      - atom: "games-util/umu-launcher"
-        accept_keywords: "~amd64"
-    requires:
-      - <<: *layers-X
-    build_requires:
-      - <<: *layers-X
